@@ -1,0 +1,9 @@
+# X240 widened bay, revision 2 (work in progress)
+
+This twelve-part adaptation of [Aidenrowe’s 240 mm frame](https://www.thingiverse.com/thing:3208097) retains the four motor locations and uses 4.35 mm design holes for the #8-32 structural fasteners. The donor is available under [CC0](https://creativecommons.org/publicdomain/zero/1.0/). The assembly archive is a digital design for fit review and pilot printing.
+
+The canopy measures 53 mm inside across the sampled electronics bay at heights of 12 and 15 mm, up from 36 mm on the donor. Changes include smoother shoulders, 0.20 mm clearance between adjacent arm roots, relief for guard hardware, regulator mounting posts and a removable battery saddle. The nominal Gaoneng GNB13004S120S pack measures 35 × 76 × 31 mm. A compressed 1 mm pad is assumed. Confirm strap retention, connector access and propeller clearance with the actual hardware.
+
+The manufacturer models used for digital layout are the Hummingbird 305 revision D electronic speed controller and the Pololu D24V22Fx regulator family model for item 2858. Physical wiring, populated custom flight-controller dimensions and receiver antenna routing remain open. Allow approximately 41 × 39 × 6 mm for early upper-board layout, subject to the mounting holes, connector positions and cable bends. The four grouped printer jobs remain pilots.
+
+[Pairwise assembly clearances](Final%20pair%20intersections.csv) cover all 66 pairs of printed parts. Zero measured overlap permits intentional surface contact at clamped joints. [Mesh inventory](Design%20review/Assembly%20mesh%20inventory.csv) identifies the twelve exported parts. [Structural screening](Design%20review/Structural%20screening.md) documents the simplified arm model, assumed layer stiffness and limitations. Physical fit, heat behavior, impact strength and assembled balance remain untested.
