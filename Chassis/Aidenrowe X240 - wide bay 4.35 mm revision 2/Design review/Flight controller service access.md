@@ -20,3 +20,9 @@ No sampled approach clears the closed frame. Removing the canopy and saddle clea
 | 15°, 20°, 25°, 30° | 0.000 at each sampled angle |
 
 A right-edge port near y = 0 is a candidate for canopy-open servicing. Right-side placement also leaves the left side available for the proposed speed-controller harness route. Put the actual connector and cable on the populated layout and repeat the check with the hinge, harness, straps and retention hardware installed. Measure the plug grip and straight withdrawal distance. No shell opening was cut on the basis of the assumed plug size.
+
+## Connector now in Fusion version 4
+
+The GCT USB4105 reference is positioned with its opening at x = 20.5 and its mounting plane at z = 16. The KiCad family's shell width, height and stake length agree with the selected GCT USB4105-GF-A drawing. Its installed bounding box spans x = 12.720 to 20.500, y = −4.470 to 4.470 and z = 15.050 to 19.310. The shell is therefore 0.310 above the original populated-board planning limit. That local projection cleared every printed part with the canopy closed and at each 5° opening increment through 30°, with the saddle removed when open. Reserve at least this connector height at the port if adopting this mounting plane.
+
+At 15° opening the assumed plug approach can expand 3.18 mm in each side and vertical direction together before meeting the canopy. At 20° this allowance rises to 7.03 mm. These are margins to the modeled plastic with the plug moving straight outward. The room needed for a particular hand, cable bend and strain relief remains a physical check.

@@ -1,0 +1,13 @@
+Part,Earlier raft pose near-bed section (mm2),Direct-bed candidate near-bed section (mm2),Candidate disconnected bed islands,Section above nominal bed (mm)
+Back_Left_Arm,1859.76,1859.76,1,0.1
+Back_Right_Arm,1859.89,1859.89,1,0.1
+Battery_saddle,542.56,542.56,2,0.1
+Camera_protector_5_degree_noches,764.52,764.52,2,0.1
+Canopy,1061.4,1061.4,1,0.1
+Drone_Body,3.1,1043.86,1,0.1
+ESC_Wire_Protector_reversed,2.56,82.81,1,0.1
+ESC_or_Wire_Protector,2.63,82.88,1,0.1
+Front_Left_Arm,2421.33,2421.33,2,0.1
+Front_Right_Arm,2421.21,2421.21,2,0.1
+antenna_adaptor,267.53,267.53,1,0.1
+bottom,5.95,565.73,1,0.1

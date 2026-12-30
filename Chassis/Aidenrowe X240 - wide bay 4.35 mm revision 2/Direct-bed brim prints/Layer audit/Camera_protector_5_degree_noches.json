@@ -1,0 +1,97 @@
+{
+  "part": "Camera_protector_5_degree_noches",
+  "bridge_screen_mm": 3.0,
+  "bridge_screen_z": 3.2,
+  "empty_layer_markers": [
+    0.866667,
+    1.13333,
+    2.87692,
+    3.15385,
+    3.43077,
+    3.70769,
+    3.98462,
+    4.26154,
+    4.53846,
+    4.81538,
+    5.09231,
+    5.15,
+    5.36923,
+    5.64615,
+    5.65,
+    5.92308,
+    6.47692,
+    6.75385,
+    7.03077,
+    7.30769,
+    7.58462,
+    7.86154,
+    8.13846,
+    8.41538,
+    8.69231,
+    8.96923,
+    9.24615,
+    9.52308,
+    10.05,
+    10.3,
+    10.55
+  ],
+  "arcs": 3534,
+  "raft_extension": 11.83,
+  "raft_bedmargin": 21.33,
+  "layers": 269,
+  "roof": 36.0,
+  "extrusion_bounds": [
+    155.29,
+    100.29,
+    234.7,
+    195.73,
+    36.0
+  ],
+  "speed": [
+    10.0,
+    150.0
+  ],
+  "max_bridge_segment": 30.74,
+  "features": {
+    "Support interface": 3848,
+    "Support transition": 894,
+    "Support": 12176,
+    "Brim": 8163,
+    "Outer wall": 25601,
+    "Gap infill": 6305,
+    "Inner wall": 56006,
+    "Bottom surface": 217,
+    "Overhang wall": 2069,
+    "Internal solid infill": 4230,
+    "Bridge": 1393,
+    "Sparse infill": 9876,
+    "Floating vertical shell": 2342,
+    "Top surface": 754
+  },
+  "temps": {
+    "M104": [
+      0,
+      75,
+      140,
+      220
+    ],
+    "M140": [
+      0,
+      55
+    ],
+    "M190": [
+      55
+    ],
+    "M109": [
+      140,
+      200,
+      220,
+      250
+    ]
+  },
+  "mesh_sha256": "1db2a7cb92afde9580f2c8490d512570a968d8078093a835cd9dbf54839c06cc",
+  "job_sha256": "c6f00cf41199f02f05b93574086f4260f735b3dbdfb7b06e2210523eb7d830be",
+  "gcode_sha256": "561b02ab83d254ba5cb5b6f2af92a84a6735be456265788d1969ace3140b5d3e",
+  "time": "; model printing time: 9h 34m 48s; total estimated time: 9h 41m 49s",
+  "mass": "; total filament weight [g] : 67.47"
+}
