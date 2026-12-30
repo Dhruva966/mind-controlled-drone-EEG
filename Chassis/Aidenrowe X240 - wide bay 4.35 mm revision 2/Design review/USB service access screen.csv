@@ -1,0 +1,105 @@
+Exit side,Offset along edge (mm),Frame state,Printed parts intersecting 12 × 7 mm insertion path
+right,-12,closed,Canopy
+right,-12,canopy and battery saddle removed,clear
+right,-10,closed,Canopy
+right,-10,canopy and battery saddle removed,clear
+right,-8,closed,Canopy
+right,-8,canopy and battery saddle removed,clear
+right,-6,closed,Canopy
+right,-6,canopy and battery saddle removed,clear
+right,-4,closed,Canopy
+right,-4,canopy and battery saddle removed,clear
+right,-2,closed,Canopy
+right,-2,canopy and battery saddle removed,clear
+right,0,closed,Canopy
+right,0,canopy and battery saddle removed,clear
+right,2,closed,Canopy
+right,2,canopy and battery saddle removed,clear
+right,4,closed,Canopy
+right,4,canopy and battery saddle removed,clear
+right,6,closed,Canopy
+right,6,canopy and battery saddle removed,clear
+right,8,closed,Canopy
+right,8,canopy and battery saddle removed,clear
+right,10,closed,Canopy
+right,10,canopy and battery saddle removed,clear
+right,12,closed,Canopy
+right,12,canopy and battery saddle removed,clear
+left,-12,closed,Canopy
+left,-12,canopy and battery saddle removed,clear
+left,-10,closed,Canopy
+left,-10,canopy and battery saddle removed,clear
+left,-8,closed,Canopy
+left,-8,canopy and battery saddle removed,clear
+left,-6,closed,Canopy
+left,-6,canopy and battery saddle removed,clear
+left,-4,closed,Canopy
+left,-4,canopy and battery saddle removed,clear
+left,-2,closed,Canopy
+left,-2,canopy and battery saddle removed,clear
+left,0,closed,Canopy
+left,0,canopy and battery saddle removed,clear
+left,2,closed,Canopy
+left,2,canopy and battery saddle removed,clear
+left,4,closed,Canopy
+left,4,canopy and battery saddle removed,clear
+left,6,closed,Canopy
+left,6,canopy and battery saddle removed,clear
+left,8,closed,Canopy
+left,8,canopy and battery saddle removed,clear
+left,10,closed,Canopy
+left,10,canopy and battery saddle removed,clear
+left,12,closed,Canopy
+left,12,canopy and battery saddle removed,clear
+front,-12,closed,"Camera_protector_5_degree_noches, Canopy"
+front,-12,canopy and battery saddle removed,Camera_protector_5_degree_noches
+front,-10,closed,"Camera_protector_5_degree_noches, Canopy"
+front,-10,canopy and battery saddle removed,Camera_protector_5_degree_noches
+front,-8,closed,"Camera_protector_5_degree_noches, Canopy"
+front,-8,canopy and battery saddle removed,Camera_protector_5_degree_noches
+front,-6,closed,"Camera_protector_5_degree_noches, Canopy"
+front,-6,canopy and battery saddle removed,Camera_protector_5_degree_noches
+front,-4,closed,Canopy
+front,-4,canopy and battery saddle removed,clear
+front,-2,closed,Canopy
+front,-2,canopy and battery saddle removed,clear
+front,0,closed,Canopy
+front,0,canopy and battery saddle removed,clear
+front,2,closed,Canopy
+front,2,canopy and battery saddle removed,clear
+front,4,closed,Canopy
+front,4,canopy and battery saddle removed,clear
+front,6,closed,"Camera_protector_5_degree_noches, Canopy"
+front,6,canopy and battery saddle removed,Camera_protector_5_degree_noches
+front,8,closed,"Camera_protector_5_degree_noches, Canopy"
+front,8,canopy and battery saddle removed,Camera_protector_5_degree_noches
+front,10,closed,"Camera_protector_5_degree_noches, Canopy"
+front,10,canopy and battery saddle removed,Camera_protector_5_degree_noches
+front,12,closed,"Camera_protector_5_degree_noches, Canopy"
+front,12,canopy and battery saddle removed,Camera_protector_5_degree_noches
+rear,-12,closed,"antenna_adaptor, Canopy"
+rear,-12,canopy and battery saddle removed,antenna_adaptor
+rear,-10,closed,"antenna_adaptor, Canopy"
+rear,-10,canopy and battery saddle removed,antenna_adaptor
+rear,-8,closed,"antenna_adaptor, Canopy"
+rear,-8,canopy and battery saddle removed,antenna_adaptor
+rear,-6,closed,"antenna_adaptor, Canopy"
+rear,-6,canopy and battery saddle removed,antenna_adaptor
+rear,-4,closed,antenna_adaptor
+rear,-4,canopy and battery saddle removed,antenna_adaptor
+rear,-2,closed,antenna_adaptor
+rear,-2,canopy and battery saddle removed,antenna_adaptor
+rear,0,closed,antenna_adaptor
+rear,0,canopy and battery saddle removed,antenna_adaptor
+rear,2,closed,antenna_adaptor
+rear,2,canopy and battery saddle removed,antenna_adaptor
+rear,4,closed,antenna_adaptor
+rear,4,canopy and battery saddle removed,antenna_adaptor
+rear,6,closed,"antenna_adaptor, Canopy"
+rear,6,canopy and battery saddle removed,antenna_adaptor
+rear,8,closed,"antenna_adaptor, Canopy"
+rear,8,canopy and battery saddle removed,antenna_adaptor
+rear,10,closed,"antenna_adaptor, Canopy"
+rear,10,canopy and battery saddle removed,antenna_adaptor
+rear,12,closed,"antenna_adaptor, Canopy"
+rear,12,canopy and battery saddle removed,antenna_adaptor
