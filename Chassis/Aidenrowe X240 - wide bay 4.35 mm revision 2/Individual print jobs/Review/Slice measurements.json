@@ -1,0 +1,1036 @@
+[
+  {
+    "part": "Back_Left_Arm",
+    "adhesion": "flange",
+    "minimum_outer_band_mm": 17.99,
+    "bed_edge_mm": 25.67,
+    "purge_strip_gap_mm": 64.83,
+    "extrusion_widths_mm": [
+      0.119569,
+      0.172867,
+      0.206103,
+      0.206715,
+      0.207006,
+      0.207117,
+      0.280509,
+      0.283421,
+      0.375087,
+      0.375191,
+      0.375914,
+      0.376251,
+      0.406954,
+      0.411027,
+      0.496102,
+      0.496172,
+      0.5,
+      0.50013,
+      0.50265,
+      0.52883,
+      0.529831,
+      0.610065,
+      0.616479,
+      0.627821,
+      0.636784,
+      0.672656,
+      0.707748,
+      0.736806
+    ],
+    "first_two_layer_heights_mm": [
+      0.2,
+      0.4
+    ],
+    "slicer_time": "6h 2m 3s",
+    "mass_g": 39.49,
+    "max_deposition_speed_mm_per_s": 20.0,
+    "archive_sha256": "3936d73669d21b20ffaef9c51c7e58977f32f04d7596772707b847f1bff8e5da",
+    "gcode_sha256": "8119a732d2d16589ec6e5a6a96acb5b4bb3ff947e28c91b1875c92d648efc22a",
+    "native_brim_path_on_first": false,
+    "layer_one_model_coverage_of_original_percent": 98.28,
+    "coarse_disconnected_mm2": 0.0,
+    "nominal_temperature": [
+      [
+        "55"
+      ],
+      [
+        "220"
+      ]
+    ],
+    "bed": "Textured PEI Plate",
+    "slice_geometry_compare": {
+      "0.001": {
+        "removed_area_mm2": 0.0,
+        "added_area_mm2": 11312.3775
+      },
+      "0.1": {
+        "removed_area_mm2": 0.0,
+        "added_area_mm2": 11285.816
+      },
+      "0.19": {
+        "removed_area_mm2": 0.0,
+        "added_area_mm2": 11199.5141
+      },
+      "0.201": {
+        "removed_area_mm2": 0.0007,
+        "added_area_mm2": 0.0005
+      },
+      "0.3": {
+        "removed_area_mm2": 0.0002,
+        "added_area_mm2": 0.0002
+      },
+      "1": {
+        "removed_area_mm2": 0.0,
+        "added_area_mm2": 0.0002
+      },
+      "2": {
+        "removed_area_mm2": 0.0,
+        "added_area_mm2": 0.0001
+      },
+      "10": {
+        "removed_area_mm2": 0.0001,
+        "added_area_mm2": 0.0001
+      }
+    },
+    "stage_filename": "Back_Left_Arm - 16 mm bolt circle.gcode.3mf"
+  },
+  {
+    "part": "Back_Right_Arm",
+    "adhesion": "flange",
+    "minimum_outer_band_mm": 17.97,
+    "bed_edge_mm": 26.0,
+    "purge_strip_gap_mm": 64.83,
+    "extrusion_widths_mm": [
+      0.112107,
+      0.123076,
+      0.143309,
+      0.150059,
+      0.151329,
+      0.151541,
+      0.151569,
+      0.152157,
+      0.153036,
+      0.153065,
+      0.153348,
+      0.163396,
+      0.178692,
+      0.179334,
+      0.179993,
+      0.180049,
+      0.180085,
+      0.18011,
+      0.180472,
+      0.180925,
+      0.189193,
+      0.192999,
+      0.203715,
+      0.210109,
+      0.210204,
+      0.210916,
+      0.213781,
+      0.214583,
+      0.214979,
+      0.215736,
+      0.225209,
+      0.231247,
+      0.235078,
+      0.237846,
+      0.241938,
+      0.242053,
+      0.255955,
+      0.256199,
+      0.256432,
+      0.256491,
+      0.278207,
+      0.284922,
+      0.297015,
+      0.29717,
+      0.297246,
+      0.297418,
+      0.337909,
+      0.338075,
+      0.358122,
+      0.358819,
+      0.361354,
+      0.361603,
+      0.45916,
+      0.461892,
+      0.49169,
+      0.494102,
+      0.5,
+      0.50077,
+      0.50105,
+      0.5024,
+      0.505791,
+      0.509058,
+      0.510248,
+      0.51898,
+      0.528139,
+      0.530451,
+      0.53755,
+      0.544977,
+      0.552304,
+      0.56353,
+      0.563613,
+      0.586871,
+      0.588932,
+      0.593029,
+      0.608246,
+      0.609662,
+      0.616489,
+      0.622885,
+      0.627018,
+      0.627464,
+      0.628015,
+      0.638755,
+      0.674887,
+      0.709294,
+      0.736742
+    ],
+    "first_two_layer_heights_mm": [
+      0.2,
+      0.4
+    ],
+    "slicer_time": "6h 3m 35s",
+    "mass_g": 39.58,
+    "max_deposition_speed_mm_per_s": 20.0,
+    "archive_sha256": "5be0c42b01bcb823400597777b91f9e8b838b070eed8e3dbe34c76a52a4c4922",
+    "gcode_sha256": "affa405bb81590dc5076b05e49294f44f83fae9d97c8bdbdf3e2f1e65a184f46",
+    "native_brim_path_on_first": false,
+    "layer_one_model_coverage_of_original_percent": 98.31,
+    "coarse_disconnected_mm2": 0.0,
+    "nominal_temperature": [
+      [
+        "55"
+      ],
+      [
+        "220"
+      ]
+    ],
+    "bed": "Textured PEI Plate",
+    "slice_geometry_compare": {
+      "0.001": {
+        "removed_area_mm2": 0.0,
+        "added_area_mm2": 11306.5171
+      },
+      "0.1": {
+        "removed_area_mm2": 0.0,
+        "added_area_mm2": 11279.6193
+      },
+      "0.19": {
+        "removed_area_mm2": 0.0,
+        "added_area_mm2": 11193.3517
+      },
+      "0.201": {
+        "removed_area_mm2": 0.0005,
+        "added_area_mm2": 0.0008
+      },
+      "0.3": {
+        "removed_area_mm2": 0.0002,
+        "added_area_mm2": 0.0004
+      },
+      "1": {
+        "removed_area_mm2": 0.0001,
+        "added_area_mm2": 0.0004
+      },
+      "2": {
+        "removed_area_mm2": 0.0001,
+        "added_area_mm2": 0.0004
+      },
+      "10": {
+        "removed_area_mm2": 0.0003,
+        "added_area_mm2": 0.0001
+      }
+    },
+    "stage_filename": "Back_Right_Arm - 16 mm bolt circle - pilot inspect Z14.gcode.3mf"
+  },
+  {
+    "part": "Front_Left_Arm",
+    "adhesion": "flange",
+    "minimum_outer_band_mm": 17.99,
+    "bed_edge_mm": 25.17,
+    "purge_strip_gap_mm": 63.83,
+    "extrusion_widths_mm": [
+      0.120141,
+      0.172679,
+      0.206312,
+      0.206423,
+      0.206775,
+      0.206908,
+      0.263098,
+      0.279303,
+      0.284353,
+      0.375001,
+      0.375009,
+      0.37645,
+      0.376482,
+      0.4064,
+      0.410991,
+      0.496106,
+      0.496168,
+      0.5,
+      0.50063,
+      0.50094,
+      0.50371,
+      0.528744,
+      0.529954,
+      0.609145,
+      0.616473,
+      0.627037,
+      0.636263,
+      0.672447,
+      0.707668,
+      0.736629
+    ],
+    "first_two_layer_heights_mm": [
+      0.2,
+      0.4
+    ],
+    "slicer_time": "5h 50m 39s",
+    "mass_g": 38.15,
+    "max_deposition_speed_mm_per_s": 20.0,
+    "archive_sha256": "261069d5332e5da9101451b578c126d7cdcea371038c5c3c003cd946d8020a7d",
+    "gcode_sha256": "f8a0552912c2e01b75124765ca090bc1336e378ea569591a2b069fd437fb52b6",
+    "native_brim_path_on_first": false,
+    "layer_one_model_coverage_of_original_percent": 98.63,
+    "coarse_disconnected_mm2": 0.0,
+    "nominal_temperature": [
+      [
+        "55"
+      ],
+      [
+        "220"
+      ]
+    ],
+    "bed": "Textured PEI Plate",
+    "slice_geometry_compare": {
+      "0.001": {
+        "removed_area_mm2": 0.0,
+        "added_area_mm2": 10815.7391
+      },
+      "0.1": {
+        "removed_area_mm2": 0.0,
+        "added_area_mm2": 10790.4194
+      },
+      "0.19": {
+        "removed_area_mm2": 0.0,
+        "added_area_mm2": 10717.3295
+      },
+      "0.201": {
+        "removed_area_mm2": 0.0008,
+        "added_area_mm2": 0.0005
+      },
+      "0.3": {
+        "removed_area_mm2": 0.0006,
+        "added_area_mm2": 0.0003
+      },
+      "1": {
+        "removed_area_mm2": 0.0005,
+        "added_area_mm2": 0.0002
+      },
+      "2": {
+        "removed_area_mm2": 0.0005,
+        "added_area_mm2": 0.0002
+      },
+      "10": {
+        "removed_area_mm2": 0.0003,
+        "added_area_mm2": 0.0001
+      }
+    },
+    "stage_filename": "Front_Left_Arm - 16 mm bolt circle.gcode.3mf"
+  },
+  {
+    "part": "Front_Right_Arm",
+    "adhesion": "flange",
+    "minimum_outer_band_mm": 17.95,
+    "bed_edge_mm": 25.33,
+    "purge_strip_gap_mm": 63.83,
+    "extrusion_widths_mm": [
+      0.119083,
+      0.173086,
+      0.206312,
+      0.20679,
+      0.206799,
+      0.206914,
+      0.28038,
+      0.283747,
+      0.374929,
+      0.374988,
+      0.375953,
+      0.376108,
+      0.406692,
+      0.411001,
+      0.496093,
+      0.496172,
+      0.5,
+      0.50006,
+      0.50193,
+      0.50247,
+      0.528854,
+      0.529868,
+      0.61007,
+      0.616474,
+      0.627818,
+      0.636837,
+      0.672813,
+      0.707894,
+      0.736817
+    ],
+    "first_two_layer_heights_mm": [
+      0.2,
+      0.4
+    ],
+    "slicer_time": "5h 50m 5s",
+    "mass_g": 38.13,
+    "max_deposition_speed_mm_per_s": 20.0,
+    "archive_sha256": "fb3fbece43630d021ec1133d547e062e932b1d190b3aba26d2c69cc5c71be1e2",
+    "gcode_sha256": "d3f681b858386b52c2e479f048be00d7bc75d67d1aa40e7c64872e5157542779",
+    "native_brim_path_on_first": false,
+    "layer_one_model_coverage_of_original_percent": 98.61,
+    "coarse_disconnected_mm2": 0.0,
+    "nominal_temperature": [
+      [
+        "55"
+      ],
+      [
+        "220"
+      ]
+    ],
+    "bed": "Textured PEI Plate",
+    "slice_geometry_compare": {
+      "0.001": {
+        "removed_area_mm2": 0.0,
+        "added_area_mm2": 10800.5382
+      },
+      "0.1": {
+        "removed_area_mm2": 0.0,
+        "added_area_mm2": 10775.347
+      },
+      "0.19": {
+        "removed_area_mm2": 0.0,
+        "added_area_mm2": 10702.217
+      },
+      "0.201": {
+        "removed_area_mm2": 0.0009,
+        "added_area_mm2": 0.0006
+      },
+      "0.3": {
+        "removed_area_mm2": 0.0009,
+        "added_area_mm2": 0.0002
+      },
+      "1": {
+        "removed_area_mm2": 0.0004,
+        "added_area_mm2": 0.0002
+      },
+      "2": {
+        "removed_area_mm2": 0.0003,
+        "added_area_mm2": 0.0002
+      },
+      "10": {
+        "removed_area_mm2": 0.0001,
+        "added_area_mm2": 0.0002
+      }
+    },
+    "stage_filename": "Front_Right_Arm - 16 mm bolt circle.gcode.3mf"
+  },
+  {
+    "part": "Camera_protector_5_degree_noches",
+    "adhesion": "flange",
+    "minimum_outer_band_mm": 19.35,
+    "bed_edge_mm": 77.5,
+    "purge_strip_gap_mm": 66.5,
+    "extrusion_widths_mm": [
+      0.110236,
+      0.123331,
+      0.124145,
+      0.12921,
+      0.130809,
+      0.135045,
+      0.154499,
+      0.176591,
+      0.223973,
+      0.271354,
+      0.298983,
+      0.5,
+      0.50164,
+      0.50383
+    ],
+    "first_two_layer_heights_mm": [
+      0.2,
+      0.4
+    ],
+    "slicer_time": "3h 23m 23s",
+    "mass_g": 21.6,
+    "max_deposition_speed_mm_per_s": 20.0,
+    "archive_sha256": "bf33d21b282a729708763b52e920fc45a3a5799c8863bc88ee66df966166b7a5",
+    "gcode_sha256": "19de54f799c205632648e39610dea61118ca5a73bf2dd32724273982f6ecc4c1",
+    "native_brim_path_on_first": false,
+    "layer_one_model_coverage_of_original_percent": 97.99,
+    "coarse_disconnected_mm2": 0.0,
+    "nominal_temperature": [
+      [
+        "55"
+      ],
+      [
+        "220"
+      ]
+    ],
+    "bed": "Textured PEI Plate",
+    "slice_geometry_compare": {
+      "0.001": {
+        "removed_area_mm2": 0.0,
+        "added_area_mm2": 4874.5859
+      },
+      "0.1": {
+        "removed_area_mm2": 0.0,
+        "added_area_mm2": 4874.4008
+      },
+      "0.19": {
+        "removed_area_mm2": 0.0,
+        "added_area_mm2": 4860.4494
+      },
+      "0.201": {
+        "removed_area_mm2": 0.0001,
+        "added_area_mm2": 0.0001
+      },
+      "0.3": {
+        "removed_area_mm2": 0.0001,
+        "added_area_mm2": 0.0001
+      },
+      "1": {
+        "removed_area_mm2": 0.0001,
+        "added_area_mm2": 0.0
+      },
+      "2": {
+        "removed_area_mm2": 0.0,
+        "added_area_mm2": 0.0
+      },
+      "10": {
+        "removed_area_mm2": 0.0,
+        "added_area_mm2": 0.0
+      }
+    },
+    "stage_filename": "Camera_protector_5_degree_noches.gcode.3mf"
+  },
+  {
+    "part": "Canopy",
+    "adhesion": "flange",
+    "minimum_outer_band_mm": 19.23,
+    "bed_edge_mm": 51.17,
+    "purge_strip_gap_mm": 72.33,
+    "extrusion_widths_mm": [
+      0.115927,
+      0.118486,
+      0.122261,
+      0.141954,
+      0.160942,
+      0.202366,
+      0.246024,
+      0.288599,
+      0.331175,
+      0.37375,
+      0.398457,
+      0.457056,
+      0.5,
+      0.50106,
+      0.50474
+    ],
+    "first_two_layer_heights_mm": [
+      0.2,
+      0.4
+    ],
+    "slicer_time": "8h 19m 27s",
+    "mass_g": 54.01,
+    "max_deposition_speed_mm_per_s": 20.0,
+    "archive_sha256": "31ff57117a3a756cc9848406c9e0c930816f556edf12022d0dc7be982fc408bf",
+    "gcode_sha256": "14148f91810f18ec036031df94e06ea3a605da9a0663ca0dc80e970df47187d7",
+    "native_brim_path_on_first": false,
+    "layer_one_model_coverage_of_original_percent": 99.05,
+    "coarse_disconnected_mm2": 0.0,
+    "nominal_temperature": [
+      [
+        "55"
+      ],
+      [
+        "220"
+      ]
+    ],
+    "bed": "Textured PEI Plate",
+    "slice_geometry_compare": {
+      "0.001": {
+        "removed_area_mm2": 0.0,
+        "added_area_mm2": 8204.4098
+      },
+      "0.1": {
+        "removed_area_mm2": 0.0,
+        "added_area_mm2": 8194.2095
+      },
+      "0.19": {
+        "removed_area_mm2": 0.0,
+        "added_area_mm2": 8181.1197
+      },
+      "0.201": {
+        "removed_area_mm2": 0.0,
+        "added_area_mm2": 0.0004
+      },
+      "0.3": {
+        "removed_area_mm2": 0.0,
+        "added_area_mm2": 0.0
+      },
+      "1": {
+        "removed_area_mm2": 0.0,
+        "added_area_mm2": 0.0
+      },
+      "2": {
+        "removed_area_mm2": 0.0,
+        "added_area_mm2": 0.0
+      },
+      "10": {
+        "removed_area_mm2": 0.0001,
+        "added_area_mm2": 0.0001
+      }
+    },
+    "stage_filename": "Canopy.gcode.3mf"
+  },
+  {
+    "part": "Drone_Body",
+    "adhesion": "flange",
+    "minimum_outer_band_mm": 17.61,
+    "bed_edge_mm": 50.83,
+    "purge_strip_gap_mm": 81.0,
+    "extrusion_widths_mm": [
+      0.117967,
+      0.117975,
+      0.148054,
+      0.148086,
+      0.178577,
+      0.179098,
+      0.207434,
+      0.5,
+      0.50066,
+      0.50329
+    ],
+    "first_two_layer_heights_mm": [
+      0.2,
+      0.4
+    ],
+    "slicer_time": "4h 59m 10s",
+    "mass_g": 31.65,
+    "max_deposition_speed_mm_per_s": 20.0,
+    "archive_sha256": "f974973fdaf724bab87cf5e305f218d139fef99415a074912d69c8dab439f9c8",
+    "gcode_sha256": "1af4f1a0b341bf7e210402e3de866aa0f98343ea3aa358d14afd14a5239bb13c",
+    "native_brim_path_on_first": false,
+    "layer_one_model_coverage_of_original_percent": 98.58,
+    "coarse_disconnected_mm2": 0.0,
+    "nominal_temperature": [
+      [
+        "55"
+      ],
+      [
+        "220"
+      ]
+    ],
+    "bed": "Textured PEI Plate",
+    "slice_geometry_compare": {
+      "0.001": {
+        "removed_area_mm2": 0.0,
+        "added_area_mm2": 6585.9473
+      },
+      "0.1": {
+        "removed_area_mm2": 0.0,
+        "added_area_mm2": 6585.9473
+      },
+      "0.19": {
+        "removed_area_mm2": 0.0,
+        "added_area_mm2": 6585.9473
+      },
+      "0.201": {
+        "removed_area_mm2": 0.0,
+        "added_area_mm2": 0.0
+      },
+      "0.3": {
+        "removed_area_mm2": 0.0001,
+        "added_area_mm2": 0.0
+      },
+      "1": {
+        "removed_area_mm2": 0.0001,
+        "added_area_mm2": 0.0
+      },
+      "2": {
+        "removed_area_mm2": 0.0,
+        "added_area_mm2": 0.0
+      },
+      "10": {
+        "removed_area_mm2": 0.0,
+        "added_area_mm2": 0.0001
+      }
+    },
+    "stage_filename": "Drone_Body.gcode.3mf"
+  },
+  {
+    "part": "bottom",
+    "adhesion": "flange",
+    "minimum_outer_band_mm": 19.78,
+    "bed_edge_mm": 70.5,
+    "purge_strip_gap_mm": 59.5,
+    "extrusion_widths_mm": [
+      0.5,
+      0.50056,
+      0.50216,
+      0.701987
+    ],
+    "first_two_layer_heights_mm": [
+      0.2,
+      0.4
+    ],
+    "slicer_time": "2h 49m 38s",
+    "mass_g": 17.9,
+    "max_deposition_speed_mm_per_s": 20.0,
+    "archive_sha256": "79fa2d0db75b33eb2545890c5f237138bd6735860019cd24af72ba6f464073f4",
+    "gcode_sha256": "7134217a2e395a780a8beb5b710a7b775893a73e08661134e6ad8aaf6f4bb100",
+    "native_brim_path_on_first": false,
+    "layer_one_model_coverage_of_original_percent": 97.13,
+    "coarse_disconnected_mm2": 0.0,
+    "nominal_temperature": [
+      [
+        "55"
+      ],
+      [
+        "220"
+      ]
+    ],
+    "bed": "Textured PEI Plate",
+    "slice_geometry_compare": {
+      "0.001": {
+        "removed_area_mm2": 0.0,
+        "added_area_mm2": 4360.7031
+      },
+      "0.1": {
+        "removed_area_mm2": 0.0,
+        "added_area_mm2": 4360.701
+      },
+      "0.19": {
+        "removed_area_mm2": 0.0,
+        "added_area_mm2": 4360.6992
+      },
+      "0.201": {
+        "removed_area_mm2": 0.0001,
+        "added_area_mm2": 0.0
+      },
+      "0.3": {
+        "removed_area_mm2": 0.0001,
+        "added_area_mm2": 0.0
+      },
+      "1": {
+        "removed_area_mm2": 0.0001,
+        "added_area_mm2": 0.0
+      },
+      "2": {
+        "removed_area_mm2": 0.0,
+        "added_area_mm2": 0.0
+      },
+      "10": {
+        "removed_area_mm2": 0.0,
+        "added_area_mm2": 0.0
+      }
+    },
+    "stage_filename": "bottom.gcode.3mf"
+  },
+  {
+    "part": "Battery_saddle",
+    "adhesion": "flange",
+    "minimum_outer_band_mm": 19.28,
+    "bed_edge_mm": 67.83,
+    "purge_strip_gap_mm": 61.17,
+    "extrusion_widths_mm": [
+      0.5,
+      0.5004,
+      0.50319
+    ],
+    "first_two_layer_heights_mm": [
+      0.2,
+      0.4
+    ],
+    "slicer_time": "1h 18m 48s",
+    "mass_g": 8.13,
+    "max_deposition_speed_mm_per_s": 20.0,
+    "archive_sha256": "7cca9b6e307827a23bd36ed96c1d286436fbacec6ee600afd791166309259911",
+    "gcode_sha256": "09686f8d44cfabcdf22a4878c2134d8c625e01fda31e30203c5a3f9307e32d42",
+    "native_brim_path_on_first": false,
+    "layer_one_model_coverage_of_original_percent": 97.85,
+    "coarse_disconnected_mm2": 0.0,
+    "nominal_temperature": [
+      [
+        "55"
+      ],
+      [
+        "220"
+      ]
+    ],
+    "bed": "Textured PEI Plate",
+    "slice_geometry_compare": {
+      "0.001": {
+        "removed_area_mm2": 0.0,
+        "added_area_mm2": 11220.3574
+      },
+      "0.1": {
+        "removed_area_mm2": 0.0,
+        "added_area_mm2": 11220.3574
+      },
+      "0.19": {
+        "removed_area_mm2": 0.0,
+        "added_area_mm2": 11220.3574
+      },
+      "0.201": {
+        "removed_area_mm2": 0.0,
+        "added_area_mm2": 0.0
+      },
+      "0.3": {
+        "removed_area_mm2": 0.0,
+        "added_area_mm2": 0.0
+      },
+      "1": {
+        "removed_area_mm2": 0.0,
+        "added_area_mm2": 0.0
+      },
+      "2": {
+        "removed_area_mm2": 0.0,
+        "added_area_mm2": 0.0
+      },
+      "10": {
+        "removed_area_mm2": 0.0,
+        "added_area_mm2": 0.0
+      }
+    },
+    "stage_filename": "Battery_saddle.gcode.3mf"
+  },
+  {
+    "part": "ESC_Wire_Protector_reversed",
+    "adhesion": "native",
+    "minimum_outer_band_mm": 17.89,
+    "bed_edge_mm": 97.0,
+    "purge_strip_gap_mm": 86.0,
+    "extrusion_widths_mm": [
+      0.111831,
+      0.117584,
+      0.123259,
+      0.1233,
+      0.127157,
+      0.127193,
+      0.15549,
+      0.163926,
+      0.164063,
+      0.175631,
+      0.175728,
+      0.201955,
+      0.204594,
+      0.204826,
+      0.224106,
+      0.224263,
+      0.245261,
+      0.248421,
+      0.256426,
+      0.272581,
+      0.272798,
+      0.294886,
+      0.311424,
+      0.321055,
+      0.321334,
+      0.32266,
+      0.334225,
+      0.341352,
+      0.360377,
+      0.365782,
+      0.36953,
+      0.369869,
+      0.378681,
+      0.387378,
+      0.408903,
+      0.40933,
+      0.418005,
+      0.418404,
+      0.424154,
+      0.432958,
+      0.452025,
+      0.458283,
+      0.466479,
+      0.466939,
+      0.470614,
+      0.478538,
+      0.495147,
+      0.5,
+      0.507236,
+      0.514954,
+      0.515474,
+      0.517074,
+      0.524118,
+      0.538269,
+      0.556189,
+      0.563429,
+      0.563534,
+      0.56401,
+      0.569697,
+      0.58139,
+      0.605142,
+      0.611881,
+      0.611903,
+      0.612545,
+      0.613858,
+      0.617757,
+      0.620426
+    ],
+    "first_two_layer_heights_mm": [
+      0.2,
+      0.4
+    ],
+    "slicer_time": "49m 37s",
+    "mass_g": 4.28,
+    "max_deposition_speed_mm_per_s": 20.0,
+    "archive_sha256": "5881c4b1d94fe046a89acd01b444d6d546ded51ecfb17c391c5bb03da5b452a5",
+    "gcode_sha256": "a0ca9226cc1625ca7e75f67e1e114e03845191d97ceb0b71a2838948494f27fd",
+    "native_brim_path_on_first": true,
+    "layer_one_model_coverage_of_original_percent": 96.42,
+    "coarse_disconnected_mm2": 0.0,
+    "nominal_temperature": [
+      [
+        "55"
+      ],
+      [
+        "220"
+      ]
+    ],
+    "bed": "Textured PEI Plate",
+    "stage_filename": "ESC_Wire_Protector_reversed.gcode.3mf"
+  },
+  {
+    "part": "ESC_or_Wire_Protector",
+    "adhesion": "native",
+    "minimum_outer_band_mm": 17.92,
+    "bed_edge_mm": 97.67,
+    "purge_strip_gap_mm": 86.67,
+    "extrusion_widths_mm": [
+      0.123292,
+      0.12585,
+      0.127137,
+      0.127197,
+      0.164054,
+      0.171702,
+      0.175589,
+      0.175743,
+      0.204815,
+      0.217555,
+      0.224041,
+      0.224289,
+      0.254536,
+      0.25635,
+      0.262701,
+      0.272493,
+      0.272835,
+      0.289467,
+      0.301337,
+      0.315498,
+      0.318855,
+      0.320945,
+      0.321381,
+      0.324398,
+      0.339973,
+      0.356014,
+      0.359085,
+      0.36229,
+      0.369397,
+      0.369927,
+      0.382349,
+      0.384318,
+      0.402672,
+      0.405725,
+      0.417848,
+      0.418473,
+      0.42254,
+      0.428465,
+      0.446259,
+      0.44916,
+      0.4663,
+      0.46702,
+      0.4707,
+      0.474581,
+      0.489846,
+      0.492595,
+      0.5,
+      0.514752,
+      0.515566,
+      0.51886,
+      0.520697,
+      0.533433,
+      0.536029,
+      0.563204,
+      0.564112,
+      0.566813,
+      0.567021,
+      0.57702,
+      0.579464,
+      0.583122,
+      0.594063,
+      0.610093,
+      0.611656,
+      0.612658,
+      0.612929,
+      0.615181,
+      0.617397,
+      0.620224,
+      0.621953
+    ],
+    "first_two_layer_heights_mm": [
+      0.2,
+      0.4
+    ],
+    "slicer_time": "49m 30s",
+    "mass_g": 4.26,
+    "max_deposition_speed_mm_per_s": 20.0,
+    "archive_sha256": "7271dd7a0403e04baba0deee82b5acd2c6ec13fd28b00e89153d661c46258e9b",
+    "gcode_sha256": "3e3eb1f7cf21188931312fa658a842ca6b6764041a1ba919ed8a0795992a6d94",
+    "native_brim_path_on_first": true,
+    "layer_one_model_coverage_of_original_percent": 95.58,
+    "coarse_disconnected_mm2": 0.0,
+    "nominal_temperature": [
+      [
+        "55"
+      ],
+      [
+        "220"
+      ]
+    ],
+    "bed": "Textured PEI Plate",
+    "stage_filename": "ESC_or_Wire_Protector.gcode.3mf"
+  },
+  {
+    "part": "antenna_adaptor",
+    "adhesion": "native",
+    "minimum_outer_band_mm": 17.84,
+    "bed_edge_mm": 92.83,
+    "purge_strip_gap_mm": 87.33,
+    "extrusion_widths_mm": [
+      0.5,
+      0.50308
+    ],
+    "first_two_layer_heights_mm": [
+      0.2,
+      0.4
+    ],
+    "slicer_time": "59m 29s",
+    "mass_g": 5.44,
+    "max_deposition_speed_mm_per_s": 20.0,
+    "archive_sha256": "a52729150e1c2e801fd9dafa62a883c2b9e1c7fefe512b9d25a32814996a5f12",
+    "gcode_sha256": "909e04360c5bfc057ab81591d52d20a1f25cffe40efb3d468d5795834cd2b606",
+    "native_brim_path_on_first": true,
+    "layer_one_model_coverage_of_original_percent": 92.44,
+    "coarse_disconnected_mm2": 0.0,
+    "nominal_temperature": [
+      [
+        "55"
+      ],
+      [
+        "220"
+      ]
+    ],
+    "bed": "Textured PEI Plate",
+    "stage_filename": "antenna_adaptor.gcode.3mf"
+  }
+]

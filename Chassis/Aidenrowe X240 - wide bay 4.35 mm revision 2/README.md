@@ -1,5 +1,7 @@
 # X240 widened bay, revision 2 (work in progress)
 
+**Current print set:** [Twelve individual jobs, meshes and verification](Individual%20print%20jobs/README.md). The individual arm files follow the manufacturer’s 16 mm motor bolt circle. The older assembly archive and grouped jobs below are historical comparisons.
+
 This twelve-part adaptation of [Aidenrowe’s 240 mm frame](https://www.thingiverse.com/thing:3208097) retains the four motor locations and uses 4.35 mm design holes for the #8-32 structural fasteners. The donor is available under [CC0](https://creativecommons.org/publicdomain/zero/1.0/). The assembly archive is a digital design for fit review and pilot printing.
 
 The canopy measures 53 mm inside across the sampled electronics bay at heights of 12 and 15 mm, up from 36 mm on the donor. Changes include smoother shoulders, 0.20 mm clearance between adjacent arm roots, relief for guard hardware, regulator mounting posts and a removable battery saddle. The nominal Gaoneng GNB13004S120S pack measures 35 × 76 × 31 mm. A compressed 1 mm pad is assumed. Confirm strap retention, connector access and propeller clearance with the actual hardware.

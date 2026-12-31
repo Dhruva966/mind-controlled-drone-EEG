@@ -1,0 +1,17 @@
+Part,Z mm,Flagged end,X,Y,Strand length,Programmed bead width,XY distance center to model footprint below,XY distance center to support footprint below,XY distance center to earlier same-layer footprint,Tail to first projected lower-bead overlap mm,Continuous extrusion at tip,Closest prior role,Projected bead edges touch at tip
+Back_Left_Arm,14.0,end,177.328,127.296,4.401,0.407,0.34,,1.986,1.84,True,model below,False
+Back_Right_Arm,10.2,end,64.069,121.19,3.083,0.422,0.441,0.424,0.109,0.6,True,prior same layer,True
+Back_Right_Arm,14.0,start,79.147,139.159,2.091,0.41,0.323,,2.432,0.92,False,model below,False
+Front_Left_Arm,4.2,end,85.295,135.281,4.532,0.4,0.271,,0.387,1.8,True,model below,False
+Front_Left_Arm,10.2,end,187.203,106.639,2.955,0.422,0.685,0.219,0.108,0.88,True,prior same layer,True
+Front_Left_Arm,14.0,end,113.954,122.243,8.559,0.402,0.212,,0.251,1.76,True,model below,False
+Front_Left_Arm,14.0,end,95.406,126.883,2.814,0.402,0.325,,0.251,1.44,True,prior same layer,False
+Camera_protector_5_degree_noches,3.2,end,121.258,133.839,2.659,0.41,0.301,,0.255,2.08,False,prior same layer,False
+Canopy,1.2,end,137.488,145.918,2.01,0.413,0.513,,0.257,1.48,True,prior same layer,False
+Drone_Body,8.0,end,122.52,115.518,1.637,0.421,0.118,3.575,0.167,0.0,False,model below,True
+Drone_Body,23.0,end,108.205,117.957,6.362,0.409,0.195,2.707,0.255,0.0,True,model below,True
+Drone_Body,33.0,end,146.73,115.141,1.731,0.411,0.337,2.859,0.144,1.16,True,prior same layer,True
+Drone_Body,33.0,end,123.323,115.513,2.257,0.402,0.23,3.129,0.0,1.16,False,prior same layer,True
+Drone_Body,38.2,end,169.15,130.796,13.86,0.425,9.747,0.223,0.108,0.32,True,prior same layer,True
+Drone_Body,38.2,end,110.379,115.697,1.816,0.434,0.365,3.04,0.19,1.36,False,prior same layer,True
+Drone_Body,38.4,end,147.524,115.753,1.872,0.423,0.327,2.915,0.206,1.48,False,prior same layer,True

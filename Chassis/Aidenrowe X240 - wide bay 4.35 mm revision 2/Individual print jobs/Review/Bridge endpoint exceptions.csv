@@ -1,0 +1,17 @@
+Job,Part,Z mm,Stroke length mm,Start X,Start Y,End X,End Y,Start evidence,End evidence
+1,Back_Left_Arm,14.0,4.4,172.93,127.08,177.33,127.3,model below,unresolved
+2,Back_Right_Arm,10.2,3.08,64.07,118.11,64.07,121.19,model below,unresolved
+2,Back_Right_Arm,14.0,2.09,79.15,139.16,81.22,139.45,unresolved,model below
+4,Front_Left_Arm,4.2,4.53,81.82,138.12,85.3,135.28,model below,unresolved
+4,Front_Left_Arm,10.2,2.95,187.2,103.68,187.2,106.64,model below,unresolved
+4,Front_Left_Arm,14.0,8.56,106.81,126.95,113.95,122.24,model below,unresolved
+4,Front_Left_Arm,14.0,2.81,93.06,128.43,95.41,126.88,model below,unresolved
+6,Camera_protector_5_degree_noches,3.2,2.66,123.14,135.72,121.26,133.84,model below,unresolved
+8,Canopy,1.2,2.01,136.07,147.34,137.49,145.92,model below,unresolved
+10,Drone_Body,8.0,1.64,122.52,113.88,122.52,115.52,model below,unresolved
+10,Drone_Body,23.0,6.36,112.89,113.92,108.2,117.96,model below,unresolved
+10,Drone_Body,33.0,1.73,145.51,116.36,146.73,115.14,model below,unresolved
+10,Drone_Body,33.0,2.26,124.92,113.92,123.32,115.51,model below,unresolved
+10,Drone_Body,38.2,13.86,168.77,117.11,169.15,130.8,model below,unresolved
+10,Drone_Body,38.2,1.82,110.38,113.88,110.38,115.7,model below,unresolved
+10,Drone_Body,38.4,1.87,147.52,113.88,147.52,115.75,model below,unresolved

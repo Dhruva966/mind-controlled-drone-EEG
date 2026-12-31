@@ -1,5 +1,7 @@
 # Direct-bed, wide-brim printing · X240 revision 2
 
+**Archived grouped comparison. Hold all four grouped jobs.** The stricter first-layer check found disconnected support roots or brim strands. The current printing plan specifies one frame part per job. See the [individual job status](../Individual%20print%20jobs/README.md).
+
 **Pilot print files for digital review and physical trials.** The four numbered jobs target the Bambu Lab P1S. Each contains three different frame pieces. All twelve finished pieces have their original plastic directly on the bed. Each has actual outer-brim extrusions on layer one. The slicer was set to 20 mm outer brim, zero brim gap and zero raft layers. It adds removable support only below geometry that needs it. Actual adhesion, support release and resistance to flight loads need physical testing.
 
 **Bambu Lab P1S · 0.4 mm nozzle · Generic PLA (polylactic acid) · textured PEI (polyetherimide) plate.** Total estimate **42 h 16 min 38 s and 300.17 g**. The profile uses four walls, 25% sparse infill, 0.20 mm nominal model layers, 220 °C model nozzle temperature and 55 °C bed temperature. The plate runs its normal startup flush and parking sequence. Native settings cap all model deposition at 20 mm/s to protect the first strands over support. This increases print time. The brim is programmed at 15 mm/s; support itself can run faster.
