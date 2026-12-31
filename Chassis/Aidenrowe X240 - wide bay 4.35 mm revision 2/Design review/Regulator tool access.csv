@@ -1,0 +1,11 @@
+Mount X mm,Mount Y mm,Trial gauge,Intersected part and volume in cubic mm
+-0.604,26.396,M2 nominal shank,clear
+-0.604,26.396,4 mm across-flats hex nut,clear
+-0.604,26.396,Straight driver approach 4 mm,{'Canopy': 75.3444}
+-0.604,26.396,Straight driver approach 5 mm,{'Canopy': 117.7259}
+-0.604,26.396,Nut entry from below before disassembly,"{'Front_Right_Arm': 61.683, 'bottom': 110.4262, 'Back_Left_Arm': 44.721, 'Front_Left_Arm': 134.163, 'Back_Right_Arm': 20.561}"
+12.604,39.604,M2 nominal shank,clear
+12.604,39.604,4 mm across-flats hex nut,clear
+12.604,39.604,Straight driver approach 4 mm,"{'Camera_protector_5_degree_noches': 18.3279, 'Canopy': 116.492}"
+12.604,39.604,Straight driver approach 5 mm,"{'Camera_protector_5_degree_noches': 35.8344, 'Canopy': 174.918}"
+12.604,39.604,Nut entry from below before disassembly,{'Camera_protector_5_degree_noches': 132.4612}
