@@ -1,0 +1,277 @@
+guard,other reference,gap_mm,measurement,intersection_mm3
+Back_Left_guard,Front_Right_Arm,11.873,AABB lower bound,0.0
+Back_Left_guard,bottom,11.1,AABB lower bound,0.0
+Back_Left_guard,Back_Left_Arm,0.1772,surface,0.0
+Back_Left_guard,antenna_adaptor,10.0,>=10 mm search cap,0.0
+Back_Left_guard,Camera_protector_5_degree_noches,38.773,AABB lower bound,0.0
+Back_Left_guard,Front_Left_Arm,10.0,>=10 mm search cap,0.0
+Back_Left_guard,Battery_saddle,13.0,AABB lower bound,0.0
+Back_Left_guard,ESC_or_Wire_Protector,33.0011,AABB lower bound,0.0
+Back_Left_guard,Canopy,10.0,>=10 mm search cap,0.0
+Back_Left_guard,ESC_Wire_Protector_reversed,10.0,>=10 mm search cap,0.0
+Back_Left_guard,Drone_Body,10.0,>=10 mm search cap,0.0
+Back_Left_guard,Back_Right_Arm,11.873,AABB lower bound,0.0
+Back_Left_guard,regulator_bounds,36.9661,AABB lower bound,0.0
+Back_Left_guard,speed_controller_bounds,10.0,>=10 mm search cap,0.0
+Back_Left_guard,receiver_bounds,17.273,AABB lower bound,0.0
+Back_Left_guard,antenna,18.088,AABB lower bound,0.0
+Back_Left_guard,USB_connector_bounds,25.5585,AABB lower bound,0.0
+Back_Left_guard,battery_gauge_bounds,17.1,AABB lower bound,0.0
+Back_Left_guard,optional_antenna_pilot_with_ties,34.2752,AABB lower bound,0.0
+Back_Left_guard,blade_sweep-85_-85,5.0976,surface,0.0
+Back_Left_guard,blade_sweep_plus2-85_-85,3.0975,surface,0.0
+Back_Left_guard,motor_body_envelope-85_-85,3.0713,surface,0.0
+Back_Left_guard,blade_sweep-85_+85,33.2705,AABB lower bound,0.0
+Back_Left_guard,blade_sweep_plus2-85_+85,31.2705,AABB lower bound,0.0
+Back_Left_guard,motor_body_envelope-85_+85,82.2724,AABB lower bound,0.0
+Back_Left_guard,blade_sweep+85_-85,33.2705,AABB lower bound,0.0
+Back_Left_guard,blade_sweep_plus2+85_-85,31.2705,AABB lower bound,0.0
+Back_Left_guard,motor_body_envelope+85_-85,82.2724,AABB lower bound,0.0
+Back_Left_guard,blade_sweep+85_+85,47.0516,AABB lower bound,0.0
+Back_Left_guard,blade_sweep_plus2+85_+85,44.2231,AABB lower bound,0.0
+Back_Left_guard,motor_body_envelope+85_+85,116.3507,AABB lower bound,0.0
+Back_Left_guard,Back_Left_lower_jaw,0.8,surface,0.0
+Back_Left_guard,Back_Right_guard,23.5459,AABB lower bound,0.0
+Back_Left_guard,Back_Right_lower_jaw,57.1317,AABB lower bound,0.0
+Back_Left_guard,Front_Left_guard,23.5459,AABB lower bound,0.0
+Back_Left_guard,Front_Left_lower_jaw,57.4197,AABB lower bound,0.0
+Back_Left_guard,Front_Right_guard,33.2989,AABB lower bound,0.0
+Back_Left_guard,Front_Right_lower_jaw,80.9964,AABB lower bound,0.0
+Back_Left_lower_jaw,Front_Right_Arm,46.8495,AABB lower bound,0.0
+Back_Left_lower_jaw,bottom,27.779,AABB lower bound,0.0
+Back_Left_lower_jaw,Back_Left_Arm,0.1772,surface,0.0
+Back_Left_lower_jaw,antenna_adaptor,41.5867,AABB lower bound,0.0
+Back_Left_lower_jaw,Camera_protector_5_degree_noches,77.3509,AABB lower bound,0.0
+Back_Left_lower_jaw,Front_Left_Arm,11.3531,AABB lower bound,0.0
+Back_Left_lower_jaw,Battery_saddle,49.2736,AABB lower bound,0.0
+Back_Left_lower_jaw,ESC_or_Wire_Protector,66.8552,AABB lower bound,0.0
+Back_Left_lower_jaw,Canopy,18.6128,AABB lower bound,0.0
+Back_Left_lower_jaw,ESC_Wire_Protector_reversed,10.0,>=10 mm search cap,0.0
+Back_Left_lower_jaw,Drone_Body,26.2561,AABB lower bound,0.0
+Back_Left_lower_jaw,Back_Right_Arm,45.4531,AABB lower bound,0.0
+Back_Left_lower_jaw,regulator_bounds,83.3801,AABB lower bound,0.0
+Back_Left_lower_jaw,speed_controller_bounds,38.739,AABB lower bound,0.0
+Back_Left_lower_jaw,receiver_bounds,56.6351,AABB lower bound,0.0
+Back_Left_lower_jaw,antenna,55.2707,AABB lower bound,0.0
+Back_Left_lower_jaw,USB_connector_bounds,77.4714,AABB lower bound,0.0
+Back_Left_lower_jaw,battery_gauge_bounds,59.0367,AABB lower bound,0.0
+Back_Left_lower_jaw,optional_antenna_pilot_with_ties,80.5076,AABB lower bound,0.0
+Back_Left_lower_jaw,blade_sweep-85_-85,26.0,AABB lower bound,0.0
+Back_Left_lower_jaw,blade_sweep_plus2-85_-85,24.0,AABB lower bound,0.0
+Back_Left_lower_jaw,motor_body_envelope-85_-85,10.0,>=10 mm search cap,0.0
+Back_Left_lower_jaw,blade_sweep-85_+85,70.0715,AABB lower bound,0.0
+Back_Left_lower_jaw,blade_sweep_plus2-85_+85,67.5766,AABB lower bound,0.0
+Back_Left_lower_jaw,motor_body_envelope-85_+85,115.8888,AABB lower bound,0.0
+Back_Left_lower_jaw,blade_sweep+85_-85,71.7288,AABB lower bound,0.0
+Back_Left_lower_jaw,blade_sweep_plus2+85_-85,69.1491,AABB lower bound,0.0
+Back_Left_lower_jaw,motor_body_envelope+85_-85,116.1216,AABB lower bound,0.0
+Back_Left_lower_jaw,blade_sweep+85_+85,96.8454,AABB lower bound,0.0
+Back_Left_lower_jaw,blade_sweep_plus2+85_+85,93.6601,AABB lower bound,0.0
+Back_Left_lower_jaw,motor_body_envelope+85_+85,163.8659,AABB lower bound,0.0
+Back_Left_lower_jaw,Back_Right_guard,57.1317,AABB lower bound,0.0
+Back_Left_lower_jaw,Back_Right_lower_jaw,90.7062,AABB lower bound,0.0
+Back_Left_lower_jaw,Front_Left_guard,57.1261,AABB lower bound,0.0
+Back_Left_lower_jaw,Front_Left_lower_jaw,90.7062,AABB lower bound,0.0
+Back_Left_lower_jaw,Front_Right_guard,80.7885,AABB lower bound,0.0
+Back_Left_lower_jaw,Front_Right_lower_jaw,128.278,AABB lower bound,0.0
+Back_Right_guard,Front_Right_Arm,10.0,>=10 mm search cap,0.0
+Back_Right_guard,bottom,11.1,AABB lower bound,0.0
+Back_Right_guard,Back_Left_Arm,11.873,AABB lower bound,0.0
+Back_Right_guard,antenna_adaptor,10.0,>=10 mm search cap,0.0
+Back_Right_guard,Camera_protector_5_degree_noches,38.773,AABB lower bound,0.0
+Back_Right_guard,Front_Left_Arm,11.873,AABB lower bound,0.0
+Back_Right_guard,Battery_saddle,13.0,AABB lower bound,0.0
+Back_Right_guard,ESC_or_Wire_Protector,10.0,>=10 mm search cap,0.0
+Back_Right_guard,Canopy,10.0,>=10 mm search cap,0.0
+Back_Right_guard,ESC_Wire_Protector_reversed,33.0019,AABB lower bound,0.0
+Back_Right_guard,Drone_Body,10.0,>=10 mm search cap,0.0
+Back_Right_guard,Back_Right_Arm,0.1772,surface,0.0
+Back_Right_guard,regulator_bounds,35.883,AABB lower bound,0.0
+Back_Right_guard,speed_controller_bounds,10.0,>=10 mm search cap,0.0
+Back_Right_guard,receiver_bounds,10.0,>=10 mm search cap,0.0
+Back_Right_guard,antenna,10.0,>=10 mm search cap,0.0
+Back_Right_guard,USB_connector_bounds,10.0,>=10 mm search cap,0.0
+Back_Right_guard,battery_gauge_bounds,17.1,AABB lower bound,0.0
+Back_Right_guard,optional_antenna_pilot_with_ties,14.273,AABB lower bound,0.0
+Back_Right_guard,blade_sweep-85_-85,33.2705,AABB lower bound,0.0
+Back_Right_guard,blade_sweep_plus2-85_-85,31.2705,AABB lower bound,0.0
+Back_Right_guard,motor_body_envelope-85_-85,82.2724,AABB lower bound,0.0
+Back_Right_guard,blade_sweep-85_+85,47.0516,AABB lower bound,0.0
+Back_Right_guard,blade_sweep_plus2-85_+85,44.2231,AABB lower bound,0.0
+Back_Right_guard,motor_body_envelope-85_+85,116.3507,AABB lower bound,0.0
+Back_Right_guard,blade_sweep+85_-85,5.0976,surface,0.0
+Back_Right_guard,blade_sweep_plus2+85_-85,3.0975,surface,0.0
+Back_Right_guard,motor_body_envelope+85_-85,3.0713,surface,0.0
+Back_Right_guard,blade_sweep+85_+85,33.2705,AABB lower bound,0.0
+Back_Right_guard,blade_sweep_plus2+85_+85,31.2705,AABB lower bound,0.0
+Back_Right_guard,motor_body_envelope+85_+85,82.2724,AABB lower bound,0.0
+Back_Right_guard,Back_Right_lower_jaw,0.8,surface,0.0
+Back_Right_guard,Front_Left_guard,33.2989,AABB lower bound,0.0
+Back_Right_guard,Front_Left_lower_jaw,80.9964,AABB lower bound,0.0
+Back_Right_guard,Front_Right_guard,23.5459,AABB lower bound,0.0
+Back_Right_guard,Front_Right_lower_jaw,57.4197,AABB lower bound,0.0
+Back_Right_lower_jaw,Front_Right_Arm,11.3531,AABB lower bound,0.0
+Back_Right_lower_jaw,bottom,27.779,AABB lower bound,0.0
+Back_Right_lower_jaw,Back_Left_Arm,45.4531,AABB lower bound,0.0
+Back_Right_lower_jaw,antenna_adaptor,41.5867,AABB lower bound,0.0
+Back_Right_lower_jaw,Camera_protector_5_degree_noches,77.3509,AABB lower bound,0.0
+Back_Right_lower_jaw,Front_Left_Arm,46.8495,AABB lower bound,0.0
+Back_Right_lower_jaw,Battery_saddle,49.2736,AABB lower bound,0.0
+Back_Right_lower_jaw,ESC_or_Wire_Protector,10.0,>=10 mm search cap,0.0
+Back_Right_lower_jaw,Canopy,18.6128,AABB lower bound,0.0
+Back_Right_lower_jaw,ESC_Wire_Protector_reversed,66.8557,AABB lower bound,0.0
+Back_Right_lower_jaw,Drone_Body,25.629,AABB lower bound,0.0
+Back_Right_lower_jaw,Back_Right_Arm,0.1772,surface,0.0
+Back_Right_lower_jaw,regulator_bounds,77.9559,AABB lower bound,0.0
+Back_Right_lower_jaw,speed_controller_bounds,38.739,AABB lower bound,0.0
+Back_Right_lower_jaw,receiver_bounds,38.1313,AABB lower bound,0.0
+Back_Right_lower_jaw,antenna,19.6278,AABB lower bound,0.0
+Back_Right_lower_jaw,USB_connector_bounds,56.9825,AABB lower bound,0.0
+Back_Right_lower_jaw,battery_gauge_bounds,59.0367,AABB lower bound,0.0
+Back_Right_lower_jaw,optional_antenna_pilot_with_ties,47.8531,AABB lower bound,0.0
+Back_Right_lower_jaw,blade_sweep-85_-85,71.7288,AABB lower bound,0.0
+Back_Right_lower_jaw,blade_sweep_plus2-85_-85,69.1491,AABB lower bound,0.0
+Back_Right_lower_jaw,motor_body_envelope-85_-85,116.1216,AABB lower bound,0.0
+Back_Right_lower_jaw,blade_sweep-85_+85,96.8454,AABB lower bound,0.0
+Back_Right_lower_jaw,blade_sweep_plus2-85_+85,93.6601,AABB lower bound,0.0
+Back_Right_lower_jaw,motor_body_envelope-85_+85,163.8659,AABB lower bound,0.0
+Back_Right_lower_jaw,blade_sweep+85_-85,26.0,AABB lower bound,0.0
+Back_Right_lower_jaw,blade_sweep_plus2+85_-85,24.0,AABB lower bound,0.0
+Back_Right_lower_jaw,motor_body_envelope+85_-85,10.0,>=10 mm search cap,0.0
+Back_Right_lower_jaw,blade_sweep+85_+85,70.0715,AABB lower bound,0.0
+Back_Right_lower_jaw,blade_sweep_plus2+85_+85,67.5766,AABB lower bound,0.0
+Back_Right_lower_jaw,motor_body_envelope+85_+85,115.8888,AABB lower bound,0.0
+Back_Right_lower_jaw,Front_Left_guard,80.7885,AABB lower bound,0.0
+Back_Right_lower_jaw,Front_Left_lower_jaw,128.278,AABB lower bound,0.0
+Back_Right_lower_jaw,Front_Right_guard,57.1261,AABB lower bound,0.0
+Back_Right_lower_jaw,Front_Right_lower_jaw,90.7062,AABB lower bound,0.0
+Front_Left_guard,Front_Right_Arm,11.873,AABB lower bound,0.0
+Front_Left_guard,bottom,10.0,>=10 mm search cap,0.0
+Front_Left_guard,Back_Left_Arm,10.0,>=10 mm search cap,0.0
+Front_Left_guard,antenna_adaptor,41.8106,AABB lower bound,0.0
+Front_Left_guard,Camera_protector_5_degree_noches,10.0,>=10 mm search cap,0.0
+Front_Left_guard,Front_Left_Arm,0.1772,surface,0.0
+Front_Left_guard,Battery_saddle,18.0,AABB lower bound,0.0
+Front_Left_guard,ESC_or_Wire_Protector,46.6688,AABB lower bound,0.0
+Front_Left_guard,Canopy,10.0,>=10 mm search cap,0.0
+Front_Left_guard,ESC_Wire_Protector_reversed,33.0015,AABB lower bound,0.0
+Front_Left_guard,Drone_Body,10.0,>=10 mm search cap,0.0
+Front_Left_guard,Back_Right_Arm,11.873,AABB lower bound,0.0
+Front_Left_guard,regulator_bounds,10.0,>=10 mm search cap,0.0
+Front_Left_guard,speed_controller_bounds,10.0,>=10 mm search cap,0.0
+Front_Left_guard,receiver_bounds,38.3796,AABB lower bound,0.0
+Front_Left_guard,antenna,18.088,AABB lower bound,0.0
+Front_Left_guard,USB_connector_bounds,25.5801,AABB lower bound,0.0
+Front_Left_guard,battery_gauge_bounds,22.1,AABB lower bound,0.0
+Front_Left_guard,optional_antenna_pilot_with_ties,31.162,AABB lower bound,0.0
+Front_Left_guard,blade_sweep-85_-85,33.2705,AABB lower bound,0.0
+Front_Left_guard,blade_sweep_plus2-85_-85,31.2705,AABB lower bound,0.0
+Front_Left_guard,motor_body_envelope-85_-85,82.2724,AABB lower bound,0.0
+Front_Left_guard,blade_sweep-85_+85,5.0976,surface,0.0
+Front_Left_guard,blade_sweep_plus2-85_+85,3.0975,surface,0.0
+Front_Left_guard,motor_body_envelope-85_+85,3.0713,surface,0.0
+Front_Left_guard,blade_sweep+85_-85,47.0516,AABB lower bound,0.0
+Front_Left_guard,blade_sweep_plus2+85_-85,44.2231,AABB lower bound,0.0
+Front_Left_guard,motor_body_envelope+85_-85,116.3507,AABB lower bound,0.0
+Front_Left_guard,blade_sweep+85_+85,33.2705,AABB lower bound,0.0
+Front_Left_guard,blade_sweep_plus2+85_+85,31.2705,AABB lower bound,0.0
+Front_Left_guard,motor_body_envelope+85_+85,82.2724,AABB lower bound,0.0
+Front_Left_guard,Front_Left_lower_jaw,0.8,surface,0.0
+Front_Left_guard,Front_Right_guard,23.5459,AABB lower bound,0.0
+Front_Left_guard,Front_Right_lower_jaw,57.1317,AABB lower bound,0.0
+Front_Left_lower_jaw,Front_Right_Arm,45.4531,AABB lower bound,0.0
+Front_Left_lower_jaw,bottom,26.757,AABB lower bound,0.0
+Front_Left_lower_jaw,Back_Left_Arm,11.3531,AABB lower bound,0.0
+Front_Left_lower_jaw,antenna_adaptor,87.4731,AABB lower bound,0.0
+Front_Left_lower_jaw,Camera_protector_5_degree_noches,27.3531,AABB lower bound,0.0
+Front_Left_lower_jaw,Front_Left_Arm,0.1772,surface,0.0
+Front_Left_lower_jaw,Battery_saddle,55.0006,AABB lower bound,0.0
+Front_Left_lower_jaw,ESC_or_Wire_Protector,94.804,AABB lower bound,0.0
+Front_Left_lower_jaw,Canopy,21.2235,AABB lower bound,0.0
+Front_Left_lower_jaw,ESC_Wire_Protector_reversed,67.4911,AABB lower bound,0.0
+Front_Left_lower_jaw,Drone_Body,27.9759,AABB lower bound,0.0
+Front_Left_lower_jaw,Back_Right_Arm,46.8495,AABB lower bound,0.0
+Front_Left_lower_jaw,regulator_bounds,48.416,AABB lower bound,0.0
+Front_Left_lower_jaw,speed_controller_bounds,42.8797,AABB lower bound,0.0
+Front_Left_lower_jaw,receiver_bounds,89.2664,AABB lower bound,0.0
+Front_Left_lower_jaw,antenna,60.9723,AABB lower bound,0.0
+Front_Left_lower_jaw,USB_connector_bounds,79.601,AABB lower bound,0.0
+Front_Left_lower_jaw,battery_gauge_bounds,64.6328,AABB lower bound,0.0
+Front_Left_lower_jaw,optional_antenna_pilot_with_ties,64.7508,AABB lower bound,0.0
+Front_Left_lower_jaw,blade_sweep-85_-85,73.6886,AABB lower bound,0.0
+Front_Left_lower_jaw,blade_sweep_plus2-85_-85,71.0394,AABB lower bound,0.0
+Front_Left_lower_jaw,motor_body_envelope-85_-85,116.5685,AABB lower bound,0.0
+Front_Left_lower_jaw,blade_sweep-85_+85,26.0,AABB lower bound,0.0
+Front_Left_lower_jaw,blade_sweep_plus2-85_+85,24.0,AABB lower bound,0.0
+Front_Left_lower_jaw,motor_body_envelope-85_+85,10.0,>=10 mm search cap,0.0
+Front_Left_lower_jaw,blade_sweep+85_-85,99.4939,AABB lower bound,0.0
+Front_Left_lower_jaw,blade_sweep_plus2+85_-85,96.1884,AABB lower bound,0.0
+Front_Left_lower_jaw,motor_body_envelope+85_-85,164.3473,AABB lower bound,0.0
+Front_Left_lower_jaw,blade_sweep+85_+85,71.7288,AABB lower bound,0.0
+Front_Left_lower_jaw,blade_sweep_plus2+85_+85,69.1491,AABB lower bound,0.0
+Front_Left_lower_jaw,motor_body_envelope+85_+85,116.1216,AABB lower bound,0.0
+Front_Left_lower_jaw,Front_Right_guard,57.1317,AABB lower bound,0.0
+Front_Left_lower_jaw,Front_Right_lower_jaw,90.7062,AABB lower bound,0.0
+Front_Right_guard,Front_Right_Arm,0.1772,surface,0.0
+Front_Right_guard,bottom,10.0,>=10 mm search cap,0.0
+Front_Right_guard,Back_Left_Arm,11.873,AABB lower bound,0.0
+Front_Right_guard,antenna_adaptor,41.8106,AABB lower bound,0.0
+Front_Right_guard,Camera_protector_5_degree_noches,10.0,>=10 mm search cap,0.0
+Front_Right_guard,Front_Left_Arm,11.873,AABB lower bound,0.0
+Front_Right_guard,Battery_saddle,18.0,AABB lower bound,0.0
+Front_Right_guard,ESC_or_Wire_Protector,32.9986,AABB lower bound,0.0
+Front_Right_guard,Canopy,10.0,>=10 mm search cap,0.0
+Front_Right_guard,ESC_Wire_Protector_reversed,46.6715,AABB lower bound,0.0
+Front_Right_guard,Drone_Body,10.0,>=10 mm search cap,0.0
+Front_Right_guard,Back_Right_Arm,10.0,>=10 mm search cap,0.0
+Front_Right_guard,regulator_bounds,10.0,>=10 mm search cap,0.0
+Front_Right_guard,speed_controller_bounds,10.0,>=10 mm search cap,0.0
+Front_Right_guard,receiver_bounds,34.273,AABB lower bound,0.0
+Front_Right_guard,antenna,10.0,>=10 mm search cap,0.0
+Front_Right_guard,USB_connector_bounds,10.0,>=10 mm search cap,0.0
+Front_Right_guard,battery_gauge_bounds,22.1,AABB lower bound,0.0
+Front_Right_guard,optional_antenna_pilot_with_ties,10.0,>=10 mm search cap,0.0
+Front_Right_guard,blade_sweep-85_-85,47.0516,AABB lower bound,0.0
+Front_Right_guard,blade_sweep_plus2-85_-85,44.2231,AABB lower bound,0.0
+Front_Right_guard,motor_body_envelope-85_-85,116.3507,AABB lower bound,0.0
+Front_Right_guard,blade_sweep-85_+85,33.2705,AABB lower bound,0.0
+Front_Right_guard,blade_sweep_plus2-85_+85,31.2705,AABB lower bound,0.0
+Front_Right_guard,motor_body_envelope-85_+85,82.2724,AABB lower bound,0.0
+Front_Right_guard,blade_sweep+85_-85,33.2705,AABB lower bound,0.0
+Front_Right_guard,blade_sweep_plus2+85_-85,31.2705,AABB lower bound,0.0
+Front_Right_guard,motor_body_envelope+85_-85,82.2724,AABB lower bound,0.0
+Front_Right_guard,blade_sweep+85_+85,5.0976,surface,0.0
+Front_Right_guard,blade_sweep_plus2+85_+85,3.0975,surface,0.0
+Front_Right_guard,motor_body_envelope+85_+85,3.0713,surface,0.0
+Front_Right_guard,Front_Right_lower_jaw,0.8,surface,0.0
+Front_Right_lower_jaw,Front_Right_Arm,0.1772,surface,0.0
+Front_Right_lower_jaw,bottom,26.757,AABB lower bound,0.0
+Front_Right_lower_jaw,Back_Left_Arm,46.8495,AABB lower bound,0.0
+Front_Right_lower_jaw,antenna_adaptor,87.4731,AABB lower bound,0.0
+Front_Right_lower_jaw,Camera_protector_5_degree_noches,27.3531,AABB lower bound,0.0
+Front_Right_lower_jaw,Front_Left_Arm,45.4531,AABB lower bound,0.0
+Front_Right_lower_jaw,Battery_saddle,55.0006,AABB lower bound,0.0
+Front_Right_lower_jaw,ESC_or_Wire_Protector,67.4887,AABB lower bound,0.0
+Front_Right_lower_jaw,Canopy,21.2235,AABB lower bound,0.0
+Front_Right_lower_jaw,ESC_Wire_Protector_reversed,94.8063,AABB lower bound,0.0
+Front_Right_lower_jaw,Drone_Body,27.3882,AABB lower bound,0.0
+Front_Right_lower_jaw,Back_Right_Arm,11.3531,AABB lower bound,0.0
+Front_Right_lower_jaw,regulator_bounds,38.3275,AABB lower bound,0.0
+Front_Right_lower_jaw,speed_controller_bounds,42.8797,AABB lower bound,0.0
+Front_Right_lower_jaw,receiver_bounds,78.835,AABB lower bound,0.0
+Front_Right_lower_jaw,antenna,32.3732,AABB lower bound,0.0
+Front_Right_lower_jaw,USB_connector_bounds,59.8457,AABB lower bound,0.0
+Front_Right_lower_jaw,battery_gauge_bounds,64.6328,AABB lower bound,0.0
+Front_Right_lower_jaw,optional_antenna_pilot_with_ties,10.0,>=10 mm search cap,0.0
+Front_Right_lower_jaw,blade_sweep-85_-85,99.4939,AABB lower bound,0.0
+Front_Right_lower_jaw,blade_sweep_plus2-85_-85,96.1884,AABB lower bound,0.0
+Front_Right_lower_jaw,motor_body_envelope-85_-85,164.3473,AABB lower bound,0.0
+Front_Right_lower_jaw,blade_sweep-85_+85,71.7288,AABB lower bound,0.0
+Front_Right_lower_jaw,blade_sweep_plus2-85_+85,69.1491,AABB lower bound,0.0
+Front_Right_lower_jaw,motor_body_envelope-85_+85,116.1216,AABB lower bound,0.0
+Front_Right_lower_jaw,blade_sweep+85_-85,73.6886,AABB lower bound,0.0
+Front_Right_lower_jaw,blade_sweep_plus2+85_-85,71.0394,AABB lower bound,0.0
+Front_Right_lower_jaw,motor_body_envelope+85_-85,116.5685,AABB lower bound,0.0
+Front_Right_lower_jaw,blade_sweep+85_+85,26.0,AABB lower bound,0.0
+Front_Right_lower_jaw,blade_sweep_plus2+85_+85,24.0,AABB lower bound,0.0
+Front_Right_lower_jaw,motor_body_envelope+85_+85,10.0,>=10 mm search cap,0.0
