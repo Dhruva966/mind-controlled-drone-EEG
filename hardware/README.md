@@ -23,7 +23,7 @@ A one-time local task is scheduled for January 2, 2027. Purchase is authorized s
 | [SkyRC B6neo balance charger, blue/red](https://www.amazon.com/dp/B0CCT2WGNS) | 1 | $42.99 | In cart. Charges/balances the four-cell flight battery. Check existing compatible wall adapter and battery connection before adding accessories. |
 | [UXELY plain FR4 (flame-retardant grade 4) glass-epoxy sheet, 300 × 170 × 1 mm](https://www.amazon.com/dp/B08P5QNQ1T) | 1 | $8.40 | In cart. Trial rigid spacers/reinforcement. Seller thermal-conductivity data is missing. Heat protection under motor load remains unverified. |
 
-Combined merchandise is $51.39 before tax. The last checked arrival estimate was January 2, which is earlier than the requested window.
+The charger and sheet total $51.39 before tax. Their last checked arrival estimate was January 2, earlier than the requested window. The January 2 task now also covers the three additions below, with duplicate checks and delivery January 4 or later required.
 
 ## Available or check makerspace first
 
@@ -68,3 +68,20 @@ Holder design is deferred until the hardware is selected and measured. Check gri
 ## Owned cables and remaining Pi accessories
 
 User confirmed both USB Type-A to Type-C and Type-A to Micro-USB cable types are owned. Check actual data operation and counts. A microSD card and suitable Pi power source are still needed. The Pi boot card should remain dedicated during use. A separate printer transfer card is convenient if one is missing. Purchases remain unsubmitted.
+
+
+## Pi accessories selected on December 31
+
+| Candidate | Quantity | Amazon quote before tax | Displayed arrival before final address review | Cart status |
+| --- | ---: | ---: | --- | --- |
+| [SanDisk High Endurance 32 GB microSDHC, SDSQQNR-032G-GN6IA](https://www.amazon.com/dp/B07P14QHB7) | 1 | $21.99 | January 5–7 | Addition unconfirmed, human verification blocked product review |
+| [Official Raspberry Pi 15W USB-C US black supply](https://www.amazon.com/dp/B07W8XHMJZ) | 1 | $15.45 | January 8–13 | Addition unconfirmed, human verification required |
+| [Ranger Nano 2.4 GHz ExpressLRS module-only](https://www.amazon.com/s?k=RadioMaster+Ranger+Nano+2.4GHz+ELRS+FCC) | 1 | $45.99 | January 7 | Exact FCC/US variant still needs verification. Addition unconfirmed. |
+
+Three additions total $83.43. Combined with charger and sheet, the quoted merchandise total is $134.82. Search estimates used the current Amazon destination and require checkout verification against UCLA Housing's published 90024 postal code.
+
+The January 2 local ordering task was expanded to cover these five items. It checks order history first because the user may place orders manually sooner. A human-verification or device-approval step can require user participation.
+
+Hypnos/Mallowmask's source register lists a FEITA 0–30 V, 0–5 A adjustable bench supply. The user permits reuse of the available inventory. Its setup must be checked before powering the Pi. The records do not identify a confirmed portable power bank or a fixed Pi-rated USB-C adapter. The official supply above supports wall-powered testing. Portable battery power remains a separate selection.
+
+The intended final controller runs its software locally on the Pi and uses ExpressLRS directly. Internet is needed for initial downloads or updates when applicable. Local joystick input and radio commands can operate without internet once configured.

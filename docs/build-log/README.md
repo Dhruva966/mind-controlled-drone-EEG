@@ -27,3 +27,7 @@ User confirmed Raspberry Pi 4 Model B and Xbox controller ownership. Updated the
 ## December 31 storage and cable inventory
 
 Recorded both cable types as user-owned and microSD storage and suitable Pi power as needed. Explained separate Pi boot storage and printer transfer use, and the need to verify laptop USB power under the shared peripheral load.
+
+## December 31 accessory selection and payment check
+
+Checked Hypnos power inventory and selected Pi storage, official wall supply and Ranger Nano listing candidates. Amazon verification blocked confirmation of the three additions. Expanded the January 2 ordering task with duplicate checks and the requested arrival window. Rechecked UCLA email and found the existing RaceDayQuads order confirmation with no subsequent decline/cancellation notice in that search. Merchant order acceptance is confirmed, while bank settlement was not inspected.

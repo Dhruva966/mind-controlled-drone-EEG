@@ -15,7 +15,7 @@ Xbox controller → USB data cable → Pi 4 → USB data cable → RadioMaster R
 | USB Type-A to Type-C data cable | 1 | Owned cable type. Pi host port to transmitter. Check length and data operation. |
 | Xbox USB data cable | 1 | Both connector types reported owned. Choose Type-C or Micro-B after checking controller. Two Type-C cables are needed if controller uses Type-C. |
 | Raspberry Pi 15W USB-C supply, US plug | 1 needed | Official output 5.1 V, 3 A. Bench power candidate. Shared USB load must be tested. |
-| microSD card with supported Raspberry Pi OS | 1 needed | Target 32 GB or larger. Dedicated Pi boot card. Exact ordering code open. |
+| SanDisk High Endurance 32 GB SDSQQNR-032G-GN6IA | 1 needed | Selected candidate, $21.99 Amazon quote. Dedicated Pi boot card. Cart addition unconfirmed. |
 | Portable power and mounting hardware | Selection pending | Check Pi, controller and transmitter draw together, then size battery and holder |
 
 [RadioMaster module](https://radiomasterrc.com/products/ranger-nano-2-4ghz-elrs-module) specifies the included antenna and 6–16.8 V external XT30 supply input. [Official Pi supply](https://www.raspberrypi.com/products/type-c-power-supply/) specifies 5.1 V and 3 A.
@@ -49,3 +49,5 @@ Print a removable Xbox/Pi attachment after component selection. Check grip, butt
 The Pi card stores the operating system and application data. Keep a separate printer card for convenient transport. Bambu P1S supports FAT32 (File Allocation Table 32) and recommends Class 10/U1 or faster. Other printers have their own capacity, filesystem and file-format limits. [Bambu guidance](https://wiki.bambulab.com/en/general/micro-sd-faq) and [Pi storage guidance](https://www.raspberrypi.com/documentation/computers/getting-started.html).
 
 A laptop can host the bridge directly if its software supports the operating system. If using it only to power the Pi, verify that its port supplies the required 5 V current with the controller and transmitter attached. A laptop USB connection alone does not establish that power budget. The official Pi supply is the bench reference. Portable battery power remains to be selected after measurements.
+
+December 31 procurement update. Official black US supply quoted $15.45 and Ranger Nano Amazon listing quoted $45.99. Exact transmitter FCC/US variant and USB power behavior require verification. All three additions to the existing Amazon cart are pending human verification. January 2 ordering task now covers all five accessories. Portable operation remains a goal; the selected official wall adapter alone does not provide untethered power.
