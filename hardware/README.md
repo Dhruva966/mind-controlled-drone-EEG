@@ -47,7 +47,7 @@ Dhruva authorizes use of the available Mallowmask parts without a separate-spare
 | --- | --- | --- |
 | RadioMaster Pocket and its two 18650 cells | On hold, excluded from the flight-hardware order | User prefers Xbox controller through a computer |
 | Separate ExpressLRS transmitter and computer bridge | Selection open | Verify electrical interface, firmware, power and stale-command handling together |
-| Raspberry Pi, storage and portable power | Portable ground computer, selection open | Choose model with a suitable USB host port, data cable and stable power. Check existing stock first. Include transmitter supply separately if needed. |
+| Raspberry Pi 4 Model B and Xbox controller | User confirmed owned December 31 | Reuse both. Xbox connector, existing storage and supply remain unconfirmed. |
 | Two battery straps and grip pad | On hold | Check existing stock, any included strap, slot width, wrap and buckle clearance |
 | Motor thermal spacers | Test candidate | Measure temperatures, bolt fit, load and propeller clearance before selecting final thickness |
 | 5 V regulator/power board | On hold | Load budget, input protection and thermal review. [Pololu D24V22F5](https://www.pololu.com/product/2858) remains a candidate. |
@@ -62,3 +62,5 @@ The user wants a future screw-fastened holder that combines the Xbox controller,
 Additional ground-side items to select are the Pi, storage if required, USB data cable, transmitter/interface hardware, antenna if omitted from the module package, and power for both Pi and transmitter. The exact Xbox controller model and its connector are unverified. A USB connector on a transmitter can serve flashing or configuration only, so computer command support must be checked before purchase.
 
 Holder design is deferred until the hardware is selected and measured. Check grip comfort, total mass, cable strain relief, trigger/button access, Pi cooling, antenna clearance and radio placement. Record the transmitter's supply requirements and retain the power cable mechanically.
+
+[Pi 4 transmitter prototype parts and latency test](ground-controller/README.md) records the selected candidate and its limits.

@@ -19,3 +19,7 @@ When parts arrive, record received quantities and variants, motor mounting dimen
 ## December 31 ground controller packaging
 
 Recorded the user’s portable controller concept and deferred its mechanical design. Added Pi storage, USB data cable and portable power to the remaining selection list. No ground-side hardware purchase or holder geometry change was made.
+
+## December 31 owned Pi and ground-link research
+
+User confirmed Raspberry Pi 4 Model B and Xbox controller ownership. Updated the existing holder task and recorded a Ranger Nano direct-USB prototype candidate, exact power/cable gaps, source links and a latency measurement plan. No hardware was ordered or physically tested.
