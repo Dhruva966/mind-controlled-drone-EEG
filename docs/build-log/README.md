@@ -35,3 +35,8 @@ Checked Hypnos power inventory and selected Pi storage, official wall supply and
 ## December 31 Pi power supply cart confirmation
 
 User completed Amazon verification. Added one official Pi supply and confirmed the cart summary increased from two items/$51.39 to three items/$66.84. A subsequent verification prompt blocked the remaining two additions. No Amazon purchase was submitted.
+
+
+## December 31 Anker and quantitative radio power research
+
+Verified Anker A1684 manual output of 5 V / 3 A. Found independent Ranger Nano module-only current measurements across six radio settings, distinguished 7.4 V measurements from calculated 5 V estimates, and compared corrected Ranger Micro and full-size Ranger samples. Excluded BetaFPV current comparisons because the author says those include the entire radio. Updated existing Todoist housing task to remain deferred and unscheduled. No hardware measurements, CAD edits, print preparation or new purchase occurred. Updated current power and cart status; complete-system verification is still open.

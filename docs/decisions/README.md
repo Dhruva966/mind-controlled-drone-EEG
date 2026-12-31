@@ -19,3 +19,8 @@ For each new decision, include the affected files or native design version, assu
 ## December 31 portable controller request
 
 Plan a removable holder fastened with screws to combine the existing Xbox controller, Raspberry Pi and transmitter. Use wired USB between Xbox and Pi. Holder dimensions, attachment points and screw lengths wait for exact hardware selection and a grip/access trial. The Pi-to-transmitter electrical interface and portable power remain open. The antenna is a separate connected radio component.
+
+
+## December 31 measured transmitter power evidence
+
+Retain Ranger Nano for a low-power prototype using owned Anker Zolo A1684, with fixed 25–100 mW radio output and vibration disabled initially. Defer housing design and printing. Third-party module-only measurements at 7.4 V support an estimated 0.43 A at 5 V for the 100 mW setting, while 1 W implies about 0.89 A before any extra allowance. These are equal-power calculations, not USB measurements or maximum ratings. Pi 4 allows 1.2 A total to USB accessories. Controller and total bank current remain unmeasured. See [power review](../../hardware/ground-controller/README.md#december-31-quantitative-power-review-supersedes-earlier-power-source-status). A test exceeding the limit or producing voltage dips/reset events changes the transmitter power arrangement. Wall adapter remains on hold.

@@ -87,3 +87,8 @@ Hypnos/Mallowmask's source register lists a FEITA 0–30 V, 0–5 A adjustable b
 The intended final controller runs its software locally on the Pi and uses ExpressLRS directly. Internet is needed for initial downloads or updates when applicable. Local joystick input and radio commands can operate without internet once configured.
 
 December 31 cart follow-up. Official Pi supply was added, bringing the three verified cart items to $66.84 before tax. A new Amazon verification prompt blocked the microSD card and transmitter additions. Those two remain pending.
+
+
+## December 31 superseding ground-power status
+
+User owns Anker Zolo A1684 (wired 5 V / 3 A), Xbox One and both previously recorded data-cable types. Wall adapter is on hold in Saved for Later; SanDisk microSD is confirmed in the active cart. Ranger Nano is still a candidate with cart addition unconfirmed. The four-item plan excluding the wall adapter totals $119.37 before tax if the transmitter remains $45.99; verified active cart is three items/$73.38. No Amazon purchase has been submitted. [Quantitative review](ground-controller/README.md#december-31-quantitative-power-review-supersedes-earlier-power-source-status) records actual third-party Nano current measurements and explicitly assumed 5 V estimates. Pi USB accessory limit is 1.2 A total. Initial fixed 25–100 mW operation is a test candidate; complete-system measurements are pending. Existing housing task remains deferred. Earlier five-item ordering and power-source statements above are historical and superseded.

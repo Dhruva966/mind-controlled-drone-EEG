@@ -1,6 +1,6 @@
 # Raspberry Pi 4 and Xbox ground controller
 
-The user owns a Raspberry Pi 4 Model B and Xbox controller. The holder task is deferred in Todoist. User confirmed USB Type-A to Type-C and Type-A to Micro-USB data cable types are owned. The exact Xbox connector and sufficient quantities still need checking. A microSD card and power supply are needed.
+The user owns a Raspberry Pi 4 Model B and Xbox controller. The holder task is deferred in Todoist. User confirmed USB Type-A to Type-C and Type-A to Micro-USB data cable types are owned. The exact Xbox connector and sufficient quantities still need checking. The user also owns an Anker Zolo A1684 power bank. Its wired 5 V / 3 A rating is verified; complete-system power testing is pending. A microSD card is needed.
 
 ## Selected prototype route
 
@@ -9,14 +9,14 @@ Xbox controller → USB data cable → Pi 4 → USB data cable → RadioMaster R
 | Item | Quantity | Selection and status |
 | --- | ---: | --- |
 | Raspberry Pi 4 Model B | 1 | Owned |
-| Xbox controller | 1 | Owned, connector to confirm |
+| Xbox One controller | 1 | Owned; use the owned USB Type-A to Micro-B data cable |
 | RadioMaster Ranger Nano 2.4 GHz ExpressLRS, FCC (Federal Communications Commission) variant | 1 | Prototype candidate. Buy module-only because receiver is already ordered. Manufacturer price checked $39.99 before shipping and tax. |
 | T antenna | 1 | Included with module, verify delivered package |
 | USB Type-A to Type-C data cable | 1 | Owned cable type. Pi host port to transmitter. Check length and data operation. |
 | Xbox USB data cable | 1 | Both connector types reported owned. Choose Type-C or Micro-B after checking controller. Two Type-C cables are needed if controller uses Type-C. |
-| Raspberry Pi 15W USB-C supply, US plug | 1 needed | Official output 5.1 V, 3 A. Bench power candidate. Shared USB load must be tested. |
-| SanDisk High Endurance 32 GB SDSQQNR-032G-GN6IA | 1 needed | Selected candidate, $21.99 Amazon quote. Dedicated Pi boot card. Cart addition unconfirmed. |
-| Portable power and mounting hardware | Selection pending | Check Pi, controller and transmitter draw together, then size battery and holder |
+| Raspberry Pi 15W USB-C supply, US plug | On hold | Moved to Saved for Later; reuse the owned Anker for initial testing. |
+| SanDisk High Endurance 32 GB SDSQQNR-032G-GN6IA | 1 needed | Selected candidate, $21.99 Amazon quote. Dedicated Pi boot card. Cart addition verified; no purchase submitted. |
+| Anker Zolo A1684 power bank | 1 owned | Manufacturer specifies wired 5 V / 3 A. Combined load untested. Housing deferred in Todoist. |
 
 [RadioMaster module](https://radiomasterrc.com/products/ranger-nano-2-4ghz-elrs-module) specifies the included antenna and 6–16.8 V external XT30 supply input. [Official Pi supply](https://www.raspberrypi.com/products/type-c-power-supply/) specifies 5.1 V and 3 A.
 
@@ -51,3 +51,29 @@ The Pi card stores the operating system and application data. Keep a separate pr
 A laptop can host the bridge directly if its software supports the operating system. If using it only to power the Pi, verify that its port supplies the required 5 V current with the controller and transmitter attached. A laptop USB connection alone does not establish that power budget. The official Pi supply is the bench reference. Portable battery power remains to be selected after measurements.
 
 December 31 procurement update. Official black US supply quoted $15.45 and Ranger Nano Amazon listing quoted $45.99. Exact transmitter FCC/US variant and USB power behavior require verification. All three additions to the existing Amazon cart are pending human verification. January 2 ordering task now covers all five accessories. Portable operation remains a goal; the selected official wall adapter alone does not provide untethered power.
+
+
+## December 31 quantitative power review (supersedes earlier power-source status)
+
+The owned Anker Zolo A1684 supplies 5 V / 3 A through USB-C, or 15 W at that voltage, per [manual page 3](https://salesforce-knowledge-download.s3.us-west-2.amazonaws.com/000021256/en_US/000021256.pdf). Do not use its advertised higher-voltage 30 W rating as the Pi's available power. Keep wireless phone charging off in the prototype. Official wall supply is on hold. SanDisk card is verified in the cart; transmitter cart addition remains unconfirmed. Existing housing task is deferred without a date; do not design or print it yet.
+
+[Pi hardware documentation](https://www.raspberrypi.com/documentation/computers/raspberry-pi.html) specifies 1.2 A total for USB peripherals on Pi 4. The Pi itself shares the bank's total 3 A input allowance but does not consume that peripheral-only 1.2 A allowance.
+
+[Oscar Liang's Ranger review, Output Power Testing](https://oscarliang.com/radiomaster-ranger-micro-nano-expresslrs-module/) reports the following module-only Nano measurements at 7.4 V. These are one review sample, not manufacturer maximum ratings, USB measurements or measurements of our hardware.
+
+| Radio setting (mW) | Measured input at 7.4 V (A) | Calculated input (W) | Equal-power estimate at 5 V (A) | Planning estimate with 25% added allowance (A) |
+| ---: | ---: | ---: | ---: | ---: |
+| 25 | 0.22 | 1.628 | 0.326 | 0.407 |
+| 50 | 0.25 | 1.850 | 0.370 | 0.463 |
+| 100 | 0.29 | 2.146 | 0.429 | 0.537 |
+| 250 | 0.44 | 3.256 | 0.651 | 0.814 |
+| 500 | 0.53 | 3.922 | 0.784 | 0.981 |
+| 1000 | 0.60 | 4.440 | 0.888 | 1.110 |
+
+Calculations: P = 7.4 * measured I; estimated USB I = P / 5. The 25% addition is an arbitrary engineering planning allowance, not measured regulator efficiency, a statistical confidence interval or a guaranteed upper bound. Different power paths, firmware, packet rates, fan states, temperature and startup peaks can change USB draw. At 100 mW, that planning estimate leaves 1.2 - 0.537 = 0.663 A for the controller and any other USB devices; at 1 W it leaves only 0.090 A. Controller demand remains unmeasured. Total bank load must also be measured.
+
+For comparison, the same review's corrected production Ranger Micro sample measured 0.27 A at the 100 mW setting and 0.44 A at 1 W, versus full-size Ranger 0.30 A and 0.60 A (all at 7.4 V). Do not use the initial Micro sample, identified as anomalous by the reviewer. BetaFPV review current figures include the entire radio handset according to the author's comment and are excluded from module-only comparisons.
+
+Decision: retain Nano as prototype candidate; start at fixed 25–100 mW, vibration disabled. Do not allow automatic power increases above the validated setting. Numerical evidence supports a low-power trial; high-power Pi USB operation is not approved. No defensible probability of success or manufacturer absolute maximum input current was found. The manufacturer [Nano manual](https://cdn.shopify.com/s/files/1/0609/8324/7079/files/Ranger_Nano.pdf?v=1736846376) specifies 6–16.8 V for XT30; this does not authorize applying higher voltage to USB.
+
+Verify on the actual setup with antenna attached and propellers removed: measure USB current for controller and transmitter individually and combined, bank input current and voltage at Pi under startup, radio, fan and controller loads, low-voltage flags and USB resets, and correct receiver channel delivery. Validate at reduced bank charge too. Sustained readings alone do not establish startup/transient margin. Any separate transmitter supply requires power-path/backfeed review first.
