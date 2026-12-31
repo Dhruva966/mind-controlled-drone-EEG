@@ -75,7 +75,7 @@ User confirmed both USB Type-A to Type-C and Type-A to Micro-USB cable types are
 | Candidate | Quantity | Amazon quote before tax | Displayed arrival before final address review | Cart status |
 | --- | ---: | ---: | --- | --- |
 | [SanDisk High Endurance 32 GB microSDHC, SDSQQNR-032G-GN6IA](https://www.amazon.com/dp/B07P14QHB7) | 1 | $21.99 | January 5–7 | Addition unconfirmed, human verification blocked product review |
-| [Official Raspberry Pi 15W USB-C US black supply](https://www.amazon.com/dp/B07W8XHMJZ) | 1 | $15.45 | January 8–13 | Addition unconfirmed, human verification required |
+| [Official Raspberry Pi 15W USB-C US black supply](https://www.amazon.com/dp/B07W8XHMJZ) | 1 | $15.45 | January 8–13 | Added to cart and verified by the updated cart summary |
 | [Ranger Nano 2.4 GHz ExpressLRS module-only](https://www.amazon.com/s?k=RadioMaster+Ranger+Nano+2.4GHz+ELRS+FCC) | 1 | $45.99 | January 7 | Exact FCC/US variant still needs verification. Addition unconfirmed. |
 
 Three additions total $83.43. Combined with charger and sheet, the quoted merchandise total is $134.82. Search estimates used the current Amazon destination and require checkout verification against UCLA Housing's published 90024 postal code.
@@ -85,3 +85,5 @@ The January 2 local ordering task was expanded to cover these five items. It che
 Hypnos/Mallowmask's source register lists a FEITA 0–30 V, 0–5 A adjustable bench supply. The user permits reuse of the available inventory. Its setup must be checked before powering the Pi. The records do not identify a confirmed portable power bank or a fixed Pi-rated USB-C adapter. The official supply above supports wall-powered testing. Portable battery power remains a separate selection.
 
 The intended final controller runs its software locally on the Pi and uses ExpressLRS directly. Internet is needed for initial downloads or updates when applicable. Local joystick input and radio commands can operate without internet once configured.
+
+December 31 cart follow-up. Official Pi supply was added, bringing the three verified cart items to $66.84 before tax. A new Amazon verification prompt blocked the microSD card and transmitter additions. Those two remain pending.
