@@ -1,0 +1,17 @@
+# Design decisions
+
+Record each decision with its date, status, reason, evidence and the test that could change it. Add a dated superseding entry when a choice changes.
+
+| Date | Decision and status | Reason and evidence | Open verification |
+| --- | --- | --- | --- |
+| 2026-12-30 | Adapt Aidenrowe X240, current widened-bay revision 2 | Separate arms, canopy and battery saddle retain an existing designer's frame. [Current frame record](../../Chassis/Aidenrowe%20X240%20-%20wide%20bay%204.35%20mm%20revision%202/README.md) | Fit delivered components, inspect print quality and run structural/thermal checks |
+| 2026-12-30 | Use PLA (polylactic acid) printed structure with metal fasteners | User's available material and makerspace access | Printed strength, creep, vibration and impact remain unverified |
+| 2026-12-30 | Use #8-32 VEX structural hardware | User has this hardware. Current revision uses 4.35 mm design holes. Earlier 4.60 mm fit study is historical. | Actual clearance coupon, engagement and nut retention |
+| 2026-12-31 | Keep both propeller four-packs and choose pink | User wants one complete spare set. Black variant was unavailable. | Inspect fit and damage after receipt |
+| 2026-12-31 | Hold Pocket and loose cells, pursue Xbox/computer control | User wants to reuse the Xbox controller and later use a Raspberry Pi as a portable bridge | Separate transmitter interface, power, latency, arming and lost-input behavior |
+| 2026-12-31 | Trial 1 mm plain glass-epoxy material | Rigid spacer candidate for comparison with direct motor mounting | Missing seller thermal data. Measure motor base and PLA temperatures under load. Hardware can conduct heat around a spacer. |
+| 2026-12-31 | Hold custom board fabrication and loose component orders | Board schematic is unwired and routing incomplete | Review electrical rules, board layout, power, firmware and mechanical interface |
+| 2026-12-31 | Check Samueli hardware before buying fasteners | User has makerspace access. Published equipment page gives no specific consumable inventory. | Confirm actual thread, length, stock and access terms |
+| 2026-12-31 | Keep existing order without extra threshold purchases | User explicitly declined adding spares solely for shipping | Support review of conflicting banner and $20.68 shipping charge |
+
+For each new decision, include the affected files or native design version, assumptions, alternatives considered and why the selected option fits the requirements. If an assumption fails, link the resulting change and tests.

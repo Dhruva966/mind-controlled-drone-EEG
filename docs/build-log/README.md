@@ -1,0 +1,17 @@
+# Build log
+
+## December 31, 2026
+
+Purchased four Flash Hobby motors, one Hummingbird speed controller, one RadioMaster receiver, one four-cell pack and two pink propeller four-packs. Paid $254.30 including shipping and estimated tax. Receipt and delivery are pending. The user sent support the order confirmation to investigate the shipping charge.
+
+Verified the Amazon cart contains one B6neo charger and one plain 1 mm glass-epoxy sheet. A January 2 local automation is set to attempt the authorized purchase after checking duplicates, delivery timing, prices and payment. Purchase confirmation is still pending.
+
+Created the hardware register, decision log and software index using the saved Hypnos documentation as a structural reference. The live historical Hypnos file request returned 404 during this session. Imported an unchanged dated snapshot of the existing KiCad source for versioned review.
+
+No physical motor temperature, thrust, crash or flight test result was collected in this session. Existing [mechanical review files](../../Chassis/Aidenrowe%20X240%20-%20wide%20bay%204.35%20mm%20revision%202/Design%20review/) describe digital checks and their limitations. [Portfolio](../../Portfolio/README.md) links pilot print files.
+
+## Add a build session
+
+Record date, objective, source revision, changes, test setup, raw evidence paths, observations, outcome and next unresolved check. Identify the actual assembled unit and any substituted parts. Preserve unsuccessful results so later revisions can explain what changed.
+
+When parts arrive, record received quantities and variants, motor mounting dimensions, supplied screw lengths, board/harness pin labels, battery condition and fit. Link redacted measurement photos. Keep invoices, address labels and payment screenshots private.
