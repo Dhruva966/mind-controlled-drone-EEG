@@ -64,3 +64,7 @@ Additional ground-side items to select are the Pi, storage if required, USB data
 Holder design is deferred until the hardware is selected and measured. Check grip comfort, total mass, cable strain relief, trigger/button access, Pi cooling, antenna clearance and radio placement. Record the transmitter's supply requirements and retain the power cable mechanically.
 
 [Pi 4 transmitter prototype parts and latency test](ground-controller/README.md) records the selected candidate and its limits.
+
+## Owned cables and remaining Pi accessories
+
+User confirmed both USB Type-A to Type-C and Type-A to Micro-USB cable types are owned. Check actual data operation and counts. A microSD card and suitable Pi power source are still needed. The Pi boot card should remain dedicated during use. A separate printer transfer card is convenient if one is missing. Purchases remain unsubmitted.

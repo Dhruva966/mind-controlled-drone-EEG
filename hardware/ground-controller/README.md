@@ -1,6 +1,6 @@
 # Raspberry Pi 4 and Xbox ground controller
 
-The user owns a Raspberry Pi 4 Model B and Xbox controller. The holder task is deferred in Todoist. Exact Xbox model, data connector, existing microSD storage and supply remain open.
+The user owns a Raspberry Pi 4 Model B and Xbox controller. The holder task is deferred in Todoist. User confirmed USB Type-A to Type-C and Type-A to Micro-USB data cable types are owned. The exact Xbox connector and sufficient quantities still need checking. A microSD card and power supply are needed.
 
 ## Selected prototype route
 
@@ -12,10 +12,10 @@ Xbox controller → USB data cable → Pi 4 → USB data cable → RadioMaster R
 | Xbox controller | 1 | Owned, connector to confirm |
 | RadioMaster Ranger Nano 2.4 GHz ExpressLRS, FCC (Federal Communications Commission) variant | 1 | Prototype candidate. Buy module-only because receiver is already ordered. Manufacturer price checked $39.99 before shipping and tax. |
 | T antenna | 1 | Included with module, verify delivered package |
-| USB Type-A to Type-C data cable | 1 | Pi host port to transmitter. Choose short flexible cable for holder. |
-| Xbox USB data cable | 1 | USB Type-A to Type-C for Series controller, or Type-A to Micro-B for Xbox One. Confirm exact owned controller first. |
-| Raspberry Pi 15W USB-C supply, US plug | 1 if missing | Official output 5.1 V, 3 A. Bench power candidate. Shared USB load must be tested. |
-| microSD card with supported Raspberry Pi OS | 1 if missing | Check existing stock. Model and capacity unselected. |
+| USB Type-A to Type-C data cable | 1 | Owned cable type. Pi host port to transmitter. Check length and data operation. |
+| Xbox USB data cable | 1 | Both connector types reported owned. Choose Type-C or Micro-B after checking controller. Two Type-C cables are needed if controller uses Type-C. |
+| Raspberry Pi 15W USB-C supply, US plug | 1 needed | Official output 5.1 V, 3 A. Bench power candidate. Shared USB load must be tested. |
+| microSD card with supported Raspberry Pi OS | 1 needed | Target 32 GB or larger. Dedicated Pi boot card. Exact ordering code open. |
 | Portable power and mounting hardware | Selection pending | Check Pi, controller and transmitter draw together, then size battery and holder |
 
 [RadioMaster module](https://radiomasterrc.com/products/ranger-nano-2-4ghz-elrs-module) specifies the included antenna and 6–16.8 V external XT30 supply input. [Official Pi supply](https://www.raspberrypi.com/products/type-c-power-supply/) specifies 5.1 V and 3 A.
@@ -43,3 +43,9 @@ Measure physical input to receiver output using a common-timebase logic analyzer
 ## Later enclosure
 
 Print a removable Xbox/Pi attachment after component selection. Check grip, buttons/triggers, USB ports, cable bends, mass, Pi cooling, transmitter cooling and antenna clearance. The task was updated with the owned Pi 4 model.
+
+## Storage and laptop power
+
+The Pi card stores the operating system and application data. Keep a separate printer card for convenient transport. Bambu P1S supports FAT32 (File Allocation Table 32) and recommends Class 10/U1 or faster. Other printers have their own capacity, filesystem and file-format limits. [Bambu guidance](https://wiki.bambulab.com/en/general/micro-sd-faq) and [Pi storage guidance](https://www.raspberrypi.com/documentation/computers/getting-started.html).
+
+A laptop can host the bridge directly if its software supports the operating system. If using it only to power the Pi, verify that its port supplies the required 5 V current with the controller and transmitter attached. A laptop USB connection alone does not establish that power budget. The official Pi supply is the bench reference. Portable battery power remains to be selected after measurements.

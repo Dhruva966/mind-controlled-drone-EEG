@@ -23,3 +23,7 @@ Recorded the user’s portable controller concept and deferred its mechanical de
 ## December 31 owned Pi and ground-link research
 
 User confirmed Raspberry Pi 4 Model B and Xbox controller ownership. Updated the existing holder task and recorded a Ranger Nano direct-USB prototype candidate, exact power/cable gaps, source links and a latency measurement plan. No hardware was ordered or physically tested.
+
+## December 31 storage and cable inventory
+
+Recorded both cable types as user-owned and microSD storage and suitable Pi power as needed. Explained separate Pi boot storage and printer transfer use, and the need to verify laptop USB power under the shared peripheral load.
