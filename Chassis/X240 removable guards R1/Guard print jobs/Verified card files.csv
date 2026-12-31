@@ -1,0 +1,4 @@
+Printer file,Estimated duration,Filament with print aids (g),Layers,Archive SHA-256,Printer instructions SHA-256
+13 - Upper propeller guard x1.gcode.3mf,4h 14m 59s,34.29,171,df43c23af70620236814bcaa00f736945b56110c010f8de0303395d8875815ba,252fff20560c2514dae6e2335f3b5bf37c14675b2952d4729c5f1eea0c086956
+14 - Lower clamp jaws x4.gcode.3mf,2h 31m 27s,15.13,52,56f1e1f33ea4e0b4be536c5ce14825c35c3d9dc122308a07aecdd673fdf9e287,2c8e9590663bc025914b3f870d88f1de8e26185a0e1bf78434d275ad7d440de9
+15 - Lower clamp jaw x1.gcode.3mf,43m 14s,3.85,52,b2d1af806adfc5d17c2639b75dc603c86063b8a8982f42ec58bb01368ea91f18,f84cb992c75d733f7493d88cc86bcb1e363521dc701a8e12e3cf091a225670de

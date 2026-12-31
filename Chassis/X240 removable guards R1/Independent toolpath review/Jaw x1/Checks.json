@@ -1,0 +1,80 @@
+{
+  "job": "jaw1.gcode.3mf",
+  "sha256": "b2d1af806adfc5d17c2639b75dc603c86063b8a8982f42ec58bb01368ea91f18",
+  "gcode_sha": "f84cb992c75d733f7493d88cc86bcb1e363521dc701a8e12e3cf091a225670de",
+  "printer": [
+    "; printer_model = Bambu Lab P1S"
+  ],
+  "time": [],
+  "layers": 52,
+  "blank": [],
+  "z_error": 0,
+  "bounds": [
+    100.78,
+    81.3,
+    155.22,
+    170.7
+  ],
+  "bed_edge": 81.3,
+  "purge_conflict": 0,
+  "positive_feed": true,
+  "features": {
+    "Brim": 6681,
+    "Outer wall": 4008,
+    "Inner wall": 10727,
+    "Bottom surface": 106,
+    "Gap infill": 980,
+    "Internal solid infill": 1776,
+    "Sparse infill": 929,
+    "Floating vertical shell": 441,
+    "Bridge": 344,
+    "Top surface": 228,
+    "Overhang wall": 20
+  },
+  "temps": {
+    "M104": [
+      0,
+      75,
+      140,
+      220
+    ],
+    "M140": [
+      0,
+      55
+    ],
+    "M190": [
+      55
+    ],
+    "M109": [
+      140,
+      200,
+      220,
+      250
+    ]
+  },
+  "support_contacts": [],
+  "bridge_max": [
+    12.511686274509795,
+    7.4,
+    "(False, False)"
+  ],
+  "roots": [
+    [
+      "model",
+      1,
+      163.51,
+      true,
+      0.0
+    ],
+    [
+      "model",
+      2,
+      163.12,
+      true,
+      0.0
+    ]
+  ],
+  "detached_brim_area": 0.0,
+  "outside15pct": 0.0,
+  "brim_area": 3643.9
+}

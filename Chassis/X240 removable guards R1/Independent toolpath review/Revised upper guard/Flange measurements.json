@@ -1,0 +1,23 @@
+{
+  "registration_yx_mm": [
+    0.0,
+    0.0
+  ],
+  "sha256": "df43c23af70620236814bcaa00f736945b56110c010f8de0303395d8875815ba",
+  "old_sha": "a0d4d6db6b39adc204650c8cdb2c6bfc35fae122709cee15e02cfa66632317d3",
+  "band_15_coverage_pct": 100.0,
+  "external_missing_band_mm2": 0.0,
+  "min_extension_prior_foot_mm": 17.89,
+  "location_min_ext_xy": [
+    80.1,
+    181.1
+  ],
+  "first_sheet_components_mm2": [
+    16644.95
+  ],
+  "count_sheets_over_05mm2": 1,
+  "z2_max_gap_to_layer1_mm": 0.1414213562373095,
+  "z2_support_max_gap_mm": 0.1414213562373095,
+  "new_support2_mm2": 360.63,
+  "min_z2_to_sheetedge": 17.854971296532515
+}

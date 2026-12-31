@@ -1,0 +1,319 @@
+{
+  "job": "Upper guard R1.gcode.3mf",
+  "sha256": "df43c23af70620236814bcaa00f736945b56110c010f8de0303395d8875815ba",
+  "gcode_sha": "252fff20560c2514dae6e2335f3b5bf37c14675b2952d4729c5f1eea0c086956",
+  "printer": [
+    "; printer_model = Bambu Lab P1S"
+  ],
+  "time": [],
+  "layers": 171,
+  "blank": [],
+  "z_error": 0,
+  "bounds": [
+    37.14,
+    34.43,
+    219.46,
+    216.86
+  ],
+  "bed_edge": 34.43,
+  "purge_conflict": 0,
+  "positive_feed": true,
+  "features": {
+    "Outer wall": 35112,
+    "Bottom surface": 1185,
+    "Support": 20877,
+    "Inner wall": 71605,
+    "Gap infill": 11468,
+    "Support transition": 1596,
+    "Support interface": 3164,
+    "Overhang wall": 6320,
+    "Internal solid infill": 7680,
+    "Top surface": 1836,
+    "Bridge": 1983,
+    "Sparse infill": 9220,
+    "Floating vertical shell": 1365
+  },
+  "temps": {
+    "M104": [
+      0,
+      75,
+      140,
+      220
+    ],
+    "M140": [
+      0,
+      55
+    ],
+    "M190": [
+      55
+    ],
+    "M109": [
+      140,
+      200,
+      220,
+      250
+    ]
+  },
+  "support_contacts": [
+    [
+      7.2,
+      74,
+      10.0,
+      11.0,
+      [
+        "Inner wall",
+        "Outer wall",
+        "Overhang wall"
+      ]
+    ],
+    [
+      14.8,
+      265,
+      10.0,
+      25.0,
+      [
+        "Bridge",
+        "Inner wall",
+        "Outer wall",
+        "Overhang wall"
+      ]
+    ],
+    [
+      15.0,
+      363,
+      10.0,
+      25.0,
+      [
+        "Bridge",
+        "Inner wall",
+        "Outer wall",
+        "Overhang wall"
+      ]
+    ],
+    [
+      15.2,
+      363,
+      10.0,
+      25.0,
+      [
+        "Bridge",
+        "Inner wall",
+        "Overhang wall"
+      ]
+    ],
+    [
+      15.4,
+      372,
+      10.0,
+      25.0,
+      [
+        "Bridge",
+        "Inner wall",
+        "Outer wall",
+        "Overhang wall"
+      ]
+    ],
+    [
+      15.6,
+      365,
+      10.0,
+      25.0,
+      [
+        "Bridge",
+        "Inner wall",
+        "Outer wall",
+        "Overhang wall"
+      ]
+    ],
+    [
+      15.8,
+      368,
+      10.0,
+      25.0,
+      [
+        "Bridge",
+        "Inner wall",
+        "Outer wall",
+        "Overhang wall"
+      ]
+    ],
+    [
+      16.0,
+      372,
+      10.0,
+      25.0,
+      [
+        "Bridge",
+        "Inner wall",
+        "Outer wall",
+        "Overhang wall"
+      ]
+    ],
+    [
+      16.2,
+      372,
+      10.0,
+      25.0,
+      [
+        "Bridge",
+        "Inner wall",
+        "Overhang wall"
+      ]
+    ],
+    [
+      16.4,
+      369,
+      10.0,
+      25.0,
+      [
+        "Bridge",
+        "Inner wall",
+        "Outer wall",
+        "Overhang wall"
+      ]
+    ],
+    [
+      16.6,
+      382,
+      10.0,
+      25.0,
+      [
+        "Bridge",
+        "Inner wall",
+        "Overhang wall"
+      ]
+    ],
+    [
+      16.8,
+      376,
+      10.0,
+      25.0,
+      [
+        "Bridge",
+        "Inner wall",
+        "Outer wall",
+        "Overhang wall"
+      ]
+    ],
+    [
+      17.0,
+      361,
+      10.0,
+      25.0,
+      [
+        "Bridge",
+        "Inner wall",
+        "Outer wall",
+        "Overhang wall"
+      ]
+    ],
+    [
+      17.2,
+      388,
+      10.0,
+      25.0,
+      [
+        "Bridge",
+        "Inner wall",
+        "Outer wall",
+        "Overhang wall"
+      ]
+    ],
+    [
+      17.4,
+      373,
+      10.0,
+      25.0,
+      [
+        "Bridge",
+        "Inner wall",
+        "Overhang wall"
+      ]
+    ],
+    [
+      17.6,
+      371,
+      10.0,
+      25.0,
+      [
+        "Bridge",
+        "Inner wall",
+        "Outer wall",
+        "Overhang wall"
+      ]
+    ],
+    [
+      17.8,
+      377,
+      10.0,
+      25.0,
+      [
+        "Bridge",
+        "Inner wall",
+        "Outer wall",
+        "Overhang wall"
+      ]
+    ],
+    [
+      18.0,
+      260,
+      10.0,
+      25.0,
+      [
+        "Bridge",
+        "Inner wall",
+        "Outer wall",
+        "Overhang wall"
+      ]
+    ],
+    [
+      19.8,
+      62,
+      20.0,
+      25.0,
+      [
+        "Bridge",
+        "Inner wall",
+        "Outer wall",
+        "Overhang wall"
+      ]
+    ],
+    [
+      25.0,
+      2,
+      10.0,
+      10.0,
+      [
+        "Outer wall"
+      ]
+    ],
+    [
+      30.6,
+      846,
+      10.0,
+      25.0,
+      [
+        "Bridge",
+        "Gap infill",
+        "Overhang wall"
+      ]
+    ]
+  ],
+  "bridge_max": [
+    3.3086218846387094,
+    21.8,
+    "(False, False)"
+  ],
+  "roots": [
+    [
+      "model",
+      1,
+      19323.57,
+      false,
+      null
+    ]
+  ],
+  "detached_brim_area": 0.0,
+  "outside15pct": 100.0,
+  "brim_area": 0.0
+}
