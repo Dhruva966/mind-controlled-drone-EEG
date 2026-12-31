@@ -1,11 +1,11 @@
 {
-  "job": "Upper guard R1.gcode.3mf",
+  "job": "13 - Upper propeller guard x1.gcode.3mf",
   "sha256": "df43c23af70620236814bcaa00f736945b56110c010f8de0303395d8875815ba",
   "gcode_sha": "252fff20560c2514dae6e2335f3b5bf37c14675b2952d4729c5f1eea0c086956",
   "printer": [
     "; printer_model = Bambu Lab P1S"
   ],
-  "time": [],
+  "time": "; model printing time: 4h 7m 57s; total estimated time: 4h 14m 59s",
   "layers": 171,
   "blank": [],
   "z_error": 0,
@@ -304,16 +304,6 @@
     21.8,
     "(False, False)"
   ],
-  "roots": [
-    [
-      "model",
-      1,
-      19323.57,
-      false,
-      null
-    ]
-  ],
-  "detached_brim_area": 0.0,
-  "outside15pct": 100.0,
-  "brim_area": 0.0
+  "total_filament_mass": "; total filament weight [g] : 34.29",
+  "first_layer_flange_note": "This flange is labeled model path by the slicer. Use Flange measurements.json for the separate registered coverage against the original support feet."
 }

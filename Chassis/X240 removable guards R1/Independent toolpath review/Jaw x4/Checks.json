@@ -1,11 +1,11 @@
 {
-  "job": "jaw4.gcode.3mf",
+  "job": "14 - Lower clamp jaws x4.gcode.3mf",
   "sha256": "56f1e1f33ea4e0b4be536c5ce14825c35c3d9dc122308a07aecdd673fdf9e287",
   "gcode_sha": "2c8e9590663bc025914b3f870d88f1de8e26185a0e1bf78434d275ad7d440de9",
   "printer": [
     "; printer_model = Bambu Lab P1S"
   ],
-  "time": [],
+  "time": "; model printing time: 2h 24m 25s; total estimated time: 2h 31m 27s",
   "layers": 52,
   "blank": [],
   "z_error": 0,
@@ -118,5 +118,7 @@
   ],
   "detached_brim_area": 0.0,
   "outside15pct": 0.0,
-  "brim_area": 14582.27
+  "brim_area": 14582.27,
+  "total_filament_mass": "; total filament weight [g] : 15.13",
+  "first_layer_flange_note": null
 }

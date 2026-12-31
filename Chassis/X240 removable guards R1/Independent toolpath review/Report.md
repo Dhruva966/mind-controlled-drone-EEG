@@ -10,11 +10,10 @@ The three numbered packages pass the digital toolpath review below for the Bambu
 
 ## What changed in the upper file
 
-The first candidate had a broad brim around the hoop, but almost no brim along the exposed edge of the support under the clamp. The initial preview marks the gap in pink. The corrected export has a modeled 0.20 mm thick sacrificial flange, so the slicer labels the flange paths as model material. It forms a single sheet on the first layer. No raft is used. The hoop remains directly on the build plate. Support under the crossbars starts on top of the sheet.
+The first candidate had a broad brim around the hoop, but almost no brim along the exposed edge of the support under the clamp. The corrected export has a modeled 0.20 mm thick sacrificial flange, so the slicer labels the flange paths as model material. It forms a single sheet on the first layer. No raft is used. The hoop remains directly on the build plate. Support under the crossbars starts on top of the sheet.
 
 Registering the earlier hoop and support footprint against the corrected deposited paths gave a 17.89 mm minimum connected extension at the outer boundary using a 0.10 mm raster. All of the 15 mm exterior band was covered within a 0.25 mm bead-screen tolerance. Every modeled or support path in layer two was within 0.15 mm of deposited first-layer material. That tolerance accounts for rasterization and line spacing. At this resolution there was one significant sheet and no extra floating ring. Let the plate cool before separating the flange. The splits and open underside provide access to remove supports. Trimming around spoke junctions and clamp ears may be needed. Remove any material remaining in the wire passage and between mating surfaces before the unpowered fit test.
 
-- [Original missing coverage](Upper%20guard/First%20layer.png)
 - [Corrected hoop and support feet](Revised%20upper%20guard/Actual%20flange%20coverage.png)
 - [Close-up of the attached flange](Revised%20upper%20guard/Attached%20rim%20detail.png)
 - [First model deposition detected above support](Revised%20upper%20guard/Bridge%20or%20first%20supported%20layer.png)
