@@ -47,10 +47,18 @@ Dhruva authorizes use of the available Mallowmask parts without a separate-spare
 | --- | --- | --- |
 | RadioMaster Pocket and its two 18650 cells | On hold, excluded from the flight-hardware order | User prefers Xbox controller through a computer |
 | Separate ExpressLRS transmitter and computer bridge | Selection open | Verify electrical interface, firmware, power and stale-command handling together |
-| Raspberry Pi | Future portable ground computer, on hold | Demonstrate the bridge on the existing computer first |
+| Raspberry Pi, storage and portable power | Portable ground computer, selection open | Choose model with a suitable USB host port, data cable and stable power. Check existing stock first. Include transmitter supply separately if needed. |
 | Two battery straps and grip pad | On hold | Check existing stock, any included strap, slot width, wrap and buckle clearance |
 | Motor thermal spacers | Test candidate | Measure temperatures, bolt fit, load and propeller clearance before selecting final thickness |
 | 5 V regulator/power board | On hold | Load budget, input protection and thermal review. [Pololu D24V22F5](https://www.pololu.com/product/2858) remains a candidate. |
 | Custom flight-controller board and components | Deferred | Finish schematic, firmware pin map, footprint review, board fit, manufacturing quote and assembly plan |
 
 The custom board's full draft component list is in [Flight-controller parts](flight-controller/PARTS-DRAFT.md). Its quantities and candidate values require a wired schematic and manufacturer review before ordering.
+
+## Portable Xbox controller assembly
+
+The user wants a future screw-fastened holder that combines the Xbox controller, Raspberry Pi and transmitter into one portable assembly. Connect the Xbox controller by a USB data cable to a host port on the Pi. The Pi translates inputs and drives a separate ExpressLRS transmitter through a verified command interface. The antenna attaches to the transmitter. The drone carries the already-ordered receiver.
+
+Additional ground-side items to select are the Pi, storage if required, USB data cable, transmitter/interface hardware, antenna if omitted from the module package, and power for both Pi and transmitter. The exact Xbox controller model and its connector are unverified. A USB connector on a transmitter can serve flashing or configuration only, so computer command support must be checked before purchase.
+
+Holder design is deferred until the hardware is selected and measured. Check grip comfort, total mass, cable strain relief, trigger/button access, Pi cooling, antenna clearance and radio placement. Record the transmitter's supply requirements and retain the power cable mechanically.

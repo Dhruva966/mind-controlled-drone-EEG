@@ -15,3 +15,7 @@ Record each decision with its date, status, reason, evidence and the test that c
 | 2026-12-31 | Keep existing order without extra threshold purchases | User explicitly declined adding spares solely for shipping | Support review of conflicting banner and $20.68 shipping charge |
 
 For each new decision, include the affected files or native design version, assumptions, alternatives considered and why the selected option fits the requirements. If an assumption fails, link the resulting change and tests.
+
+## December 31 portable controller request
+
+Plan a removable holder fastened with screws to combine the existing Xbox controller, Raspberry Pi and transmitter. Use wired USB between Xbox and Pi. Holder dimensions, attachment points and screw lengths wait for exact hardware selection and a grip/access trial. The Pi-to-transmitter electrical interface and portable power remain open. The antenna is a separate connected radio component.

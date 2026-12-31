@@ -1,6 +1,6 @@
 # Software and firmware
 
-The intended ground interface reads Xbox controller inputs on a computer and sends bounded commands through a compatible ExpressLRS transmitter. A Raspberry Pi is a later portable host candidate. The exact bridge hardware, operating-system support, command framing, watchdog behavior and measured timing are unresolved.
+The intended ground interface reads Xbox controller inputs on a computer and sends bounded commands through a compatible ExpressLRS transmitter. The user wants a Raspberry Pi as a portable host, connected to the Xbox controller by a USB data cable and mechanically mounted with it. The exact bridge hardware, operating-system support, command framing, watchdog behavior and measured timing are unresolved.
 
 The flight controller will read its motion sensor and control the external motor controller. Processor pin assignments, firmware target, clock, motor timer resources and receiver serial interface require review before board layout.
 

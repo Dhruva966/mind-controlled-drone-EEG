@@ -15,3 +15,7 @@ No physical motor temperature, thrust, crash or flight test result was collected
 Record date, objective, source revision, changes, test setup, raw evidence paths, observations, outcome and next unresolved check. Identify the actual assembled unit and any substituted parts. Preserve unsuccessful results so later revisions can explain what changed.
 
 When parts arrive, record received quantities and variants, motor mounting dimensions, supplied screw lengths, board/harness pin labels, battery condition and fit. Link redacted measurement photos. Keep invoices, address labels and payment screenshots private.
+
+## December 31 ground controller packaging
+
+Recorded the user’s portable controller concept and deferred its mechanical design. Added Pi storage, USB data cable and portable power to the remaining selection list. No ground-side hardware purchase or holder geometry change was made.
