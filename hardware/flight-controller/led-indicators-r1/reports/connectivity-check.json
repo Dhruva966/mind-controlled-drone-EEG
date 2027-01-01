@@ -1,0 +1,11 @@
+{
+  "status": "draft",
+  "baseline_components": 28,
+  "added_leds": 8,
+  "added_series_resistors": 8,
+  "existing_component_values_footprints_and_connectivity_preserved": true,
+  "all_eight_series_paths_verified": true,
+  "bank_drive_unassigned": true,
+  "firmware_rules_pending": true,
+  "physical_visibility_and_brightness_untested": true
+}

@@ -30,3 +30,8 @@ Retain Ranger Nano for a low-power prototype using owned Anker Zolo A1684, with 
 For widened-bay revision 2, omit rear wire covers 02 and 03 from the active build and preserve their original files and numbers. Inspect wire routing and retention on both exposed rear arms. Keep 07 because the front guard also supports the canopy closure. Hold original rear canopy antenna adapter 10 until the hinge and fastener stack can be checked with and without the adapter. The optional front-right RP1 receiver antenna holder addresses a separate mounting point. Exclude all fit coupons and sizing gauges from the active print plan. Keep prior revisions archived. Guard job 15 makes one complete installed clamp jaw as an alternative to the four-jaw job 14.
 
 Dhruva reports PETG (glycol-modified polyethylene terephthalate) as the material used on the printer, superseding the December 30 PLA material assumption for those physical parts. Current checked frame and guard toolpaths are for PLA (polylactic acid). Recheck actual toolpaths after slicing for the selected PETG. [Active numbered frame list](../../Portfolio/README.md#individual-frame-prints) · [Build log](../build-log/README.md)
+
+
+## December 31 eight-indicator schematic draft
+
+Added a new KiCad revision with four green and four red indicators, each with its own provisional 1 kΩ series resistor. Individual resistors prevent one diode's forward-voltage difference from controlling the whole parallel bank. Grouped color-bank drive, exact diodes and firmware rules remain open. User proposed red while landed and green during proper operation; final state priorities and fault criteria are deferred. Original native sources are preserved. No PCB layout or board purchase was performed.

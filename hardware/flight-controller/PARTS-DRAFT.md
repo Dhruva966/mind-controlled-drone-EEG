@@ -2,7 +2,7 @@
 
 The 5-inch quad has three jobs that belong in different places. The flight-controller board reads motion and sends commands. The four-in-one ESC (electronic speed controller) delivers motor power. The power board will supply regulated 5 volts to the flight electronics. Start with a flight-controller board that powers up on the bench and reports a tilt.
 
-The saved schematic already contains **U2** (STM32F405RGTx), **U1** (ICM-42688-P), and **J1** (generic USB-C (Universal Serial Bus Type-C) receptacle). Its three symbols are unwired. The quantities below are per flight-controller board. Designators for the parts you add can come from KiCad annotation. Passive values and footprints are specified below. Choose the exact passive ordering codes when preparing the assembly order.
+The saved schematic already contains **U2** (STM32F405RGTx), **U1** (ICM-42688-P), and **J1** (generic USB-C (Universal Serial Bus Type-C) receptacle). The saved baseline actually contains 28 component symbols, including support parts, and zero wires; the earlier three-symbol count was incomplete. The quantities below are per flight-controller board. Designators for the parts you add can come from KiCad annotation. Passive values and footprints are specified below. Choose the exact passive ordering codes when preparing the assembly order.
 
 ## 1. Custom flight-controller schematic
 
@@ -49,3 +49,17 @@ ST STM32F405/407 datasheet, 64-pin diagram and internal regulator (manufacturer 
 
 
 Manufacturer references include [ST STM32F405](https://www.st.com/resource/en/datasheet/stm32f405rg.pdf), [ST hardware guidance AN4488](https://www.st.com/resource/en/application_note/an4488-getting-started-with-stm32f4xxxx-mcu-hardware-development-stmicroelectronics.pdf), and [TDK ICM-42688-P](https://invensense.tdk.com/products/motion-tracking/6-axis/icm-42688-p/).
+
+
+## December 31 status indicator addition
+
+Native draft: [LED revision](led-indicators-r1/FlightController.kicad_pro).
+
+| References | Quantity | Selection | Footprint | Status |
+| --- | ---: | --- | --- | --- |
+| D1–D4 | 4 | Green light-emitting diode, exact ordering code open | `LED_SMD:LED_0805_2012Metric` candidate | Placed in draft; confirm forward voltage and night visibility |
+| D5–D8 | 4 | Red light-emitting diode, exact ordering code open | Same 0805 candidate | Placed in draft; confirm forward voltage and night visibility |
+| R5–R12 | 8 | 1 kΩ, one per diode, provisional | `Resistor_SMD:R_0603_1608Metric` | Series branches wired; final value depends on supply, driver drop and selected diode |
+| Bank drivers and processor assignment | Open | Two color banks planned | Unassigned | Must verify output current and voltage; not connected to processor yet |
+
+Calculation only, not a selected LED specification: at a hypothetical 3.3 V drive, 2.0 V forward drop and negligible driver drop, (3.3 - 2.0) / 1000 = 1.3 mA per branch, 5.2 mA per bank, 10.4 mA with both banks on. Exact red and green forward drops differ and must come from their datasheets. Firmware state thresholds and the requested red-when-landed behavior are deferred. Do not order board components from this draft yet.

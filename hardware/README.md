@@ -92,3 +92,10 @@ December 31 cart follow-up. Official Pi supply was added, bringing the three ver
 ## December 31 superseding ground-power status
 
 User owns Anker Zolo A1684 (wired 5 V / 3 A), Xbox One and both previously recorded data-cable types. Wall adapter is on hold in Saved for Later; SanDisk microSD is confirmed in the active cart. Ranger Nano is still a candidate with cart addition unconfirmed. The four-item plan excluding the wall adapter totals $119.37 before tax if the transmitter remains $45.99; verified active cart is three items/$73.38. No Amazon purchase has been submitted. [Quantitative review](ground-controller/README.md#december-31-quantitative-power-review-supersedes-earlier-power-source-status) records actual third-party Nano current measurements and explicitly assumed 5 V estimates. Pi USB accessory limit is 1.2 A total. Initial fixed 25–100 mW operation is a test candidate; complete-system measurements are pending. Existing housing task remains deferred. Earlier five-item ordering and power-source statements above are historical and superseded.
+
+
+## December 31 eight flight-board indicators
+
+User requested eight indicators: four green and four red. [Native LED revision](flight-controller/led-indicators-r1/FlightController.kicad_pro) adds eight diodes and eight individual 1 kΩ provisional resistors, preserving the baseline. LED footprints are 0805 candidates and resistor footprints 0603. Exact LED ordering codes, bank drivers, pin assignments, visibility and behavior remain unresolved. These are deferred custom flight-controller purchases, not additions to the current Amazon cart.
+
+Latest Amazon selection: user intends to pay manually for the Nano transmitter and microSD now, deferring charger and glass-epoxy sheet. All four were verified in the cart at $119.37 before the user's requested two-item checkout split. The split and corrected address were not completed because the user held browser control; the checkout tab subsequently became unavailable. Do not treat this as a confirmed purchase. Two-item expected subtotal is $67.98 before tax. Nano listing B0DYTXQHHH includes a T antenna; regional variant remains unverified.
