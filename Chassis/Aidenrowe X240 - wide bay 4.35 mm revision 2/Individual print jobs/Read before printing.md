@@ -1,5 +1,7 @@
 # Individual Bambu Lab P1S jobs
 
+**Current build selection.** Omit 02 and 03 (rear wire covers), keep 07 for canopy closure, and hold 10 while its rear hinge role is checked. The files below are archived PLA pilot slices. Current material is user-reported PETG (glycol-modified polyethylene terephthalate). [Active print list and material status](../../../Portfolio/README.md#individual-frame-prints)
+
 Each file in MicroSD prints one named part on a 256 × 256 mm textured polyetherimide (PEI) plate, with a 0.4 mm nozzle and generic polylactic acid (PLA). The four arm names specify the manufacturer drawing’s 16 mm motor bolt circle. Keep each file as a printer-ready .gcode.3mf archive. If you reslice, recheck the new paths.
 
 | Part | Adhesion | Minimum exterior band (mm) | Bed edge (mm) | Slicer estimate | PLA (g) |

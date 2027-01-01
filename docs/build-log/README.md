@@ -40,3 +40,11 @@ User completed Amazon verification. Added one official Pi supply and confirmed t
 ## December 31 Anker and quantitative radio power research
 
 Verified Anker A1684 manual output of 5 V / 3 A. Found independent Ranger Nano module-only current measurements across six radio settings, distinguished 7.4 V measurements from calculated 5 V estimates, and compared corrected Ranger Micro and full-size Ranger samples. Excluded BetaFPV current comparisons because the author says those include the entire radio. Updated existing Todoist housing task to remain deferred and unscheduled. No hardware measurements, CAD edits, print preparation or new purchase occurred. Updated current power and cart status; complete-system verification is still open.
+
+## December 31 printed frame material correction
+
+Dhruva reports using PETG (polyethylene terephthalate glycol-modified) for the drone prints. Previously reported completed parts include the bottom, canopy and back-left arm. The exact filament product and the settings actually used on the printer are unconfirmed. The released frame jobs 01–12 and guard jobs 13–15 were sliced for PLA (polylactic acid). Their toolpath reviews apply to those PLA files. Hold those jobs for PETG use until the appropriate filament profile is selected, the jobs are resliced and the resulting paths are reviewed. No material or mechanical test was performed.
+
+## January 1, 2027 frame print list
+
+Removed rear wire covers 02 and 03 from the active list and retained their archived files. Kept front guard 07 for canopy closure. Original rear canopy adapter 10 is on hold until its hinge role can be verified. The optional front-right receiver antenna holder is separate. [Current numbered list](../../Portfolio/README.md#individual-frame-prints)
