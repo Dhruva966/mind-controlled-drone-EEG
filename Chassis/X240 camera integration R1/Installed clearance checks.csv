@@ -1,0 +1,534 @@
+check,compared with,gap mm,overlap mm3,method
+carrier,receiver antenna,14.02,0,bounding-box lower bound
+carrier,Regulator,0.289,0,surface; 10 mm search cap
+carrier,ESC,10.0,0,surface; 10 mm search cap
+carrier,Receiver,49.5,0,bounding-box lower bound
+carrier,Battery,8.7,0,bounding-box lower bound
+carrier,FC reserved,10.0,0,surface; 10 mm search cap
+carrier,USB,22.5,0,bounding-box lower bound
+lens,receiver antenna,28.82,0,bounding-box lower bound
+lens,Regulator,3.1,0,surface; 10 mm search cap
+lens,ESC,21.198,0,bounding-box lower bound
+lens,Receiver,64.796,0,bounding-box lower bound
+lens,Battery,38.129,0,bounding-box lower bound
+lens,FC reserved,26.33,0,bounding-box lower bound
+lens,USB,40.985,0,bounding-box lower bound
+recorder,receiver antenna,37.52,0,bounding-box lower bound
+recorder,Regulator,18.515,0,bounding-box lower bound
+recorder,ESC,33.725,0,bounding-box lower bound
+recorder,Receiver,75.045,0,bounding-box lower bound
+recorder,Battery,19.119,0,bounding-box lower bound
+recorder,FC reserved,32.118,0,bounding-box lower bound
+recorder,USB,46.708,0,bounding-box lower bound
+transmitter,receiver antenna,45.77,0,bounding-box lower bound
+transmitter,Regulator,15.79,0,bounding-box lower bound
+transmitter,ESC,37.695,0,bounding-box lower bound
+transmitter,Receiver,81.348,0,bounding-box lower bound
+transmitter,Battery,30.911,0,bounding-box lower bound
+transmitter,FC reserved,39.25,0,bounding-box lower bound
+transmitter,USB,54.412,0,bounding-box lower bound
+canopy 0 degrees,carrier,0.001,0.0,surface; 10 mm search cap
+canopy 0 degrees,lens,10.0,0,surface; 10 mm search cap
+canopy 0 degrees,recorder,6.95,0,surface; 10 mm search cap
+canopy 0 degrees,transmitter,8.75,0,bounding-box lower bound
+canopy 0.5 degrees,carrier,0.0,0.0,surface; 10 mm search cap
+canopy 0.5 degrees,lens,10.0,0,surface; 10 mm search cap
+canopy 0.5 degrees,recorder,6.458,0,surface; 10 mm search cap
+canopy 0.5 degrees,transmitter,8.93,0,bounding-box lower bound
+canopy 2 degrees,carrier,0.0,0.0,surface; 10 mm search cap
+canopy 2 degrees,lens,10.0,0,surface; 10 mm search cap
+canopy 2 degrees,recorder,4.937,0,surface; 10 mm search cap
+canopy 2 degrees,transmitter,9.513,0,bounding-box lower bound
+canopy 5 degrees,carrier,0.22,0,surface; 10 mm search cap
+canopy 5 degrees,lens,10.0,0,surface; 10 mm search cap
+canopy 5 degrees,recorder,2.991,0,surface; 10 mm search cap
+canopy 5 degrees,transmitter,10.893,0,bounding-box lower bound
+canopy 10 degrees,carrier,6.752,0,surface; 10 mm search cap
+canopy 10 degrees,lens,10.0,0,surface; 10 mm search cap
+canopy 10 degrees,recorder,6.928,0,surface; 10 mm search cap
+canopy 10 degrees,transmitter,13.818,0,bounding-box lower bound
+canopy 15 degrees,carrier,10.0,0,surface; 10 mm search cap
+canopy 15 degrees,lens,10.0,0,surface; 10 mm search cap
+canopy 15 degrees,recorder,9.254,0,bounding-box lower bound
+canopy 15 degrees,transmitter,17.504,0,bounding-box lower bound
+canopy 20 degrees,carrier,10.0,0,surface; 10 mm search cap
+canopy 20 degrees,lens,10.0,0,surface; 10 mm search cap
+canopy 20 degrees,recorder,13.673,0,bounding-box lower bound
+canopy 20 degrees,transmitter,21.923,0,bounding-box lower bound
+canopy 25 degrees,carrier,10.0,0,surface; 10 mm search cap
+canopy 25 degrees,lens,10.09,0,bounding-box lower bound
+canopy 25 degrees,recorder,18.79,0,bounding-box lower bound
+canopy 25 degrees,transmitter,27.04,0,bounding-box lower bound
+canopy 30 degrees,carrier,10.0,0,surface; 10 mm search cap
+canopy 30 degrees,lens,15.868,0,bounding-box lower bound
+canopy 30 degrees,recorder,24.568,0,bounding-box lower bound
+canopy 30 degrees,transmitter,32.818,0,bounding-box lower bound
+M2 camera driver -1,Front_Right_Arm,10.5,0,bounding-box lower bound
+M2 camera driver -1,bottom,19.834,0,bounding-box lower bound
+M2 camera driver -1,Back_Left_Arm,14.1,0,bounding-box lower bound
+M2 camera driver -1,antenna_adaptor,79.033,0,bounding-box lower bound
+M2 camera driver -1,Front_Left_Arm,4.692,0,surface; 10 mm search cap
+M2 camera driver -1,Battery_saddle,40.067,0,bounding-box lower bound
+M2 camera driver -1,Canopy,10.0,0,surface; 10 mm search cap
+M2 camera driver -1,Drone_Body,8.872,0,surface; 10 mm search cap
+M2 camera driver -1,Back_Right_Arm,17.58,0,bounding-box lower bound
+M2 camera driver -1,new carrier,0.1,0,surface; 10 mm search cap
+M2 camera driver -1,recorder,33.5,0,bounding-box lower bound
+M2 camera driver -1,transmitter,21.32,0,bounding-box lower bound
+M2 camera driver -1,receiver antenna,38.895,0,bounding-box lower bound
+M2 camera driver -1,Regulator,10.556,0,bounding-box lower bound
+M2 camera driver -1,ESC,28.734,0,bounding-box lower bound
+M2 camera driver -1,Receiver,73.544,0,bounding-box lower bound
+M2 camera driver -1,Battery,44.82,0,bounding-box lower bound
+M2 camera driver -1,FC reserved,34.391,0,bounding-box lower bound
+M2 camera driver -1,USB,53.664,0,bounding-box lower bound
+M2 camera driver 1,Front_Right_Arm,4.692,0,surface; 10 mm search cap
+M2 camera driver 1,bottom,19.834,0,bounding-box lower bound
+M2 camera driver 1,Back_Left_Arm,17.58,0,bounding-box lower bound
+M2 camera driver 1,antenna_adaptor,79.033,0,bounding-box lower bound
+M2 camera driver 1,Front_Left_Arm,10.5,0,bounding-box lower bound
+M2 camera driver 1,Battery_saddle,40.067,0,bounding-box lower bound
+M2 camera driver 1,Canopy,10.0,0,surface; 10 mm search cap
+M2 camera driver 1,Drone_Body,8.69,0,surface; 10 mm search cap
+M2 camera driver 1,Back_Right_Arm,14.1,0,bounding-box lower bound
+M2 camera driver 1,new carrier,0.1,0,surface; 10 mm search cap
+M2 camera driver 1,recorder,33.5,0,bounding-box lower bound
+M2 camera driver 1,transmitter,21.32,0,bounding-box lower bound
+M2 camera driver 1,receiver antenna,35.12,0,bounding-box lower bound
+M2 camera driver 1,Regulator,9.451,0,bounding-box lower bound
+M2 camera driver 1,ESC,28.734,0,bounding-box lower bound
+M2 camera driver 1,Receiver,71.805,0,bounding-box lower bound
+M2 camera driver 1,Battery,44.82,0,bounding-box lower bound
+M2 camera driver 1,FC reserved,34.391,0,bounding-box lower bound
+M2 camera driver 1,USB,48.437,0,bounding-box lower bound
+"recorder driver (-12.75, 52.25)",Front_Right_Arm,37.992,0,bounding-box lower bound
+"recorder driver (-12.75, 52.25)",bottom,56.242,0,bounding-box lower bound
+"recorder driver (-12.75, 52.25)",Back_Left_Arm,35.365,0,bounding-box lower bound
+"recorder driver (-12.75, 52.25)",antenna_adaptor,80.29,0,bounding-box lower bound
+"recorder driver (-12.75, 52.25)",Front_Left_Arm,36.41,0,bounding-box lower bound
+"recorder driver (-12.75, 52.25)",Battery_saddle,14.55,0,bounding-box lower bound
+"recorder driver (-12.75, 52.25)",Canopy,7.544,0,surface; 10 mm search cap
+"recorder driver (-12.75, 52.25)",Drone_Body,9.523,0,surface; 10 mm search cap
+"recorder driver (-12.75, 52.25)",Back_Right_Arm,36.992,0,bounding-box lower bound
+"recorder driver (-12.75, 52.25)",new carrier,1.01,0,surface; 10 mm search cap
+"recorder driver (-12.75, 52.25)",lens,29.648,0,bounding-box lower bound
+"recorder driver (-12.75, 52.25)",recorder,0.01,0,surface; 10 mm search cap
+"recorder driver (-12.75, 52.25)",transmitter,10.671,0,bounding-box lower bound
+"recorder driver (-12.75, 52.25)",receiver antenna,40.993,0,bounding-box lower bound
+"recorder driver (-12.75, 52.25)",Regulator,20.01,0,bounding-box lower bound
+"recorder driver (-12.75, 52.25)",ESC,34.023,0,bounding-box lower bound
+"recorder driver (-12.75, 52.25)",Receiver,76.783,0,bounding-box lower bound
+"recorder driver (-12.75, 52.25)",Battery,17.25,0,bounding-box lower bound
+"recorder driver (-12.75, 52.25)",FC reserved,32.158,0,bounding-box lower bound
+"recorder driver (-12.75, 52.25)",USB,52.211,0,bounding-box lower bound
+"recorder driver (-12.75, 77.75)",Front_Right_Arm,37.992,0,bounding-box lower bound
+"recorder driver (-12.75, 77.75)",bottom,67.077,0,bounding-box lower bound
+"recorder driver (-12.75, 77.75)",Back_Left_Arm,52.246,0,bounding-box lower bound
+"recorder driver (-12.75, 77.75)",antenna_adaptor,105.78,0,bounding-box lower bound
+"recorder driver (-12.75, 77.75)",Front_Left_Arm,36.41,0,bounding-box lower bound
+"recorder driver (-12.75, 77.75)",Battery_saddle,40.05,0,bounding-box lower bound
+"recorder driver (-12.75, 77.75)",Canopy,25.75,0,bounding-box lower bound
+"recorder driver (-12.75, 77.75)",Drone_Body,26.798,0,bounding-box lower bound
+"recorder driver (-12.75, 77.75)",Back_Right_Arm,53.361,0,bounding-box lower bound
+"recorder driver (-12.75, 77.75)",new carrier,1.01,0,surface; 10 mm search cap
+"recorder driver (-12.75, 77.75)",lens,32.041,0,bounding-box lower bound
+"recorder driver (-12.75, 77.75)",recorder,0.01,0,surface; 10 mm search cap
+"recorder driver (-12.75, 77.75)",transmitter,10.671,0,bounding-box lower bound
+"recorder driver (-12.75, 77.75)",receiver antenna,65.049,0,bounding-box lower bound
+"recorder driver (-12.75, 77.75)",Regulator,37.417,0,bounding-box lower bound
+"recorder driver (-12.75, 77.75)",ESC,57.353,0,bounding-box lower bound
+"recorder driver (-12.75, 77.75)",Receiver,101.272,0,bounding-box lower bound
+"recorder driver (-12.75, 77.75)",Battery,42.75,0,bounding-box lower bound
+"recorder driver (-12.75, 77.75)",FC reserved,57.032,0,bounding-box lower bound
+"recorder driver (-12.75, 77.75)",USB,75.561,0,bounding-box lower bound
+"recorder driver (12.75, 52.25)",Front_Right_Arm,36.41,0,bounding-box lower bound
+"recorder driver (12.75, 52.25)",bottom,56.242,0,bounding-box lower bound
+"recorder driver (12.75, 52.25)",Back_Left_Arm,36.992,0,bounding-box lower bound
+"recorder driver (12.75, 52.25)",antenna_adaptor,80.29,0,bounding-box lower bound
+"recorder driver (12.75, 52.25)",Front_Left_Arm,37.992,0,bounding-box lower bound
+"recorder driver (12.75, 52.25)",Battery_saddle,14.55,0,bounding-box lower bound
+"recorder driver (12.75, 52.25)",Canopy,7.544,0,surface; 10 mm search cap
+"recorder driver (12.75, 52.25)",Drone_Body,9.521,0,surface; 10 mm search cap
+"recorder driver (12.75, 52.25)",Back_Right_Arm,35.365,0,bounding-box lower bound
+"recorder driver (12.75, 52.25)",new carrier,1.01,0,surface; 10 mm search cap
+"recorder driver (12.75, 52.25)",lens,29.648,0,bounding-box lower bound
+"recorder driver (12.75, 52.25)",recorder,0.01,0,surface; 10 mm search cap
+"recorder driver (12.75, 52.25)",transmitter,10.671,0,bounding-box lower bound
+"recorder driver (12.75, 52.25)",receiver antenna,37.272,0,bounding-box lower bound
+"recorder driver (12.75, 52.25)",Regulator,19.362,0,bounding-box lower bound
+"recorder driver (12.75, 52.25)",ESC,34.023,0,bounding-box lower bound
+"recorder driver (12.75, 52.25)",Receiver,75.043,0,bounding-box lower bound
+"recorder driver (12.75, 52.25)",Battery,17.25,0,bounding-box lower bound
+"recorder driver (12.75, 52.25)",FC reserved,32.158,0,bounding-box lower bound
+"recorder driver (12.75, 52.25)",USB,46.648,0,bounding-box lower bound
+"recorder driver (12.75, 77.75)",Front_Right_Arm,36.41,0,bounding-box lower bound
+"recorder driver (12.75, 77.75)",bottom,67.077,0,bounding-box lower bound
+"recorder driver (12.75, 77.75)",Back_Left_Arm,53.361,0,bounding-box lower bound
+"recorder driver (12.75, 77.75)",antenna_adaptor,105.78,0,bounding-box lower bound
+"recorder driver (12.75, 77.75)",Front_Left_Arm,37.992,0,bounding-box lower bound
+"recorder driver (12.75, 77.75)",Battery_saddle,40.05,0,bounding-box lower bound
+"recorder driver (12.75, 77.75)",Canopy,25.75,0,bounding-box lower bound
+"recorder driver (12.75, 77.75)",Drone_Body,26.798,0,bounding-box lower bound
+"recorder driver (12.75, 77.75)",Back_Right_Arm,52.246,0,bounding-box lower bound
+"recorder driver (12.75, 77.75)",new carrier,1.01,0,surface; 10 mm search cap
+"recorder driver (12.75, 77.75)",lens,32.041,0,bounding-box lower bound
+"recorder driver (12.75, 77.75)",recorder,0.01,0,surface; 10 mm search cap
+"recorder driver (12.75, 77.75)",transmitter,10.671,0,bounding-box lower bound
+"recorder driver (12.75, 77.75)",receiver antenna,62.771,0,bounding-box lower bound
+"recorder driver (12.75, 77.75)",Regulator,37.074,0,bounding-box lower bound
+"recorder driver (12.75, 77.75)",ESC,57.353,0,bounding-box lower bound
+"recorder driver (12.75, 77.75)",Receiver,99.96,0,bounding-box lower bound
+"recorder driver (12.75, 77.75)",Battery,42.75,0,bounding-box lower bound
+"recorder driver (12.75, 77.75)",FC reserved,57.032,0,bounding-box lower bound
+"recorder driver (12.75, 77.75)",USB,71.83,0,bounding-box lower bound
+"sled driver below (-8, 57)",Front_Right_Arm,10.121,0,bounding-box lower bound
+"sled driver below (-8, 57)",bottom,31.958,0,bounding-box lower bound
+"sled driver below (-8, 57)",Back_Left_Arm,21.312,0,bounding-box lower bound
+"sled driver below (-8, 57)",antenna_adaptor,85.1,0,bounding-box lower bound
+"sled driver below (-8, 57)",Front_Left_Arm,10.0,0,surface; 10 mm search cap
+"sled driver below (-8, 57)",Battery_saddle,21.83,0,bounding-box lower bound
+"sled driver below (-8, 57)",Canopy,5.1,0,surface; 10 mm search cap
+"sled driver below (-8, 57)",Drone_Body,10.0,0,surface; 10 mm search cap
+"sled driver below (-8, 57)",Back_Right_Arm,22.196,0,bounding-box lower bound
+"sled driver below (-8, 57)",new carrier,0.0,3.7856,surface; 10 mm search cap
+"sled driver below (-8, 57)",lens,2.438,0,surface; 10 mm search cap
+"sled driver below (-8, 57)",recorder,5.41,0,surface; 10 mm search cap
+"sled driver below (-8, 57)",transmitter,0.0,0.6801,surface; 10 mm search cap
+"sled driver below (-8, 57)",receiver antenna,43.912,0,bounding-box lower bound
+"sled driver below (-8, 57)",Regulator,11.707,0,bounding-box lower bound
+"sled driver below (-8, 57)",ESC,33.9,0,bounding-box lower bound
+"sled driver below (-8, 57)",Receiver,78.462,0,bounding-box lower bound
+"sled driver below (-8, 57)",Battery,26.22,0,bounding-box lower bound
+"sled driver below (-8, 57)",FC reserved,35.6,0,bounding-box lower bound
+"sled driver below (-8, 57)",USB,53.98,0,bounding-box lower bound
+"sled driver above - remove recorder first (-8, 57)",Front_Right_Arm,32.998,0,bounding-box lower bound
+"sled driver above - remove recorder first (-8, 57)",bottom,53.817,0,bounding-box lower bound
+"sled driver above - remove recorder first (-8, 57)",Back_Left_Arm,34.591,0,bounding-box lower bound
+"sled driver above - remove recorder first (-8, 57)",antenna_adaptor,85.1,0,bounding-box lower bound
+"sled driver above - remove recorder first (-8, 57)",Front_Left_Arm,32.41,0,bounding-box lower bound
+"sled driver above - remove recorder first (-8, 57)",Battery_saddle,19.4,0,bounding-box lower bound
+"sled driver above - remove recorder first (-8, 57)",Canopy,8.143,0,surface; 10 mm search cap
+"sled driver above - remove recorder first (-8, 57)",Drone_Body,10.0,0,surface; 10 mm search cap
+"sled driver above - remove recorder first (-8, 57)",Back_Right_Arm,35.142,0,bounding-box lower bound
+"sled driver above - remove recorder first (-8, 57)",new carrier,0.01,0,surface; 10 mm search cap
+"sled driver above - remove recorder first (-8, 57)",lens,25.41,0,bounding-box lower bound
+"sled driver above - remove recorder first (-8, 57)",transmitter,5.41,0,surface; 10 mm search cap
+"sled driver above - remove recorder first (-8, 57)",receiver antenna,43.912,0,bounding-box lower bound
+"sled driver above - remove recorder first (-8, 57)",Regulator,18.334,0,bounding-box lower bound
+"sled driver above - remove recorder first (-8, 57)",ESC,36.567,0,bounding-box lower bound
+"sled driver above - remove recorder first (-8, 57)",Receiver,79.774,0,bounding-box lower bound
+"sled driver above - remove recorder first (-8, 57)",Battery,22.1,0,bounding-box lower bound
+"sled driver above - remove recorder first (-8, 57)",FC reserved,36.009,0,bounding-box lower bound
+"sled driver above - remove recorder first (-8, 57)",USB,54.221,0,bounding-box lower bound
+"sled driver below (-8, 73)",Front_Right_Arm,10.121,0,bounding-box lower bound
+"sled driver below (-8, 73)",bottom,43.162,0,bounding-box lower bound
+"sled driver below (-8, 73)",Back_Left_Arm,37.221,0,bounding-box lower bound
+"sled driver below (-8, 73)",antenna_adaptor,101.1,0,bounding-box lower bound
+"sled driver below (-8, 73)",Front_Left_Arm,10.0,0,surface; 10 mm search cap
+"sled driver below (-8, 73)",Battery_saddle,36.788,0,bounding-box lower bound
+"sled driver below (-8, 73)",Canopy,21.1,0,bounding-box lower bound
+"sled driver below (-8, 73)",Drone_Body,21.102,0,bounding-box lower bound
+"sled driver below (-8, 73)",Back_Right_Arm,37.734,0,bounding-box lower bound
+"sled driver below (-8, 73)",new carrier,0.01,0,surface; 10 mm search cap
+"sled driver below (-8, 73)",lens,9.599,0,surface; 10 mm search cap
+"sled driver below (-8, 73)",recorder,5.41,0,surface; 10 mm search cap
+"sled driver below (-8, 73)",transmitter,0.0,0.6801,surface; 10 mm search cap
+"sled driver below (-8, 73)",receiver antenna,59.431,0,bounding-box lower bound
+"sled driver below (-8, 73)",Regulator,27.703,0,bounding-box lower bound
+"sled driver below (-8, 73)",ESC,49.9,0,bounding-box lower bound
+"sled driver below (-8, 73)",Receiver,94.316,0,bounding-box lower bound
+"sled driver below (-8, 73)",Battery,40.629,0,bounding-box lower bound
+"sled driver below (-8, 73)",FC reserved,51.6,0,bounding-box lower bound
+"sled driver below (-8, 73)",USB,69.203,0,bounding-box lower bound
+"sled driver above - remove recorder first (-8, 73)",Front_Right_Arm,32.998,0,bounding-box lower bound
+"sled driver above - remove recorder first (-8, 73)",bottom,61.138,0,bounding-box lower bound
+"sled driver above - remove recorder first (-8, 73)",Back_Left_Arm,46.127,0,bounding-box lower bound
+"sled driver above - remove recorder first (-8, 73)",antenna_adaptor,101.1,0,bounding-box lower bound
+"sled driver above - remove recorder first (-8, 73)",Front_Left_Arm,32.41,0,bounding-box lower bound
+"sled driver above - remove recorder first (-8, 73)",Battery_saddle,35.4,0,bounding-box lower bound
+"sled driver above - remove recorder first (-8, 73)",Canopy,21.1,0,bounding-box lower bound
+"sled driver above - remove recorder first (-8, 73)",Drone_Body,21.376,0,bounding-box lower bound
+"sled driver above - remove recorder first (-8, 73)",Back_Right_Arm,46.542,0,bounding-box lower bound
+"sled driver above - remove recorder first (-8, 73)",new carrier,0.01,0,surface; 10 mm search cap
+"sled driver above - remove recorder first (-8, 73)",lens,26.494,0,bounding-box lower bound
+"sled driver above - remove recorder first (-8, 73)",transmitter,5.41,0,surface; 10 mm search cap
+"sled driver above - remove recorder first (-8, 73)",receiver antenna,59.431,0,bounding-box lower bound
+"sled driver above - remove recorder first (-8, 73)",Regulator,31.089,0,bounding-box lower bound
+"sled driver above - remove recorder first (-8, 73)",ESC,51.749,0,bounding-box lower bound
+"sled driver above - remove recorder first (-8, 73)",Receiver,95.411,0,bounding-box lower bound
+"sled driver above - remove recorder first (-8, 73)",Battery,38.1,0,bounding-box lower bound
+"sled driver above - remove recorder first (-8, 73)",FC reserved,51.883,0,bounding-box lower bound
+"sled driver above - remove recorder first (-8, 73)",USB,69.391,0,bounding-box lower bound
+"sled driver below (8, 57)",Front_Right_Arm,10.0,0,surface; 10 mm search cap
+"sled driver below (8, 57)",bottom,31.958,0,bounding-box lower bound
+"sled driver below (8, 57)",Back_Left_Arm,22.196,0,bounding-box lower bound
+"sled driver below (8, 57)",antenna_adaptor,85.1,0,bounding-box lower bound
+"sled driver below (8, 57)",Front_Left_Arm,10.121,0,bounding-box lower bound
+"sled driver below (8, 57)",Battery_saddle,21.83,0,bounding-box lower bound
+"sled driver below (8, 57)",Canopy,5.1,0,surface; 10 mm search cap
+"sled driver below (8, 57)",Drone_Body,10.0,0,surface; 10 mm search cap
+"sled driver below (8, 57)",Back_Right_Arm,21.312,0,bounding-box lower bound
+"sled driver below (8, 57)",new carrier,0.0,3.7856,surface; 10 mm search cap
+"sled driver below (8, 57)",lens,2.438,0,surface; 10 mm search cap
+"sled driver below (8, 57)",recorder,5.41,0,surface; 10 mm search cap
+"sled driver below (8, 57)",transmitter,0.0,0.6801,surface; 10 mm search cap
+"sled driver below (8, 57)",receiver antenna,42.12,0,bounding-box lower bound
+"sled driver below (8, 57)",Regulator,11.7,0,bounding-box lower bound
+"sled driver below (8, 57)",ESC,33.9,0,bounding-box lower bound
+"sled driver below (8, 57)",Receiver,77.6,0,bounding-box lower bound
+"sled driver below (8, 57)",Battery,26.22,0,bounding-box lower bound
+"sled driver below (8, 57)",FC reserved,35.6,0,bounding-box lower bound
+"sled driver below (8, 57)",USB,50.677,0,bounding-box lower bound
+"sled driver above - remove recorder first (8, 57)",Front_Right_Arm,32.41,0,bounding-box lower bound
+"sled driver above - remove recorder first (8, 57)",bottom,53.817,0,bounding-box lower bound
+"sled driver above - remove recorder first (8, 57)",Back_Left_Arm,35.142,0,bounding-box lower bound
+"sled driver above - remove recorder first (8, 57)",antenna_adaptor,85.1,0,bounding-box lower bound
+"sled driver above - remove recorder first (8, 57)",Front_Left_Arm,32.998,0,bounding-box lower bound
+"sled driver above - remove recorder first (8, 57)",Battery_saddle,19.4,0,bounding-box lower bound
+"sled driver above - remove recorder first (8, 57)",Canopy,8.143,0,surface; 10 mm search cap
+"sled driver above - remove recorder first (8, 57)",Drone_Body,10.0,0,surface; 10 mm search cap
+"sled driver above - remove recorder first (8, 57)",Back_Right_Arm,34.591,0,bounding-box lower bound
+"sled driver above - remove recorder first (8, 57)",new carrier,0.01,0,surface; 10 mm search cap
+"sled driver above - remove recorder first (8, 57)",lens,25.41,0,bounding-box lower bound
+"sled driver above - remove recorder first (8, 57)",transmitter,5.41,0,surface; 10 mm search cap
+"sled driver above - remove recorder first (8, 57)",receiver antenna,42.12,0,bounding-box lower bound
+"sled driver above - remove recorder first (8, 57)",Regulator,18.33,0,bounding-box lower bound
+"sled driver above - remove recorder first (8, 57)",ESC,36.567,0,bounding-box lower bound
+"sled driver above - remove recorder first (8, 57)",Receiver,78.927,0,bounding-box lower bound
+"sled driver above - remove recorder first (8, 57)",Battery,22.1,0,bounding-box lower bound
+"sled driver above - remove recorder first (8, 57)",FC reserved,36.009,0,bounding-box lower bound
+"sled driver above - remove recorder first (8, 57)",USB,50.934,0,bounding-box lower bound
+"sled driver below (8, 73)",Front_Right_Arm,10.0,0,surface; 10 mm search cap
+"sled driver below (8, 73)",bottom,43.162,0,bounding-box lower bound
+"sled driver below (8, 73)",Back_Left_Arm,37.734,0,bounding-box lower bound
+"sled driver below (8, 73)",antenna_adaptor,101.1,0,bounding-box lower bound
+"sled driver below (8, 73)",Front_Left_Arm,10.121,0,bounding-box lower bound
+"sled driver below (8, 73)",Battery_saddle,36.788,0,bounding-box lower bound
+"sled driver below (8, 73)",Canopy,21.1,0,bounding-box lower bound
+"sled driver below (8, 73)",Drone_Body,21.102,0,bounding-box lower bound
+"sled driver below (8, 73)",Back_Right_Arm,37.221,0,bounding-box lower bound
+"sled driver below (8, 73)",new carrier,0.01,0,surface; 10 mm search cap
+"sled driver below (8, 73)",lens,9.599,0,surface; 10 mm search cap
+"sled driver below (8, 73)",recorder,5.41,0,surface; 10 mm search cap
+"sled driver below (8, 73)",transmitter,0.0,0.6801,surface; 10 mm search cap
+"sled driver below (8, 73)",receiver antenna,58.12,0,bounding-box lower bound
+"sled driver below (8, 73)",Regulator,27.7,0,bounding-box lower bound
+"sled driver below (8, 73)",ESC,49.9,0,bounding-box lower bound
+"sled driver below (8, 73)",Receiver,93.6,0,bounding-box lower bound
+"sled driver below (8, 73)",Battery,40.629,0,bounding-box lower bound
+"sled driver below (8, 73)",FC reserved,51.6,0,bounding-box lower bound
+"sled driver below (8, 73)",USB,66.659,0,bounding-box lower bound
+"sled driver above - remove recorder first (8, 73)",Front_Right_Arm,32.41,0,bounding-box lower bound
+"sled driver above - remove recorder first (8, 73)",bottom,61.138,0,bounding-box lower bound
+"sled driver above - remove recorder first (8, 73)",Back_Left_Arm,46.542,0,bounding-box lower bound
+"sled driver above - remove recorder first (8, 73)",antenna_adaptor,101.1,0,bounding-box lower bound
+"sled driver above - remove recorder first (8, 73)",Front_Left_Arm,32.998,0,bounding-box lower bound
+"sled driver above - remove recorder first (8, 73)",Battery_saddle,35.4,0,bounding-box lower bound
+"sled driver above - remove recorder first (8, 73)",Canopy,21.1,0,bounding-box lower bound
+"sled driver above - remove recorder first (8, 73)",Drone_Body,21.376,0,bounding-box lower bound
+"sled driver above - remove recorder first (8, 73)",Back_Right_Arm,46.127,0,bounding-box lower bound
+"sled driver above - remove recorder first (8, 73)",new carrier,0.01,0,surface; 10 mm search cap
+"sled driver above - remove recorder first (8, 73)",lens,26.494,0,bounding-box lower bound
+"sled driver above - remove recorder first (8, 73)",transmitter,5.41,0,surface; 10 mm search cap
+"sled driver above - remove recorder first (8, 73)",receiver antenna,58.12,0,bounding-box lower bound
+"sled driver above - remove recorder first (8, 73)",Regulator,31.087,0,bounding-box lower bound
+"sled driver above - remove recorder first (8, 73)",ESC,51.749,0,bounding-box lower bound
+"sled driver above - remove recorder first (8, 73)",Receiver,94.703,0,bounding-box lower bound
+"sled driver above - remove recorder first (8, 73)",Battery,38.1,0,bounding-box lower bound
+"sled driver above - remove recorder first (8, 73)",FC reserved,51.883,0,bounding-box lower bound
+"sled driver above - remove recorder first (8, 73)",USB,66.854,0,bounding-box lower bound
+card forward,Front_Right_Arm,36.5,0,bounding-box lower bound
+card forward,bottom,69.399,0,bounding-box lower bound
+card forward,Back_Left_Arm,55.348,0,bounding-box lower bound
+card forward,antenna_adaptor,109.539,0,bounding-box lower bound
+card forward,Front_Left_Arm,36.5,0,bounding-box lower bound
+card forward,Battery_saddle,43.813,0,bounding-box lower bound
+card forward,Canopy,29.51,0,bounding-box lower bound
+card forward,Drone_Body,30.451,0,bounding-box lower bound
+card forward,Back_Right_Arm,55.348,0,bounding-box lower bound
+card forward,new carrier,3.667,0,surface; 10 mm search cap
+card forward,lens,33.517,0,bounding-box lower bound
+card forward,recorder,0.1,0,surface; 10 mm search cap
+card forward,transmitter,12.589,0,bounding-box lower bound
+card forward,receiver antenna,66.532,0,bounding-box lower bound
+card forward,Regulator,40.437,0,bounding-box lower bound
+card forward,ESC,60.966,0,bounding-box lower bound
+card forward,Receiver,103.674,0,bounding-box lower bound
+card forward,Battery,46.737,0,bounding-box lower bound
+card forward,FC reserved,60.757,0,bounding-box lower bound
+card forward,USB,75.826,0,bounding-box lower bound
+card right,Front_Right_Arm,36.5,0,bounding-box lower bound
+card right,bottom,58.847,0,bounding-box lower bound
+card right,Back_Left_Arm,42.496,0,bounding-box lower bound
+card right,antenna_adaptor,88.65,0,bounding-box lower bound
+card right,Front_Left_Arm,39.315,0,bounding-box lower bound
+card right,Battery_saddle,22.805,0,bounding-box lower bound
+card right,Canopy,8.5,0,bounding-box lower bound
+card right,Drone_Body,11.339,0,bounding-box lower bound
+card right,Back_Right_Arm,39.906,0,bounding-box lower bound
+card right,new carrier,3.667,0,surface; 10 mm search cap
+card right,lens,30.441,0,bounding-box lower bound
+card right,recorder,0.1,0,surface; 10 mm search cap
+card right,transmitter,11.241,0,bounding-box lower bound
+card right,receiver antenna,45.522,0,bounding-box lower bound
+card right,Regulator,23.648,0,bounding-box lower bound
+card right,ESC,41.33,0,bounding-box lower bound
+card right,Receiver,83.086,0,bounding-box lower bound
+card right,Battery,25.912,0,bounding-box lower bound
+card right,FC reserved,40.14,0,bounding-box lower bound
+card right,USB,54.778,0,bounding-box lower bound
+card left,Front_Right_Arm,39.315,0,bounding-box lower bound
+card left,bottom,58.847,0,bounding-box lower bound
+card left,Back_Left_Arm,39.906,0,bounding-box lower bound
+card left,antenna_adaptor,88.65,0,bounding-box lower bound
+card left,Front_Left_Arm,36.5,0,bounding-box lower bound
+card left,Battery_saddle,22.805,0,bounding-box lower bound
+card left,Canopy,8.5,0,bounding-box lower bound
+card left,Drone_Body,11.339,0,bounding-box lower bound
+card left,Back_Right_Arm,42.496,0,bounding-box lower bound
+card left,new carrier,3.667,0,surface; 10 mm search cap
+card left,lens,30.441,0,bounding-box lower bound
+card left,recorder,0.1,0,surface; 10 mm search cap
+card left,transmitter,11.241,0,bounding-box lower bound
+card left,receiver antenna,50.059,0,bounding-box lower bound
+card left,Regulator,25.236,0,bounding-box lower bound
+card left,ESC,41.33,0,bounding-box lower bound
+card left,Receiver,85.461,0,bounding-box lower bound
+card left,Battery,25.912,0,bounding-box lower bound
+card left,FC reserved,40.14,0,bounding-box lower bound
+card left,USB,61.164,0,bounding-box lower bound
+"trial ribbon (39, 0)",Front_Right_Arm,5.657,0,surface; 10 mm search cap
+"trial ribbon (39, 0)",bottom,17.242,0,bounding-box lower bound
+"trial ribbon (39, 0)",Back_Left_Arm,4.0,0,surface; 10 mm search cap
+"trial ribbon (39, 0)",antenna_adaptor,68.0,0,bounding-box lower bound
+"trial ribbon (39, 0)",Front_Left_Arm,5.657,0,surface; 10 mm search cap
+"trial ribbon (39, 0)",Battery_saddle,10.0,0,surface; 10 mm search cap
+"trial ribbon (39, 0)",Canopy,0.0,155.2346,surface; 10 mm search cap
+"trial ribbon (39, 0)",Drone_Body,4.0,0,surface; 10 mm search cap
+"trial ribbon (39, 0)",Back_Right_Arm,4.0,0,surface; 10 mm search cap
+"trial ribbon (39, 0)",new carrier,1.814,0,surface; 10 mm search cap
+"trial ribbon (39, 0)",transmitter,9.75,0,surface; 10 mm search cap
+"trial ribbon (39, 0)",receiver antenna,25.127,0,bounding-box lower bound
+"trial ribbon (39, 0)",Regulator,0.0,87.8571,surface; 10 mm search cap
+"trial ribbon (39, 0)",ESC,16.8,0,bounding-box lower bound
+"trial ribbon (39, 0)",Receiver,60.519,0,bounding-box lower bound
+"trial ribbon (39, 0)",Battery,10.0,0,surface; 10 mm search cap
+"trial ribbon (39, 0)",FC reserved,18.5,0,bounding-box lower bound
+"trial ribbon (39, 0)",USB,34.611,0,bounding-box lower bound
+"trial ribbon (39, 3)",Front_Right_Arm,5.657,0,surface; 10 mm search cap
+"trial ribbon (39, 3)",bottom,17.242,0,bounding-box lower bound
+"trial ribbon (39, 3)",Back_Left_Arm,4.0,0,surface; 10 mm search cap
+"trial ribbon (39, 3)",antenna_adaptor,68.0,0,bounding-box lower bound
+"trial ribbon (39, 3)",Front_Left_Arm,5.657,0,surface; 10 mm search cap
+"trial ribbon (39, 3)",Battery_saddle,10.0,0,surface; 10 mm search cap
+"trial ribbon (39, 3)",Canopy,0.0,162.1301,surface; 10 mm search cap
+"trial ribbon (39, 3)",Drone_Body,4.0,0,surface; 10 mm search cap
+"trial ribbon (39, 3)",Back_Right_Arm,4.0,0,surface; 10 mm search cap
+"trial ribbon (39, 3)",new carrier,1.814,0,surface; 10 mm search cap
+"trial ribbon (39, 3)",transmitter,9.75,0,surface; 10 mm search cap
+"trial ribbon (39, 3)",receiver antenna,25.127,0,bounding-box lower bound
+"trial ribbon (39, 3)",Regulator,0.0,165.2221,surface; 10 mm search cap
+"trial ribbon (39, 3)",ESC,16.8,0,bounding-box lower bound
+"trial ribbon (39, 3)",Receiver,60.519,0,bounding-box lower bound
+"trial ribbon (39, 3)",Battery,10.0,0,surface; 10 mm search cap
+"trial ribbon (39, 3)",FC reserved,18.5,0,bounding-box lower bound
+"trial ribbon (39, 3)",USB,34.611,0,bounding-box lower bound
+"trial ribbon (42, 0)",Front_Right_Arm,7.889,0,surface; 10 mm search cap
+"trial ribbon (42, 0)",bottom,17.659,0,bounding-box lower bound
+"trial ribbon (42, 0)",Back_Left_Arm,6.8,0,surface; 10 mm search cap
+"trial ribbon (42, 0)",antenna_adaptor,70.8,0,bounding-box lower bound
+"trial ribbon (42, 0)",Front_Left_Arm,7.889,0,surface; 10 mm search cap
+"trial ribbon (42, 0)",Battery_saddle,10.0,0,surface; 10 mm search cap
+"trial ribbon (42, 0)",Canopy,0.0,155.2346,surface; 10 mm search cap
+"trial ribbon (42, 0)",Drone_Body,6.268,0,surface; 10 mm search cap
+"trial ribbon (42, 0)",Back_Right_Arm,6.8,0,surface; 10 mm search cap
+"trial ribbon (42, 0)",new carrier,1.814,0,surface; 10 mm search cap
+"trial ribbon (42, 0)",transmitter,9.75,0,surface; 10 mm search cap
+"trial ribbon (42, 0)",receiver antenna,27.916,0,bounding-box lower bound
+"trial ribbon (42, 0)",Regulator,0.0,27.38,surface; 10 mm search cap
+"trial ribbon (42, 0)",ESC,19.6,0,bounding-box lower bound
+"trial ribbon (42, 0)",Receiver,63.318,0,bounding-box lower bound
+"trial ribbon (42, 0)",Battery,9.902,0,bounding-box lower bound
+"trial ribbon (42, 0)",FC reserved,21.3,0,bounding-box lower bound
+"trial ribbon (42, 0)",USB,37.328,0,bounding-box lower bound
+"trial ribbon (42, 3)",Front_Right_Arm,7.889,0,surface; 10 mm search cap
+"trial ribbon (42, 3)",bottom,17.659,0,bounding-box lower bound
+"trial ribbon (42, 3)",Back_Left_Arm,6.8,0,surface; 10 mm search cap
+"trial ribbon (42, 3)",antenna_adaptor,70.8,0,bounding-box lower bound
+"trial ribbon (42, 3)",Front_Left_Arm,7.889,0,surface; 10 mm search cap
+"trial ribbon (42, 3)",Battery_saddle,10.0,0,surface; 10 mm search cap
+"trial ribbon (42, 3)",Canopy,0.0,160.7649,surface; 10 mm search cap
+"trial ribbon (42, 3)",Drone_Body,6.268,0,surface; 10 mm search cap
+"trial ribbon (42, 3)",Back_Right_Arm,6.8,0,surface; 10 mm search cap
+"trial ribbon (42, 3)",new carrier,1.814,0,surface; 10 mm search cap
+"trial ribbon (42, 3)",transmitter,9.75,0,surface; 10 mm search cap
+"trial ribbon (42, 3)",receiver antenna,27.916,0,bounding-box lower bound
+"trial ribbon (42, 3)",Regulator,0.0,81.58,surface; 10 mm search cap
+"trial ribbon (42, 3)",ESC,19.6,0,bounding-box lower bound
+"trial ribbon (42, 3)",Receiver,63.318,0,bounding-box lower bound
+"trial ribbon (42, 3)",Battery,9.902,0,bounding-box lower bound
+"trial ribbon (42, 3)",FC reserved,21.3,0,bounding-box lower bound
+"trial ribbon (42, 3)",USB,37.328,0,bounding-box lower bound
+"trial ribbon (44, 0)",Front_Right_Arm,7.889,0,surface; 10 mm search cap
+"trial ribbon (44, 0)",bottom,17.659,0,bounding-box lower bound
+"trial ribbon (44, 0)",Back_Left_Arm,6.8,0,surface; 10 mm search cap
+"trial ribbon (44, 0)",antenna_adaptor,70.8,0,bounding-box lower bound
+"trial ribbon (44, 0)",Front_Left_Arm,7.889,0,surface; 10 mm search cap
+"trial ribbon (44, 0)",Battery_saddle,10.0,0,surface; 10 mm search cap
+"trial ribbon (44, 0)",Canopy,0.0,155.2346,surface; 10 mm search cap
+"trial ribbon (44, 0)",Drone_Body,6.8,0,surface; 10 mm search cap
+"trial ribbon (44, 0)",Back_Right_Arm,6.8,0,surface; 10 mm search cap
+"trial ribbon (44, 0)",new carrier,1.814,0,surface; 10 mm search cap
+"trial ribbon (44, 0)",transmitter,9.75,0,surface; 10 mm search cap
+"trial ribbon (44, 0)",receiver antenna,27.916,0,bounding-box lower bound
+"trial ribbon (44, 0)",Regulator,0.0,0.25,surface; 10 mm search cap
+"trial ribbon (44, 0)",ESC,19.6,0,bounding-box lower bound
+"trial ribbon (44, 0)",Receiver,63.318,0,bounding-box lower bound
+"trial ribbon (44, 0)",Battery,9.902,0,bounding-box lower bound
+"trial ribbon (44, 0)",FC reserved,21.3,0,bounding-box lower bound
+"trial ribbon (44, 0)",USB,37.328,0,bounding-box lower bound
+"trial ribbon (44, 3)",Front_Right_Arm,7.889,0,surface; 10 mm search cap
+"trial ribbon (44, 3)",bottom,17.659,0,bounding-box lower bound
+"trial ribbon (44, 3)",Back_Left_Arm,6.8,0,surface; 10 mm search cap
+"trial ribbon (44, 3)",antenna_adaptor,70.8,0,bounding-box lower bound
+"trial ribbon (44, 3)",Front_Left_Arm,7.889,0,surface; 10 mm search cap
+"trial ribbon (44, 3)",Battery_saddle,10.0,0,surface; 10 mm search cap
+"trial ribbon (44, 3)",Canopy,0.0,159.7966,surface; 10 mm search cap
+"trial ribbon (44, 3)",Drone_Body,6.8,0,surface; 10 mm search cap
+"trial ribbon (44, 3)",Back_Right_Arm,6.8,0,surface; 10 mm search cap
+"trial ribbon (44, 3)",new carrier,1.814,0,surface; 10 mm search cap
+"trial ribbon (44, 3)",transmitter,9.75,0,surface; 10 mm search cap
+"trial ribbon (44, 3)",receiver antenna,27.916,0,bounding-box lower bound
+"trial ribbon (44, 3)",Regulator,0.0,8.64,surface; 10 mm search cap
+"trial ribbon (44, 3)",ESC,19.6,0,bounding-box lower bound
+"trial ribbon (44, 3)",Receiver,63.318,0,bounding-box lower bound
+"trial ribbon (44, 3)",Battery,9.902,0,bounding-box lower bound
+"trial ribbon (44, 3)",FC reserved,21.3,0,bounding-box lower bound
+"trial ribbon (44, 3)",USB,37.328,0,bounding-box lower bound
+notched tray ribbon candidate,Front_Right_Arm,7.477,0,surface; 10 mm search cap
+notched tray ribbon candidate,bottom,17.791,0,bounding-box lower bound
+notched tray ribbon candidate,Back_Left_Arm,5.444,0,surface; 10 mm search cap
+notched tray ribbon candidate,antenna_adaptor,69.4,0,bounding-box lower bound
+notched tray ribbon candidate,Front_Left_Arm,7.477,0,surface; 10 mm search cap
+notched tray ribbon candidate,Battery_saddle,10.0,0,surface; 10 mm search cap
+notched tray ribbon candidate,Canopy,0.768,0,surface; 10 mm search cap
+notched tray ribbon candidate,Drone_Body,5.4,0,surface; 10 mm search cap
+notched tray ribbon candidate,Back_Right_Arm,5.444,0,surface; 10 mm search cap
+notched tray ribbon candidate,new carrier,1.8,0,surface; 10 mm search cap
+notched tray ribbon candidate,transmitter,6.65,0,surface; 10 mm search cap
+notched tray ribbon candidate,receiver antenna,26.521,0,bounding-box lower bound
+notched tray ribbon candidate,Regulator,0.603,0,surface; 10 mm search cap
+notched tray ribbon candidate,ESC,18.2,0,bounding-box lower bound
+notched tray ribbon candidate,Receiver,61.918,0,bounding-box lower bound
+notched tray ribbon candidate,Battery,8.439,0,bounding-box lower bound
+notched tray ribbon candidate,FC reserved,19.9,0,bounding-box lower bound
+notched tray ribbon candidate,USB,35.968,0,bounding-box lower bound
+ribbon while canopy opens,0,0.768,0,surface; 10 mm search cap
+ribbon while canopy opens,0.5,1.08,0,surface; 10 mm search cap
+ribbon while canopy opens,2,1.663,0,surface; 10 mm search cap
+ribbon while canopy opens,5,0.996,0,surface; 10 mm search cap
+ribbon while canopy opens,10,4.901,0,surface; 10 mm search cap
+ribbon while canopy opens,15,10.0,0,surface; 10 mm search cap
+ribbon while canopy opens,20,10.0,0,surface; 10 mm search cap
+ribbon while canopy opens,25,10.0,0,surface; 10 mm search cap
+ribbon while canopy opens,30,13.468,0,bounding-box lower bound

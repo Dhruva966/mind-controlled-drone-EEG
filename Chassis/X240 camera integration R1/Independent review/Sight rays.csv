@@ -1,0 +1,1055 @@
+azimuth left-right degrees,elevation degrees,object on ray
+-85,-60,carrier
+-83,-60,carrier
+-81,-60,carrier
+-79,-60,carrier
+-77,-60,carrier
+-75,-60,carrier
+-73,-60,carrier
+-71,-60,carrier
+-69,-60,carrier
+69,-60,carrier
+71,-60,carrier
+73,-60,carrier
+75,-60,carrier
+77,-60,carrier
+79,-60,carrier
+81,-60,carrier
+83,-60,carrier
+85,-60,carrier
+-85,-55,carrier
+-83,-55,carrier
+-81,-55,carrier
+-79,-55,carrier
+-77,-55,carrier
+-75,-55,carrier
+-73,-55,carrier
+73,-55,carrier
+75,-55,carrier
+77,-55,carrier
+79,-55,carrier
+81,-55,carrier
+83,-55,carrier
+85,-55,carrier
+-85,-50,carrier
+-83,-50,carrier
+-81,-50,carrier
+-79,-50,carrier
+-77,-50,carrier
+77,-50,carrier
+79,-50,carrier
+81,-50,carrier
+83,-50,carrier
+85,-50,carrier
+-85,-45,carrier
+-83,-45,carrier
+-81,-45,carrier
+-79,-45,carrier
+79,-45,carrier
+81,-45,carrier
+83,-45,carrier
+85,-45,carrier
+-85,-40,carrier
+-83,-40,carrier
+-81,-40,carrier
+-79,-40,carrier
+-77,-40,carrier
+-75,-40,carrier
+75,-40,carrier
+77,-40,carrier
+79,-40,carrier
+81,-40,carrier
+83,-40,carrier
+85,-40,carrier
+-85,-35,carrier
+-83,-35,carrier
+-81,-35,carrier
+-79,-35,carrier
+-77,-35,carrier
+-75,-35,carrier
+-73,-35,carrier
+73,-35,carrier
+75,-35,carrier
+77,-35,carrier
+79,-35,carrier
+81,-35,carrier
+83,-35,carrier
+85,-35,carrier
+-85,-30,carrier
+-83,-30,carrier
+-81,-30,carrier
+-79,-30,carrier
+-77,-30,carrier
+-75,-30,carrier
+-73,-30,carrier
+-71,-30,carrier
+71,-30,carrier
+73,-30,carrier
+75,-30,carrier
+77,-30,carrier
+79,-30,carrier
+81,-30,carrier
+83,-30,carrier
+85,-30,carrier
+-85,-25,carrier
+-83,-25,carrier
+-81,-25,carrier
+-79,-25,carrier
+-77,-25,carrier
+-75,-25,carrier
+-73,-25,carrier
+-71,-25,carrier
+-69,-25,carrier
+69,-25,carrier
+71,-25,carrier
+73,-25,carrier
+75,-25,carrier
+77,-25,carrier
+79,-25,carrier
+81,-25,carrier
+83,-25,carrier
+85,-25,carrier
+-85,-20,carrier
+-83,-20,carrier
+-81,-20,carrier
+-79,-20,carrier
+-77,-20,carrier
+-75,-20,carrier
+-73,-20,carrier
+-71,-20,carrier
+-69,-20,carrier
+69,-20,carrier
+71,-20,carrier
+73,-20,carrier
+75,-20,carrier
+77,-20,carrier
+79,-20,carrier
+81,-20,carrier
+83,-20,carrier
+85,-20,carrier
+-85,-15,carrier
+-83,-15,carrier
+-81,-15,carrier
+-79,-15,carrier
+-77,-15,carrier
+-75,-15,carrier
+-73,-15,carrier
+-71,-15,carrier
+-69,-15,carrier
+69,-15,carrier
+71,-15,carrier
+73,-15,carrier
+75,-15,carrier
+77,-15,carrier
+79,-15,carrier
+81,-15,carrier
+83,-15,carrier
+85,-15,carrier
+-85,-10,carrier
+-85,-10,guard
+-83,-10,carrier
+-83,-10,guard
+-81,-10,carrier
+-81,-10,guard
+-79,-10,carrier
+-79,-10,guard
+-77,-10,carrier
+-77,-10,guard
+-75,-10,carrier
+-75,-10,guard
+-73,-10,carrier
+-73,-10,guard
+-71,-10,carrier
+-71,-10,guard
+-69,-10,carrier
+-69,-10,guard
+-67,-10,carrier
+67,-10,carrier
+69,-10,carrier
+69,-10,guard
+71,-10,carrier
+71,-10,guard
+73,-10,carrier
+73,-10,guard
+75,-10,carrier
+75,-10,guard
+77,-10,carrier
+77,-10,guard
+79,-10,carrier
+79,-10,guard
+81,-10,carrier
+81,-10,guard
+83,-10,carrier
+83,-10,guard
+85,-10,carrier
+85,-10,guard
+-85,-5,carrier
+-85,-5,guard
+-83,-5,carrier
+-83,-5,guard
+-81,-5,carrier
+-81,-5,guard
+-79,-5,carrier
+-79,-5,guard
+-77,-5,carrier
+-77,-5,guard
+-75,-5,carrier
+-73,-5,carrier
+-71,-5,carrier
+-69,-5,carrier
+-67,-5,carrier
+67,-5,carrier
+69,-5,carrier
+71,-5,carrier
+73,-5,carrier
+75,-5,carrier
+77,-5,carrier
+77,-5,guard
+79,-5,carrier
+79,-5,guard
+81,-5,carrier
+81,-5,guard
+83,-5,carrier
+83,-5,guard
+85,-5,carrier
+85,-5,guard
+-85,0,carrier
+-85,0,guard
+-83,0,carrier
+-83,0,guard
+-81,0,carrier
+-81,0,guard
+-79,0,carrier
+-77,0,carrier
+-75,0,carrier
+-73,0,carrier
+-71,0,carrier
+-69,0,carrier
+-67,0,carrier
+67,0,carrier
+69,0,carrier
+71,0,carrier
+73,0,carrier
+75,0,carrier
+77,0,carrier
+79,0,carrier
+81,0,carrier
+81,0,guard
+83,0,carrier
+83,0,guard
+85,0,carrier
+85,0,guard
+-85,5,carrier
+-85,5,guard
+-83,5,carrier
+-83,5,guard
+-81,5,carrier
+-81,5,guard
+-81,5,prop sweep
+-79,5,carrier
+-79,5,guard
+-79,5,prop sweep
+-77,5,carrier
+-77,5,guard
+-77,5,prop sweep
+-75,5,carrier
+-75,5,guard
+-75,5,prop sweep
+-73,5,carrier
+-73,5,guard
+-73,5,prop sweep
+-71,5,carrier
+-71,5,guard
+-71,5,prop sweep
+-69,5,carrier
+-69,5,guard
+-67,5,carrier
+-67,5,guard
+-65,5,guard
+-63,5,guard
+-61,5,guard
+-59,5,guard
+-57,5,guard
+-55,5,guard
+-53,5,guard
+-51,5,guard
+-49,5,guard
+-47,5,guard
+-35,5,guard
+-31,5,guard
+-29,5,guard
+-27,5,guard
+-25,5,guard
+25,5,guard
+27,5,guard
+29,5,guard
+31,5,guard
+35,5,guard
+47,5,guard
+49,5,guard
+51,5,guard
+53,5,guard
+55,5,guard
+57,5,guard
+59,5,guard
+61,5,guard
+63,5,guard
+65,5,guard
+67,5,carrier
+67,5,guard
+69,5,carrier
+69,5,guard
+71,5,carrier
+71,5,guard
+71,5,prop sweep
+73,5,carrier
+73,5,guard
+73,5,prop sweep
+75,5,carrier
+75,5,guard
+75,5,prop sweep
+77,5,carrier
+77,5,guard
+77,5,prop sweep
+79,5,carrier
+79,5,guard
+79,5,prop sweep
+81,5,carrier
+81,5,guard
+81,5,prop sweep
+83,5,carrier
+83,5,guard
+85,5,carrier
+85,5,guard
+-85,10,carrier
+-85,10,prop sweep
+-83,10,carrier
+-83,10,prop sweep
+-81,10,carrier
+-81,10,prop sweep
+-79,10,carrier
+-79,10,prop sweep
+-77,10,carrier
+-77,10,prop sweep
+-75,10,carrier
+-75,10,prop sweep
+-73,10,carrier
+-73,10,prop sweep
+-71,10,carrier
+-71,10,prop sweep
+-69,10,carrier
+-69,10,prop sweep
+-67,10,carrier
+-67,10,guard
+-67,10,prop sweep
+-65,10,guard
+-65,10,prop sweep
+-63,10,guard
+-63,10,prop sweep
+-61,10,guard
+-61,10,prop sweep
+-59,10,guard
+-59,10,prop sweep
+-57,10,guard
+-57,10,prop sweep
+-55,10,guard
+-55,10,prop sweep
+-53,10,guard
+-53,10,prop sweep
+-51,10,guard
+-51,10,prop sweep
+-49,10,guard
+-49,10,prop sweep
+-47,10,guard
+-47,10,prop sweep
+-45,10,guard
+-45,10,prop sweep
+-43,10,guard
+-43,10,prop sweep
+-41,10,guard
+-41,10,prop sweep
+-39,10,guard
+-39,10,prop sweep
+-37,10,guard
+-37,10,prop sweep
+-35,10,guard
+-35,10,prop sweep
+-33,10,guard
+-33,10,prop sweep
+-31,10,guard
+-31,10,prop sweep
+-29,10,guard
+-27,10,guard
+-25,10,guard
+25,10,guard
+27,10,guard
+29,10,guard
+31,10,guard
+31,10,prop sweep
+33,10,guard
+33,10,prop sweep
+35,10,guard
+35,10,prop sweep
+37,10,guard
+37,10,prop sweep
+39,10,guard
+39,10,prop sweep
+41,10,guard
+41,10,prop sweep
+43,10,guard
+43,10,prop sweep
+45,10,guard
+45,10,prop sweep
+47,10,guard
+47,10,prop sweep
+49,10,guard
+49,10,prop sweep
+51,10,guard
+51,10,prop sweep
+53,10,guard
+53,10,prop sweep
+55,10,guard
+55,10,prop sweep
+57,10,guard
+57,10,prop sweep
+59,10,guard
+59,10,prop sweep
+61,10,guard
+61,10,prop sweep
+63,10,guard
+63,10,prop sweep
+65,10,guard
+65,10,prop sweep
+67,10,carrier
+67,10,guard
+67,10,prop sweep
+69,10,carrier
+69,10,prop sweep
+71,10,carrier
+71,10,prop sweep
+73,10,carrier
+73,10,prop sweep
+75,10,carrier
+75,10,prop sweep
+77,10,carrier
+77,10,prop sweep
+79,10,carrier
+79,10,prop sweep
+81,10,carrier
+81,10,prop sweep
+83,10,carrier
+83,10,prop sweep
+85,10,carrier
+85,10,prop sweep
+-85,15,carrier
+-85,15,prop sweep
+-83,15,carrier
+-83,15,prop sweep
+-81,15,carrier
+-81,15,prop sweep
+-79,15,carrier
+-79,15,prop sweep
+-77,15,carrier
+-77,15,prop sweep
+-75,15,carrier
+-75,15,prop sweep
+-73,15,carrier
+-73,15,prop sweep
+-71,15,carrier
+-71,15,prop sweep
+-69,15,carrier
+-69,15,prop sweep
+-67,15,prop sweep
+-65,15,prop sweep
+-63,15,prop sweep
+-61,15,prop sweep
+-59,15,prop sweep
+-57,15,prop sweep
+-55,15,prop sweep
+-53,15,prop sweep
+-51,15,prop sweep
+-49,15,prop sweep
+-47,15,prop sweep
+-45,15,prop sweep
+-43,15,prop sweep
+-41,15,prop sweep
+-39,15,prop sweep
+-37,15,prop sweep
+-35,15,prop sweep
+-33,15,prop sweep
+-31,15,guard
+-31,15,prop sweep
+-29,15,guard
+-27,15,guard
+-25,15,guard
+-23,15,guard
+-21,15,guard
+21,15,guard
+23,15,guard
+25,15,guard
+27,15,guard
+29,15,guard
+31,15,guard
+31,15,prop sweep
+33,15,prop sweep
+35,15,prop sweep
+37,15,prop sweep
+39,15,prop sweep
+41,15,prop sweep
+43,15,prop sweep
+45,15,prop sweep
+47,15,prop sweep
+49,15,prop sweep
+51,15,prop sweep
+53,15,prop sweep
+55,15,prop sweep
+57,15,prop sweep
+59,15,prop sweep
+61,15,prop sweep
+63,15,prop sweep
+65,15,prop sweep
+67,15,prop sweep
+69,15,carrier
+69,15,prop sweep
+71,15,carrier
+71,15,prop sweep
+73,15,carrier
+73,15,prop sweep
+75,15,carrier
+75,15,prop sweep
+77,15,carrier
+77,15,prop sweep
+79,15,carrier
+79,15,prop sweep
+81,15,carrier
+81,15,prop sweep
+83,15,carrier
+83,15,prop sweep
+85,15,carrier
+85,15,prop sweep
+-85,20,carrier
+-85,20,prop sweep
+-83,20,carrier
+-83,20,prop sweep
+-81,20,carrier
+-81,20,prop sweep
+-79,20,carrier
+-79,20,prop sweep
+-77,20,carrier
+-77,20,prop sweep
+-75,20,carrier
+-75,20,prop sweep
+-73,20,carrier
+-73,20,prop sweep
+-71,20,carrier
+-71,20,prop sweep
+-69,20,carrier
+-69,20,prop sweep
+-67,20,prop sweep
+-65,20,prop sweep
+-63,20,prop sweep
+-61,20,prop sweep
+-59,20,prop sweep
+-57,20,prop sweep
+-55,20,prop sweep
+-53,20,prop sweep
+-51,20,prop sweep
+-49,20,prop sweep
+-47,20,prop sweep
+-45,20,prop sweep
+-43,20,prop sweep
+-41,20,prop sweep
+-39,20,prop sweep
+-37,20,prop sweep
+-35,20,prop sweep
+-33,20,prop sweep
+-31,20,guard
+-31,20,prop sweep
+-29,20,guard
+-27,20,guard
+-25,20,guard
+-23,20,guard
+-21,20,guard
+21,20,guard
+23,20,guard
+25,20,guard
+27,20,guard
+29,20,guard
+31,20,guard
+31,20,prop sweep
+33,20,prop sweep
+35,20,prop sweep
+37,20,prop sweep
+39,20,prop sweep
+41,20,prop sweep
+43,20,prop sweep
+45,20,prop sweep
+47,20,prop sweep
+49,20,prop sweep
+51,20,prop sweep
+53,20,prop sweep
+55,20,prop sweep
+57,20,prop sweep
+59,20,prop sweep
+61,20,prop sweep
+63,20,prop sweep
+65,20,prop sweep
+67,20,prop sweep
+69,20,carrier
+69,20,prop sweep
+71,20,carrier
+71,20,prop sweep
+73,20,carrier
+73,20,prop sweep
+75,20,carrier
+75,20,prop sweep
+77,20,carrier
+77,20,prop sweep
+79,20,carrier
+79,20,prop sweep
+81,20,carrier
+81,20,prop sweep
+83,20,carrier
+83,20,prop sweep
+85,20,carrier
+85,20,prop sweep
+-85,25,carrier
+-85,25,prop sweep
+-83,25,carrier
+-83,25,prop sweep
+-81,25,carrier
+-81,25,prop sweep
+-79,25,carrier
+-79,25,prop sweep
+-77,25,carrier
+-77,25,prop sweep
+-75,25,carrier
+-75,25,prop sweep
+-73,25,carrier
+-73,25,prop sweep
+-71,25,carrier
+-71,25,prop sweep
+-69,25,carrier
+-69,25,prop sweep
+-67,25,prop sweep
+-65,25,prop sweep
+-63,25,prop sweep
+-61,25,prop sweep
+-59,25,prop sweep
+-57,25,prop sweep
+-55,25,prop sweep
+-53,25,prop sweep
+-51,25,prop sweep
+-49,25,prop sweep
+-47,25,prop sweep
+-45,25,prop sweep
+-43,25,prop sweep
+-41,25,prop sweep
+-39,25,prop sweep
+-37,25,prop sweep
+-35,25,prop sweep
+-33,25,guard
+-33,25,prop sweep
+-31,25,guard
+-29,25,guard
+-27,25,guard
+-25,25,guard
+-23,25,guard
+-21,25,guard
+21,25,guard
+23,25,guard
+25,25,guard
+27,25,guard
+29,25,guard
+31,25,guard
+33,25,guard
+33,25,prop sweep
+35,25,prop sweep
+37,25,prop sweep
+39,25,prop sweep
+41,25,prop sweep
+43,25,prop sweep
+45,25,prop sweep
+47,25,prop sweep
+49,25,prop sweep
+51,25,prop sweep
+53,25,prop sweep
+55,25,prop sweep
+57,25,prop sweep
+59,25,prop sweep
+61,25,prop sweep
+63,25,prop sweep
+65,25,prop sweep
+67,25,prop sweep
+69,25,carrier
+69,25,prop sweep
+71,25,carrier
+71,25,prop sweep
+73,25,carrier
+73,25,prop sweep
+75,25,carrier
+75,25,prop sweep
+77,25,carrier
+77,25,prop sweep
+79,25,carrier
+79,25,prop sweep
+81,25,carrier
+81,25,prop sweep
+83,25,carrier
+83,25,prop sweep
+85,25,carrier
+85,25,prop sweep
+-85,30,carrier
+-85,30,prop sweep
+-83,30,carrier
+-83,30,prop sweep
+-81,30,carrier
+-81,30,prop sweep
+-79,30,carrier
+-79,30,prop sweep
+-77,30,carrier
+-77,30,prop sweep
+-75,30,carrier
+-75,30,prop sweep
+-73,30,carrier
+-73,30,prop sweep
+-71,30,carrier
+-71,30,prop sweep
+-69,30,prop sweep
+-67,30,prop sweep
+-65,30,prop sweep
+-63,30,prop sweep
+-61,30,prop sweep
+-59,30,prop sweep
+-57,30,prop sweep
+-55,30,prop sweep
+-53,30,prop sweep
+-51,30,prop sweep
+-49,30,prop sweep
+-47,30,prop sweep
+-45,30,prop sweep
+-43,30,guard
+-43,30,prop sweep
+-41,30,guard
+-41,30,prop sweep
+-39,30,guard
+-39,30,prop sweep
+-37,30,guard
+-37,30,prop sweep
+-35,30,guard
+-33,30,guard
+-31,30,guard
+-29,30,guard
+-27,30,guard
+-25,30,guard
+-23,30,guard
+23,30,guard
+25,30,guard
+27,30,guard
+29,30,guard
+31,30,guard
+33,30,guard
+35,30,guard
+37,30,guard
+37,30,prop sweep
+39,30,guard
+39,30,prop sweep
+41,30,guard
+41,30,prop sweep
+43,30,guard
+43,30,prop sweep
+45,30,prop sweep
+47,30,prop sweep
+49,30,prop sweep
+51,30,prop sweep
+53,30,prop sweep
+55,30,prop sweep
+57,30,prop sweep
+59,30,prop sweep
+61,30,prop sweep
+63,30,prop sweep
+65,30,prop sweep
+67,30,prop sweep
+69,30,prop sweep
+71,30,carrier
+71,30,prop sweep
+73,30,carrier
+73,30,prop sweep
+75,30,carrier
+75,30,prop sweep
+77,30,carrier
+77,30,prop sweep
+79,30,carrier
+79,30,prop sweep
+81,30,carrier
+81,30,prop sweep
+83,30,carrier
+83,30,prop sweep
+85,30,carrier
+85,30,prop sweep
+-85,35,carrier
+-85,35,prop sweep
+-83,35,carrier
+-83,35,prop sweep
+-81,35,carrier
+-81,35,prop sweep
+-79,35,carrier
+-79,35,prop sweep
+-77,35,carrier
+-77,35,prop sweep
+-75,35,carrier
+-75,35,prop sweep
+-73,35,carrier
+-73,35,prop sweep
+-71,35,prop sweep
+-69,35,prop sweep
+-67,35,prop sweep
+-65,35,prop sweep
+-63,35,prop sweep
+-61,35,prop sweep
+-59,35,prop sweep
+-57,35,prop sweep
+-55,35,prop sweep
+-53,35,prop sweep
+-51,35,prop sweep
+-49,35,prop sweep
+-47,35,prop sweep
+-45,35,guard
+-45,35,prop sweep
+-43,35,guard
+-43,35,prop sweep
+-41,35,guard
+-39,35,guard
+-37,35,guard
+-35,35,guard
+-33,35,guard
+-31,35,guard
+-29,35,guard
+-27,35,guard
+-25,35,guard
+25,35,guard
+27,35,guard
+29,35,guard
+31,35,guard
+33,35,guard
+35,35,guard
+37,35,guard
+39,35,guard
+41,35,guard
+43,35,guard
+43,35,prop sweep
+45,35,guard
+45,35,prop sweep
+47,35,prop sweep
+49,35,prop sweep
+51,35,prop sweep
+53,35,prop sweep
+55,35,prop sweep
+57,35,prop sweep
+59,35,prop sweep
+61,35,prop sweep
+63,35,prop sweep
+65,35,prop sweep
+67,35,prop sweep
+69,35,prop sweep
+71,35,prop sweep
+73,35,carrier
+73,35,prop sweep
+75,35,carrier
+75,35,prop sweep
+77,35,carrier
+77,35,prop sweep
+79,35,carrier
+79,35,prop sweep
+81,35,carrier
+81,35,prop sweep
+83,35,carrier
+83,35,prop sweep
+85,35,carrier
+85,35,prop sweep
+-85,40,carrier
+-85,40,prop sweep
+-83,40,carrier
+-83,40,prop sweep
+-81,40,carrier
+-81,40,prop sweep
+-79,40,carrier
+-79,40,prop sweep
+-77,40,carrier
+-77,40,prop sweep
+-75,40,carrier
+-75,40,prop sweep
+-73,40,prop sweep
+-71,40,prop sweep
+-69,40,prop sweep
+-67,40,prop sweep
+-65,40,prop sweep
+-63,40,prop sweep
+-61,40,prop sweep
+-59,40,prop sweep
+-57,40,prop sweep
+-45,40,guard
+-43,40,guard
+-41,40,guard
+-39,40,guard
+-37,40,guard
+-35,40,guard
+-33,40,guard
+-31,40,guard
+-29,40,guard
+29,40,guard
+31,40,guard
+33,40,guard
+35,40,guard
+37,40,guard
+39,40,guard
+41,40,guard
+43,40,guard
+45,40,guard
+57,40,prop sweep
+59,40,prop sweep
+61,40,prop sweep
+63,40,prop sweep
+65,40,prop sweep
+67,40,prop sweep
+69,40,prop sweep
+71,40,prop sweep
+73,40,prop sweep
+75,40,carrier
+75,40,prop sweep
+77,40,carrier
+77,40,prop sweep
+79,40,carrier
+79,40,prop sweep
+81,40,carrier
+81,40,prop sweep
+83,40,carrier
+83,40,prop sweep
+85,40,carrier
+85,40,prop sweep
+-85,45,carrier
+-83,45,carrier
+-81,45,carrier
+-79,45,carrier
+-77,45,carrier
+-45,45,guard
+-43,45,guard
+-41,45,guard
+-39,45,guard
+-37,45,guard
+-35,45,guard
+35,45,guard
+37,45,guard
+39,45,guard
+41,45,guard
+43,45,guard
+45,45,guard
+77,45,carrier
+79,45,carrier
+81,45,carrier
+83,45,carrier
+85,45,carrier
+-85,50,carrier
+-83,50,carrier
+-81,50,carrier
+81,50,carrier
+83,50,carrier
+85,50,carrier
+-49,55,carrier
+-47,55,carrier
+-45,55,carrier
+-43,55,carrier
+-41,55,carrier
+-39,55,carrier
+-37,55,carrier
+-35,55,carrier
+35,55,carrier
+37,55,carrier
+39,55,carrier
+41,55,carrier
+43,55,carrier
+45,55,carrier
+47,55,carrier
+49,55,carrier
+-85,60,carrier
+-83,60,carrier
+-81,60,carrier
+-79,60,carrier
+-77,60,carrier
+-75,60,carrier
+-73,60,carrier
+-67,60,carrier
+-65,60,carrier
+-63,60,carrier
+-61,60,carrier
+-59,60,carrier
+-57,60,carrier
+-55,60,carrier
+-53,60,carrier
+-51,60,carrier
+-49,60,carrier
+-47,60,carrier
+-45,60,carrier
+-43,60,carrier
+-41,60,carrier
+-39,60,carrier
+-37,60,carrier
+-35,60,carrier
+-33,60,carrier
+-31,60,carrier
+-29,60,carrier
+-27,60,carrier
+-25,60,carrier
+-23,60,carrier
+-21,60,carrier
+-19,60,carrier
+-17,60,carrier
+-15,60,carrier
+-13,60,carrier
+-11,60,carrier
+-9,60,carrier
+-7,60,carrier
+-5,60,carrier
+-3,60,carrier
+-1,60,carrier
+1,60,carrier
+3,60,carrier
+5,60,carrier
+7,60,carrier
+9,60,carrier
+11,60,carrier
+13,60,carrier
+15,60,carrier
+17,60,carrier
+19,60,carrier
+21,60,carrier
+23,60,carrier
+25,60,carrier
+27,60,carrier
+29,60,carrier
+31,60,carrier
+33,60,carrier
+35,60,carrier
+37,60,carrier
+39,60,carrier
+41,60,carrier
+43,60,carrier
+45,60,carrier
+47,60,carrier
+49,60,carrier
+51,60,carrier
+53,60,carrier
+55,60,carrier
+57,60,carrier
+59,60,carrier
+61,60,carrier
+63,60,carrier
+65,60,carrier
+67,60,carrier
+73,60,carrier
+75,60,carrier
+77,60,carrier
+79,60,carrier
+81,60,carrier
+83,60,carrier
+85,60,carrier
