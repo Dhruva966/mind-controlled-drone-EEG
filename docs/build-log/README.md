@@ -55,3 +55,8 @@ Removed rear wire covers 02 and 03 from the active list and retained their archi
 Built `hardware/flight-controller/led-indicators-r1` as a native KiCad revision. Added D1–D8 and R5–R12, verified all eight series connections through the native netlist, and inspected the SVG-derived preview. KiCad electrical rules findings remain 157 with unchanged type counts from baseline. Corrected earlier documentation: baseline contains 28 placed symbols, not three. Bank drivers, pins, LED ordering codes and firmware behavior are still open.
 
 Amazon verification succeeded and Nano listing B0DYTXQHHH was added once; cart confirmed four items/$119.37 and checkout showed $131.60 including tax/free shipping. User then requested manual payment for only Nano and microSD, deferring charger and sheet. Browser manual control blocked the checkout split/address correction; tab later disappeared from the task. Purchase not confirmed. Controller research found secondary reports of a 5 V / 480 mA nameplate rating; exact owned revision and actual draw unverified. Budget 500 mA provisionally, not as a measured consumption figure.
+
+
+## December 31 Amazon order verified after manual checkout
+
+Reopened Amazon cart read-only and found only deferred charger/sheet remaining. Checked order history before any additions and confirmed the user had ordered Nano and microSD for $74.94. Recorded arrival estimates January 7 and January 5–7. Updated the existing January 2 automation to buy only the deferred charger and sheet, with duplicate and delivery-window checks. No purchase was submitted by the assistant. Earlier checkout-pending status is superseded by this verification.
