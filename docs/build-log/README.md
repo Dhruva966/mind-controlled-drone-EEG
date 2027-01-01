@@ -60,3 +60,7 @@ Amazon verification succeeded and Nano listing B0DYTXQHHH was added once; cart c
 ## December 31 Amazon order verified after manual checkout
 
 Reopened Amazon cart read-only and found only deferred charger/sheet remaining. Checked order history before any additions and confirmed the user had ordered Nano and microSD for $74.94. Recorded arrival estimates January 7 and January 5–7. Updated the existing January 2 automation to buy only the deferred charger and sheet, with duplicate and delivery-window checks. No purchase was submitted by the assistant. Earlier checkout-pending status is superseded by this verification.
+
+## January 1, 2027 • frame print status
+
+Dhruva reports the canopy, bottom and all four arms have been printed. Treat these six shapes as fixed in camera integration. A protected external camera/recorder mount is acceptable if it provides card access. Physical fit, wire routes and clamp/impact performance still need tests. The permitted changes to the unprinted parts do not establish that a regenerated printer file has been reviewed.

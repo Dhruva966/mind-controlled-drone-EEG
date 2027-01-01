@@ -35,3 +35,7 @@ Dhruva reports PETG (glycol-modified polyethylene terephthalate) as the material
 ## December 31 eight-indicator schematic draft
 
 Added a new KiCad revision with four green and four red indicators, each with its own provisional 1 kΩ series resistor. Individual resistors prevent one diode's forward-voltage difference from controlling the whole parallel bank. Grouped color-bank drive, exact diodes and firmware rules remain open. User proposed red while landed and green during proper operation; final state priorities and fault criteria are deferred. Original native sources are preserved. No PCB layout or board purchase was performed.
+
+## January 1, 2027 • compact video layout
+
+Use the RunCam Split 4 V3 and separate analog transmitter as layout candidates, with high-resolution onboard recording and a lower-resolution laptop preview. Retain the assembled dimensions of all four arms, the canopy and bottom. A removable external mount is an acceptable alternative to crowding the reserved flight-controller area. Confirm protection, propeller clearance, connector and card travel, regulated power budget and receiving channel before treating the proposal as ready to fly. The USB capture path and laptop receiver are ground-side equipment.

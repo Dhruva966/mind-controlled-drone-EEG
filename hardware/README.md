@@ -104,3 +104,15 @@ Latest Amazon selection: user intends to pay manually for the Nano transmitter a
 ## December 31 confirmed Amazon order, superseding checkout-pending status
 
 Amazon order history confirms the user placed one Ranger Nano transmitter (listing B0DYTXQHHH, included antenna) and one SanDisk 32 GB SDSQQNR-032G-GN6IA card, combined paid order total $74.94. Transmitter estimated January 7; card January 5–7. Ordered status is confirmed; delivery and bank settlement are not. Regional firmware still requires verification before operation. Charger and 1 mm glass-epoxy sheet remain in the cart, merchandise subtotal $51.39; January 2 automation now covers only those two and checks for duplicate orders first. No further purchase was submitted by the assistant.
+
+## January 1, 2027 • proposed onboard camera system
+
+| Part | Quantity | Status and fit constraint |
+| --- | ---: | --- |
+| [RunCam Split 4 V3, default 80 mm cable](https://runcam.com/products/runcam-split-4-v3) | 1 | Selected for layout and checkout review, $89.99 advertised. Records 4K locally and outputs analog live video. 14 × 14 mm lens housing, 29 × 29 mm recorder, 25.5 mm square hole pattern. Maximum 450 mA at 5 V for camera/recorder alone. Actual installed cable reach, connector ends and mounting height need confirmation. |
+| [RUSH TANK TINY analog transmitter](https://rushfpv.net/products/tank-tiny-vtx) | 1 | Selected for checkout review. Confirm US variant, matched frequency, supplied antenna and plug. Requires regulated 5 V. Maker quotes 1.4 g and a maximum 350 mW radio output. Output power is not the electrical load. |
+| [Ground-side receiver with HDMI output](https://www.amazon.com/dp/B08WJ322VV) | 1 | Candidate. Verify a shared channel with the actual US transmitter before ordering. Ground hardware is excluded from the flying assembly. |
+| [USB-C video capture adapter](https://www.amazon.com/dp/B08Z3XDYQ7) | 1 if needed | Candidate for receiver-to-Mac connection. Need HDMI input on the adapter. The MacBook Pro HDMI socket and an ordinary laptop-to-display adapter provide output. No confirmed capture adapter in available inventory. |
+| Camera recording card | 1 in flight | A card used to boot the ground-side Raspberry Pi cannot simultaneously record on the aircraft. RunCam recommends Samsung 128 GB U3 for the highest recording modes. Confirm selection before ordering. |
+
+No video component purchase has been confirmed. The previously ordered RadioMaster receiver and Ranger transmitter carry flight commands. Their antennas belong to the control link.
