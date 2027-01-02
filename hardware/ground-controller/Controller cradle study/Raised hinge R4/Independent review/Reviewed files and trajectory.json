@@ -1,0 +1,35 @@
+{
+  "rotation_deg": 120,
+  "door_axis_mm": [
+    45,
+    -32,
+    "+Z"
+  ],
+  "controller_start_mm": [
+    0,
+    0,
+    0
+  ],
+  "controller_end_mm": [
+    -70,
+    -100,
+    0
+  ],
+  "roll_pitch_yaw_deg": [
+    0,
+    0,
+    0
+  ],
+  "SHA256": {
+    "hardware/ground-controller/Controller cradle study/Raised hinge R4/Player-right hinged front door R4.stl": "b0715276df561e8a71e0201dc81c466a67a9acd361779b0097cfb9a923feb281",
+    "hardware/ground-controller/Controller cradle study/Raised hinge R4/Rear support with raised shoes R4.stl": "aaabeb5a3aac2ada25e47436e6e4de969e628b56b8671dc027777baa3cfd25fc",
+    "hardware/ground-controller/Controller cradle study/Raised hinge R4/Hardware references/Lower left latch locknut.stl": "aaa2ea0e11b7409ca3e539c8707fea523dc2dd31faf269851404194e62595d59",
+    "hardware/ground-controller/Controller cradle study/Raised hinge R4/Hardware references/Lower left latch screw.stl": "c360d442ea1456a6666e4e5fdf2e98fad605cf7b5a99b3701ed405ff4e9ed387",
+    "hardware/ground-controller/Controller cradle study/Raised hinge R4/Hardware references/Raised right 30 mm clevis pin.stl": "22d5fd10fd4bd99734080afa4b9fb99767e6d395e4db996c53235539aa332061",
+    "hardware/ground-controller/Controller cradle study/Raised hinge R4/Hardware references/Raised right split cotter.stl": "d1749f6019a40713d734fa81b084f8ee1f029e613a12ef8def19775a5f6d1ec5",
+    "hardware/ground-controller/Controller cradle study/Raised hinge R4/Hardware references/Upper left latch locknut.stl": "44511033a2d9a5791539eb8b321f8278b054ae0d5685ff271553a8837c31f957",
+    "hardware/ground-controller/Controller cradle study/Raised hinge R4/Hardware references/Upper left latch screw.stl": "9631f903a3a2083354b717bc316f7b9986e422b7cdeaa419847996a9e80b115e",
+    "hardware/ground-controller/Controller cradle study/References/Raspberry Pi 4B - community mechanical reference.step": "80982d22c095a370913cd51f243921df9a7ad3659c6379f6f6b8500ef1d00bd5",
+    "Ground station/Xbox One S reference/Xbox One S reference - installed mm.stl": "48767e81df2f00ad3e93aaa3f5236640c0515e02c71f97940df1141d3286a519"
+  }
+}

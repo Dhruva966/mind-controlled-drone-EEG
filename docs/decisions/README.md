@@ -47,3 +47,7 @@ The second cradle study keeps the upright Raspberry Pi 4 Model B behind the Xbox
 ## January 1, 2027 • hinged ground-controller cradle R3
 
 Keep the door attached on the player’s right during controller removal. Two 3 mm stainless clevis pins hold that hinge, each secured with a split cotter through the pin tip. Both latch screws move to the left. Opening the door 120° gives the controller a removal path while the Raspberry Pi stays mounted. This is the current mechanical study. R2 remains available for comparison. [Hinge hardware](../../hardware/ground-controller/Controller%20cradle%20study/Hinged%20R3/Hinge%20hardware%20sources.md) · [Removal and reinsertion](../../hardware/ground-controller/Controller%20cradle%20study/Hinged%20R3/Independent%20motion%20check/Readme.md)
+
+## January 1, 2027 • raised controller hinge R4
+
+Move the right hinge and its retainer above the lower grip. Lift the rear support pads toward the center of the shell and connect the two upper hinge barrels with a single headed stainless pin. The pin is 1.181 in (30 mm) long and uses a removable split cotter. Raising this hardware clears space for the hand and changes how the controller comes out. Hand comfort, hinge flex and actual pin fit still require a physical assembly. [Revised hinge dimensions and sources](../../hardware/ground-controller/Controller%20cradle%20study/Raised%20hinge%20R4/Hinge%20hardware%20sources.md)
