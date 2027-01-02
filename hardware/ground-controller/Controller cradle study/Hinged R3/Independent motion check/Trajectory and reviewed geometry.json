@@ -1,0 +1,281 @@
+{
+  "units": "mm",
+  "axis_positive": "x player right, y behind, z up",
+  "hinge_line": [
+    45,
+    -32,
+    "any Z"
+  ],
+  "door_open_degrees": 120,
+  "controller_rotation_pivot": [
+    0,
+    -29,
+    55
+  ],
+  "matrix_convention": "p_world = M @ [p_installed,1]. The source installed controller already has its reference transform applied.",
+  "interpolation": "piecewise linear translation and roll/pitch degrees; Rx(pitch) first, then Ry(roll)",
+  "poses": [
+    {
+      "pose": 0,
+      "translation_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "fixed_world_Y_roll_deg": 0.0,
+      "fixed_world_X_pitch_deg": 0.0,
+      "matrix_mm": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          -0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "fusion_matrix_cm": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          -0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "pose": 1,
+      "translation_mm": [
+        -5.0,
+        -9.0,
+        -6.0
+      ],
+      "fixed_world_Y_roll_deg": -8.0,
+      "fixed_world_X_pitch_deg": 11.0,
+      "matrix_mm": [
+        [
+          0.9902680687415704,
+          -0.026555479577628528,
+          -0.13661609910710643,
+          1.7437765431396262
+        ],
+        [
+          0.0,
+          0.981627183447664,
+          -0.1908089953765448,
+          0.9616830656922204
+        ],
+        [
+          0.13917310096006544,
+          0.18895205535005025,
+          0.9720740551769455,
+          1.0155365704194566
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "fusion_matrix_cm": [
+        [
+          0.9902680687415704,
+          -0.026555479577628528,
+          -0.13661609910710643,
+          0.17437765431396263
+        ],
+        [
+          0.0,
+          0.981627183447664,
+          -0.1908089953765448,
+          0.09616830656922204
+        ],
+        [
+          0.13917310096006544,
+          0.18895205535005025,
+          0.9720740551769455,
+          0.10155365704194566
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "pose": 2,
+      "translation_mm": [
+        -19.0,
+        -25.0,
+        10.0
+      ],
+      "fixed_world_Y_roll_deg": -6.0,
+      "fixed_world_X_pitch_deg": 1.0,
+      "matrix_mm": [
+        [
+          0.9945218953682733,
+          -0.0018242732252117485,
+          -0.10451254307640283,
+          -13.304714054328986
+        ],
+        [
+          0.0,
+          0.9998476951563913,
+          -0.01745240643728351,
+          -24.04453448641406
+        ],
+        [
+          0.10452846326765347,
+          0.01735680032874465,
+          0.9943704248665338,
+          10.812973841874232
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "fusion_matrix_cm": [
+        [
+          0.9945218953682733,
+          -0.0018242732252117485,
+          -0.10451254307640283,
+          -1.3304714054328985
+        ],
+        [
+          0.0,
+          0.9998476951563913,
+          -0.01745240643728351,
+          -2.404453448641406
+        ],
+        [
+          0.10452846326765347,
+          0.01735680032874465,
+          0.9943704248665338,
+          1.0812973841874232
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "pose": 3,
+      "translation_mm": [
+        -100.0,
+        -80.0,
+        3.0
+      ],
+      "fixed_world_Y_roll_deg": 0.0,
+      "fixed_world_X_pitch_deg": 0.0,
+      "matrix_mm": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          -100.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          -80.0
+        ],
+        [
+          -0.0,
+          0.0,
+          1.0,
+          3.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "fusion_matrix_cm": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          -10.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          -8.0
+        ],
+        [
+          -0.0,
+          0.0,
+          1.0,
+          0.3
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    }
+  ],
+  "sha256": {
+    "hardware/ground-controller/Controller cradle study/Hinged R3/Hardware references/Lower left latch locknut.stl": "aaa2ea0e11b7409ca3e539c8707fea523dc2dd31faf269851404194e62595d59",
+    "hardware/ground-controller/Controller cradle study/Hinged R3/Hardware references/Lower left latch screw.stl": "c360d442ea1456a6666e4e5fdf2e98fad605cf7b5a99b3701ed405ff4e9ed387",
+    "hardware/ground-controller/Controller cradle study/Hinged R3/Hardware references/Lower right clevis pin.stl": "b834999ab419ff3f3201a336bf5a9c1d4c79fc712888e39faa70d7c25f739017",
+    "hardware/ground-controller/Controller cradle study/Hinged R3/Hardware references/Lower right split cotter.stl": "ac485679588e9e9680cf45ebcb8197fe10483123576f490524aa64e3b2ec73b8",
+    "hardware/ground-controller/Controller cradle study/Hinged R3/Hardware references/Upper left latch locknut.stl": "44511033a2d9a5791539eb8b321f8278b054ae0d5685ff271553a8837c31f957",
+    "hardware/ground-controller/Controller cradle study/Hinged R3/Hardware references/Upper left latch screw.stl": "9631f903a3a2083354b717bc316f7b9986e422b7cdeaa419847996a9e80b115e",
+    "hardware/ground-controller/Controller cradle study/Hinged R3/Hardware references/Upper right clevis pin.stl": "b805ab2d8485a74954f8e8e6dafc1b21b4a009370c0cf3220bd04290d8be3b97",
+    "hardware/ground-controller/Controller cradle study/Hinged R3/Hardware references/Upper right split cotter.stl": "5c3760b048c4f3f11d860be64fccee19741941408e59bbe730822f003451aeb4",
+    "hardware/ground-controller/Controller cradle study/Hinged R3/Player-right hinged front door R3.stl": "57c04f2024c9357a79c087621948a8fb1dc8ff222aa88913c27948ce2fa6234d",
+    "hardware/ground-controller/Controller cradle study/Hinged R3/Rear support with hinge journals R3.stl": "ba59b5a8aae04a72c6c31a9df470450af5f6f64a721ff0fe334f1daa5aec3e00",
+    "hardware/ground-controller/Controller cradle study/References/Raspberry Pi 4B - community mechanical reference.step": "80982d22c095a370913cd51f243921df9a7ad3659c6379f6f6b8500ef1d00bd5",
+    "Ground station/Xbox One S reference/Xbox One S reference - installed mm.stl": "48767e81df2f00ad3e93aaa3f5236640c0515e02c71f97940df1141d3286a519"
+  }
+}

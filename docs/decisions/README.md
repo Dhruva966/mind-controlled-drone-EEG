@@ -43,3 +43,7 @@ Use the RunCam Split 4 V3 and separate analog transmitter as layout candidates, 
 ## January 1, 2027 • two-piece ground-controller cradle
 
 The second cradle study keeps the upright Raspberry Pi 4 Model B behind the Xbox controller. A removable front piece wraps around the controller and meets the rear Pi support. Two diagonal #8-32 screws secure the halves, and two locating pins guide alignment at the opposite corners. This leaves the Pi card slot accessible from below and lets the controller come out for service. The hole and nut-pocket dimensions depend on the actual fasteners and printer. Retain the earlier strap cradle for comparison. [Two-piece cradle study](../../hardware/ground-controller/Controller%20cradle%20study/Two-piece%20R2/)
+
+## January 1, 2027 • hinged ground-controller cradle R3
+
+Keep the door attached on the player’s right during controller removal. Two 3 mm stainless clevis pins hold that hinge, each secured with a split cotter through the pin tip. Both latch screws move to the left. Opening the door 120° gives the controller a removal path while the Raspberry Pi stays mounted. This is the current mechanical study. R2 remains available for comparison. [Hinge hardware](../../hardware/ground-controller/Controller%20cradle%20study/Hinged%20R3/Hinge%20hardware%20sources.md) · [Removal and reinsertion](../../hardware/ground-controller/Controller%20cradle%20study/Hinged%20R3/Independent%20motion%20check/Readme.md)
