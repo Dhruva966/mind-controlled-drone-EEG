@@ -1,0 +1,34 @@
+# Two-piece Xbox controller mount R2, Fusion v5
+
+The ground-station Fusion document now shows a two-piece clamp. The front strip follows the controller face, forks around the Xbox button and hooks under the centre. The rear piece retains the two curved contact shoes and carries the bare Raspberry Pi 4 Model B, components outward. One upper and one lower VEX #8-32 bolt join the halves. No straps, cable guides, captive plug or plug adapter are used in this revision.
+
+**Revision history.** v2 contains the original upright-board cradle. v3 explicitly saves the user’s 16-curve Sketch1 and Component43 extruded strip. Its bounding dimensions are 10.65 × 2.56 × 109.34 mm (0.42 × 0.10 × 4.30 in). The working fork takes the centreline and approximate width from that design and follows the actual reference surface. The original sketch, extrusion and earlier rear cradle remain in v5 as hidden history. v4 established the new clamp; v5 removes small board-edge clashes at the rear braces and relieves the adjacent display connector. The flight controller/drone Fusion document is separate.
+
+## Hardware and assembly
+
+| Feature | Design and sizing |
+|---|---|
+| Upper joint | A #8-32 machine screw enters from the top on one side of the fork. A captured locknut enters the rear boss from below. A locating pin aligns the opposite branch. Both locator slots open toward the controller face for release. |
+| Lower joint | A second #8-32 enters from below on the opposite side. Its locknut enters from above. The alternative side carries the lower locating pin. A locking dot or glue is unnecessary for these mechanical joints. |
+| Printed through-holes | 4.35 mm (0.171 in) nominal, matching the project's preferred clearance. The head bears on the outer flat face. The bosses are 14.7 mm (0.579 in) across. |
+| Nut capture | A nominal 9.15 mm (0.360 in) across-flats hex recess, 6.25 mm (0.246 in) deep, accepts a trial 8.73 mm (11/32 in) across-flats locknut. The example nut is 5.0 mm (0.197 in) high. Check actual nut height, corners and nylon insert position. |
+| Screw length | The hardware references show a nominal 12.7 mm (1/2 in) under-head screw. The bearing planes are approximately 6.35 mm (0.250 in) apart before the nut. Choose a real screw that engages its lock element and clears the assembly. Confirm actual head diameter, tool fit and thread protrusion. |
+| Raspberry Pi supports | Four M2.5 screws still use the 58 × 49 mm (2.28 × 1.93 in) board mounting pattern and 2.8 mm (0.110 in) cradle holes. Two small ledges sit 0.30 mm (0.012 in) below the board’s lower edge; the centre stays open for the microSD (micro Secure Digital) card. |
+| Curved rear shoes | The original scanned contact faces are the basis for the rounded rear legs and nominal pad allowance. The outer left brace is trimmed to the shoe footprint to give the first micro-HDMI (High-Definition Multimedia Interface) connector and controller shell clearance. The width-scaled controller source gives an approximate physical contact shape. |
+
+Pre-seat the two real locknuts. Attach the Pi to the rear half with the M2.5 hardware. Set the rear shoes against the controller. Bring the front part toward the rear part from the face side; the open locator slots allow both pins to enter in the same direction. Start both screws by hand. Tighten only enough to seat the mount without squeezing the shell or binding the buttons. To remove it, undo both screws, pull the front piece forward, and lift the rear/Pi away. Inspect the compliant pad material and real screw engagement during the fit trial.
+
+## Checks on the saved geometry
+
+- The undersurface of the Pi moved from Y +16 to Y −3 mm, **19 mm (0.75 in) closer** to the controller with the same vertical board position. This is a placement change. The minimum measured board-to-controller distance in the new assembly is **9.49 mm (0.37 in)**. Board supports intentionally touch at the four seats. Four source heatsink solids were removed; the chips, connectors, headers and board are among the remaining 34 solids.
+- Closed assembly tests found zero intersection between the two clamp halves and no intersections between either half and the reference controller shell. The minimum hard clearance is 0.299 mm (0.012 in) in front and 0.466 mm (0.018 in) behind. A 40 mm (1.57 in) unbolted forward extraction and the rear/Pi removal passed the independent geometric checks. The slender front rail and the newly relieved rear bridge require a real print to assess flex and strength.
+- The final Pi board has zero positive intersection volume with the rear bracket. The nearest separate modeled Pi electronic solid is at least 1.50 mm (0.059 in) from the bracket. The sample side-plug path at the first micro-HDMI connector clears the bracket by 2.60 mm (0.102 in). Cable-specific strain, cooling and underside solder details need physical verification.
+- An 18 mm (0.71 in) cylindrical thumb approach to the Xbox button clears the fork by 0.779 mm (0.031 in). A 20 mm (0.79 in) probe grazes it. A 7 mm (0.28 in) pairing-button approach also passes, while 10 mm (0.39 in) is borderline. The user should check comfort when pressing from their normal grip.
+- The Xbox Micro-USB (Universal Serial Bus) port stays open for replaceable cables. A 16 mm-wide (0.63 in) reference approach clears the front and rear clamp plastic by 7.14 mm (0.28 in) and 8.79 mm (0.35 in), respectively. The two screw sockets belong to the structural clamp and sit outside this central area. Check each actual plug's overmould and finger access by unplugging and reinserting it with both screws installed.
+- A 12.7 mm-diameter (0.50 in) driver approach clears the populated Pi by 2.49 mm (0.098 in) at the upper screw and 5.13 mm (0.202 in) at the lower screw. The two sample nuts have a clear axial loading path. The actual driver handle and fingertip grip on a nut can be larger.
+
+## Files
+
+**Front fork and underwrap R2.stl** and **Rear Pi support and contoured legs R2.stl** are the two plastic parts. The four meshes under **Hardware references** are nominal metal hardware for visualization and are excluded from the print set. The Fusion archive contains the v5 assembly; the four viewport images show the front, rear, upper port and lower card access. The generator uses millimetres and the source controller reference. No G-code or physical fit verification has been produced for this revision.
+
+The specific Xbox controller variant has not been confirmed against the user's unit. Sources and attribution for the independently scaled [Xbox One S exterior](<../../../../Ground station/Xbox One S reference/Attribution and scale.md>) and [measured Pi assembly](<../References/Pi model provenance.md>) remain applicable. The earlier Pi reference contains the four heatsinks retained only in the earlier revision and source asset.

@@ -64,3 +64,7 @@ Reopened Amazon cart read-only and found only deferred charger/sheet remaining. 
 ## January 1, 2027 • frame print status
 
 Dhruva reports the canopy, bottom and all four arms have been printed. Treat these six shapes as fixed in camera integration. A protected external camera/recorder mount is acceptable if it provides card access. Physical fit, wire routes and clamp/impact performance still need tests. The permitted changes to the unprinted parts do not establish that a regenerated printer file has been reviewed.
+
+## January 1, 2027 • ground-controller clamp study R2
+
+Saved the two-piece Raspberry Pi 4 Model B controller mount in Fusion version 5. The upright board moved 19 mm closer to the controller. The final front and rear meshes had no overlapping solid volume with each other or the reference controller. The narrowest measured hard gaps to the controller were 0.299 mm at the front and 0.466 mm behind it. The reference board and bracket cleared after the rear braces were trimmed. The four small metal hardware meshes illustrate assembly and are excluded from the two plastic print parts. The actual controller, fastener sizes, cable access and hand comfort still need checking. This is a preserved work-in-progress milestone while the third revision is developed. [Assembly, measurements and limits](../../hardware/ground-controller/Controller%20cradle%20study/Two-piece%20R2/Design%20and%20assembly.md)

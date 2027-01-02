@@ -39,3 +39,7 @@ Added a new KiCad revision with four green and four red indicators, each with it
 ## January 1, 2027 • compact video layout
 
 Use the RunCam Split 4 V3 and separate analog transmitter as layout candidates, with high-resolution onboard recording and a lower-resolution laptop preview. Retain the assembled dimensions of all four arms, the canopy and bottom. A removable external mount is an acceptable alternative to crowding the reserved flight-controller area. Confirm protection, propeller clearance, connector and card travel, regulated power budget and receiving channel before treating the proposal as ready to fly. The USB capture path and laptop receiver are ground-side equipment.
+
+## January 1, 2027 • two-piece ground-controller cradle
+
+The second cradle study keeps the upright Raspberry Pi 4 Model B behind the Xbox controller. A removable front piece wraps around the controller and meets the rear Pi support. Two diagonal #8-32 screws secure the halves, and two locating pins guide alignment at the opposite corners. This leaves the Pi card slot accessible from below and lets the controller come out for service. The hole and nut-pocket dimensions depend on the actual fasteners and printer. Retain the earlier strap cradle for comparison. [Two-piece cradle study](../../hardware/ground-controller/Controller%20cradle%20study/Two-piece%20R2/)
