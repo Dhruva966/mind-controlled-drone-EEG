@@ -1,6 +1,6 @@
 # Flight-controller board planning limit
 
-For the widened Aidenrowe X240 frame and version 13 camera and guard study, reserve a centered box **1.614 × 1.535 × 0.236 in / 41 × 39 × 6 mm** for the flight controller including mounted components. Width runs across the drone. Length runs nose to tail. Components protruding past the board edges count toward this allowance. The finished board outline is still open.
+For the widened Aidenrowe X240 frame and version 13 camera and guard study, reserve a centered box **1.614 × 1.535 × 0.236 in / 41 × 39 × 6 mm** for the flight controller including mounted components. Width runs across the drone. Length runs nose to tail. Components protruding past the board edges count toward this allowance. The chosen maximum for the custom printed circuit board outline is **41 mm across × 39 mm nose to tail** (1.614 × 1.535 in / 41 × 39 mm). Use the full rectangle centered on the stack. At full size, keep connector housings and component bodies inside its perimeter. Reserve separate space for mating plugs and cable bends. The 0.236 in / 6 mm height includes the board, components and solder on both faces. Check assembled balance using actual component masses and battery position.
 
 | Feature | Design reference |
 | --- | --- |
